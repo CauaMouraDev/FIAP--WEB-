@@ -1,0 +1,494 @@
+<title>Radar Renda Fixa</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: masthead + ticker de mercado, depois coluna única de 1080px com blocos de leitura rápida (top 3, simulador) antes do detalhe (ranking, curva, riscos). */
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --surface-2:#e8eeea; --fg:#0f1d19; --muted:#55665f; --line:#d3ddd8;
+  --accent:#0b6e4f; --accent-soft:#d5ecdf; --ink:#0c2a22;
+  --up:#0b7a43; --down:#b42318; --warn:#b26a00; --warn-soft:#fbecd0; --bad-soft:#fbe0dc; --ok-soft:#d8f0e2;
+  --pre:#2650c9; --ipca:#7a3fc4; --pos:#0b6e4f; --iso:#b26a00; --liq:#0e7c86;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0b1411; --surface:#111d19; --surface-2:#172722; --fg:#e4eee9; --muted:#93a8a0; --line:#25382f;
+  --accent:#3fcf8e; --accent-soft:#163a2b; --ink:#06100d;
+  --up:#4ade80; --down:#f87171; --warn:#f5b742; --warn-soft:#3a2c10; --bad-soft:#3d1a17; --ok-soft:#14352a;
+  --pre:#7ea2ff; --ipca:#c39bff; --pos:#3fcf8e; --iso:#f5b742; --liq:#4fd3dd; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b1411; --surface:#111d19; --surface-2:#172722; --fg:#e4eee9; --muted:#93a8a0; --line:#25382f;
+  --accent:#3fcf8e; --accent-soft:#163a2b; --ink:#06100d;
+  --up:#4ade80; --down:#f87171; --warn:#f5b742; --warn-soft:#3a2c10; --bad-soft:#3d1a17; --ok-soft:#14352a;
+  --pre:#7ea2ff; --ipca:#c39bff; --pos:#3fcf8e; --iso:#f5b742; --liq:#4fd3dd; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.01em}
+.num,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* masthead */
+.mast{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;padding-block:28px 18px;border-bottom:2px solid var(--fg)}
+.mast h1{font-size:clamp(34px,6vw,58px);font-weight:800;line-height:.95}
+.mast h1 span{color:var(--accent)}
+.mast .meta{text-align:right;display:grid;gap:2px}
+.mast .meta b{font-family:var(--display);font-size:18px}
+.tbtn{font:500 12px var(--mono);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+
+/* ticker */
+.ticker{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-bottom:1px solid var(--line)}
+.tk{padding:12px 14px 12px 0;display:grid;gap:2px;min-width:0}
+.tk+.tk{padding-left:14px;border-left:1px solid var(--line)}
+.tk .v{font:500 22px var(--mono);font-variant-numeric:tabular-nums}
+.tk .d{font:12px var(--mono)}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--muted)}
+
+section{padding-top:36px}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:14px}
+.sh h2{font-size:26px;font-weight:700}
+.sh p{margin:0;color:var(--muted);font-size:13px}
+
+/* TL;DR + termômetros */
+.brief{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.brief ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.gauges{display:grid;gap:12px}
+.g{display:grid;grid-template-columns:110px 1fr 46px;align-items:center;gap:10px;font-size:13px}
+.g .bar{height:10px;border-radius:5px;background:var(--surface-2);position:relative;overflow:hidden}
+.g .bar i{position:absolute;inset:0 auto 0 0;border-radius:5px}
+.g .why{grid-column:2/4;color:var(--muted);font-size:12px;margin-top:-6px}
+
+/* top 3 */
+.top{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;align-content:start;min-width:0}
+.card .rk{display:flex;justify-content:space-between;align-items:center}
+.card .rk b{font:800 34px var(--display);color:var(--accent);line-height:1}
+.card .rate{font:500 28px var(--mono);font-variant-numeric:tabular-nums;line-height:1.1}
+.card h3{font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 11px var(--mono);padding:3px 8px;border-radius:999px;background:var(--surface-2);color:var(--fg);white-space:nowrap}
+.chip.where{background:var(--accent-soft);color:var(--accent);font-weight:600;white-space:normal}
+.chip.sov{background:var(--ok-soft)} .chip.fgc{background:var(--accent-soft)} .chip.risk{background:var(--bad-soft)} .chip.promo{background:var(--warn-soft)}
+.card .why{color:var(--muted);font-size:13px}
+.card .net{border-top:1px dashed var(--line);padding-top:8px;font-size:13px;display:flex;justify-content:space-between}
+
+/* simulador */
+.sim{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;grid-template-columns:280px 1fr;gap:24px}
+.ctrl{display:grid;gap:14px;align-content:start}
+.ctrl label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+.ctrl input[type=number]{font:500 18px var(--mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);width:100%;box-sizing:border-box}
+.ctrl input[type=range]{width:100%;accent-color:var(--accent)}
+.ctrl output{font:500 14px var(--mono);color:var(--fg)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.fchip{font:500 12px var(--mono);border:1px solid var(--line);background:var(--bg);color:var(--fg);padding:6px 10px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true],.fchip[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.simres{min-width:0}
+.simrow{display:grid;grid-template-columns:minmax(120px,210px) 1fr 110px;gap:10px;align-items:center;padding:5px 0;font-size:13px}
+.simrow .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.simrow .nm small{display:block;color:var(--muted);font-size:11px}
+.simrow .track{height:14px;background:var(--surface-2);border-radius:4px;overflow:hidden}
+.simrow .track i{display:block;height:100%;border-radius:4px;transition:width .35s ease}
+.simrow .val{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.simrow.na{opacity:.45}
+.note{font-size:12px;color:var(--muted)}
+
+/* ranking */
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;align-items:center}
+.filters input[type=search]{font:14px var(--body);padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);min-width:0;flex:1 1 180px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+th[aria-sort=ascending]::after{content:" ↑"} th[aria-sort=descending]::after{content:" ↓"}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.r{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cat{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.old{color:var(--warn);font-size:11px;font-family:var(--mono)}
+
+/* curva */
+.curves{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0;position:relative}
+.chart svg{display:block;width:100%;height:auto}
+.chart text{fill:var(--muted);font:11px var(--mono)}
+.chart .lbl{fill:var(--fg);font-weight:500}
+.tip{position:absolute;pointer-events:none;background:var(--fg);color:var(--bg);font:12px var(--mono);padding:4px 8px;border-radius:6px;white-space:nowrap}
+
+/* riscos, mudanças, agenda */
+.three{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
+.risk{display:grid;gap:10px}
+.rk-item{display:grid;grid-template-columns:12px 1fr;gap:10px;font-size:13px}
+.dot{width:12px;height:12px;border-radius:50%;margin-top:4px}
+.dot.alto{background:var(--down)} .dot.medio{background:var(--warn)} .dot.info{background:var(--accent)}
+.list{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:13px}
+.list li{display:grid;grid-template-columns:auto 1fr;gap:10px}
+.when{font:500 12px var(--mono);background:var(--surface-2);border-radius:6px;padding:2px 6px;height:fit-content;white-space:nowrap}
+.tip-box{background:var(--accent-soft);border-radius:14px;padding:18px;display:grid;gap:6px}
+.tip-box code{font-family:var(--mono);background:var(--surface);padding:2px 6px;border-radius:4px}
+.spark{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.sp{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:4px}
+.sp svg{width:100%;height:40px}
+.src{columns:2 280px;font-size:12px;padding-left:18px}
+.src li{break-inside:avoid;margin-bottom:4px}
+footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size:12px;color:var(--muted)}
+
+@media (max-width:860px){.top,.curves,.three,.brief{grid-template-columns:1fr}.sim{grid-template-columns:1fr}}
+@media (max-width:520px){.simrow{grid-template-columns:110px 1fr 84px}.mast .meta{text-align:left}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <div class="eyebrow" id="ed-n">Edição diária</div>
+      <h1>Radar <span>Renda Fixa</span></h1>
+    </div>
+    <div class="meta">
+      <b id="ed-date">—</b>
+      <span class="eyebrow" id="ed-time">—</span>
+      <button class="tbtn" id="theme" type="button">Tema: sistema</button>
+    </div>
+  </header>
+  <div class="ticker" id="ticker"></div>
+
+  <section id="resumo">
+    <div class="sh"><h2>Em 30 segundos</h2><p>Onde está a vantagem hoje, na leitura do agente</p></div>
+    <div class="brief">
+      <ol id="tldr"></ol>
+      <div class="gauges" id="gauges"></div>
+    </div>
+  </section>
+
+  <section id="top3">
+    <div class="sh"><h2>Top 3 do dia</h2><p>Melhor relação entre taxa, risco e liquidez</p></div>
+    <div class="top" id="topcards"></div>
+  </section>
+
+  <section id="simulador">
+    <div class="sh"><h2>Simulador</h2><p>Quanto sobra no bolso, já descontado o IR da tabela regressiva</p></div>
+    <div class="sim">
+      <div class="ctrl">
+        <label for="amt">Valor aplicado (R$)<input id="amt" type="number" min="100" step="100" value="10000"></label>
+        <div><div class="note" style="margin-bottom:6px">Prazo</div>
+          <div class="seg" id="terms"></div></div>
+        <label for="cdi">CDI médio no período: <output id="cdi-o"></output><input id="cdi" type="range" min="9" max="16" step="0.05"></label>
+        <label for="ipca">IPCA médio no período: <output id="ipca-o"></output><input id="ipca" type="range" min="2" max="8" step="0.05"></label>
+        <div><div class="note" style="margin-bottom:6px">Mostrar</div>
+          <div class="seg" id="simf">
+            <button type="button" data-v="all" aria-pressed="true">Tudo</button>
+            <button type="button" data-v="safe" aria-pressed="false">Só Tesouro e FGC</button>
+            <button type="button" data-v="liq" aria-pressed="false">Liquidez diária</button>
+          </div></div>
+        <p class="note">Estimativa para levar até o fim do prazo escolhido. Prefixado e IPCA+ do Tesouro vendidos antes do vencimento recebem o preço do dia. Não inclui custódia da B3.</p>
+      </div>
+      <div class="simres" id="simres" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="sh"><h2>Todas as ofertas</h2><p>Clique no cabeçalho para ordenar</p></div>
+    <div class="filters" id="cats"></div>
+    <div class="tbl"><table id="tbl"><thead><tr>
+      <th data-k="nome">Produto</th><th data-k="onde">Onde comprar</th><th data-k="sort" aria-sort="descending">Taxa</th><th data-k="prazo">Prazo</th><th data-k="garantia">Garantia</th><th data-k="net1">Líquido 1 ano*</th><th data-k="data">Data</th>
+    </tr></thead><tbody></tbody></table></div>
+    <p class="note">*Para R$ 10.000, com o CDI e o IPCA escolhidos no simulador. Taxas com mais de 3 dias aparecem marcadas.</p>
+  </section>
+
+  <section id="curva">
+    <div class="sh"><h2>Curva do Tesouro</h2><p>Taxa por vencimento, com a variação desde a última edição</p></div>
+    <div class="curves">
+      <div class="chart" id="c-pre"></div>
+      <div class="chart" id="c-ipca"></div>
+    </div>
+    <div class="spark" id="spark" style="margin-top:14px"></div>
+  </section>
+
+  <section id="radar">
+    <div class="three">
+      <div><div class="sh"><h2>Radar de risco</h2></div><div class="risk" id="alerts"></div></div>
+      <div><div class="sh"><h2>O que mudou</h2></div><ul class="list" id="changes"></ul></div>
+      <div><div class="sh"><h2>Agenda</h2></div><ul class="list" id="agenda"></ul></div>
+    </div>
+  </section>
+
+  <section id="dica">
+    <div class="tip-box" id="tip"></div>
+  </section>
+
+  <section id="fontes">
+    <div class="sh"><h2>Fontes</h2></div>
+    <ul class="src" id="sources"></ul>
+  </section>
+
+  <footer>Este relatório é gerado automaticamente por IA para fins educacionais e não é recomendação de investimento. Confira as taxas na plataforma antes de investir.</footer>
+</div>
+
+<!-- DADOS DA EDIÇÃO: o agente diário substitui apenas este bloco JSON. -->
+<script type="application/json" id="radar-data">
+{
+  "edition": {"n": 2, "date": "2026-11-12", "label": "quinta-feira, 12 de novembro de 2026", "time": "Enviado às 10h · Tesouro com taxas de 11/11"},
+  "macro": {"selic": 13.75, "cdi": 13.65, "ipcaMes": 0.14, "ipca12m": 4.63, "ipca12mPrev": 4.58, "focusSelic2026": 13.75, "focusSelic2027": 12.5, "focusIpca2026": 5.22, "focusIpca2027": 4.9, "copomDate": "2026-12-09", "copomLabel": "8 e 9/12"},
+  "tldr": [
+    "O IPCA de outubro veio em 0,14% (4,63% em 12 meses), abaixo dos 4,74% esperados. Isso ajuda os prefixados.",
+    "O Tesouro Prefixado 2029 paga 14,63% ao ano, quase o mesmo que o melhor CDB prefixado da XP (14,65%), com risco do Tesouro e resgate diário.",
+    "A Selic fica em 13,75% pelo menos até o Copom de 9/12. Para a reserva, até 120% do CDI no Mercado Pago ou no Nubank, com condições."
+  ],
+  "gauges": [
+    {"nome": "Pós (CDI)", "nota": 8, "cor": "pos", "why": "Selic alta e estável até dezembro; ideal para reserva e curto prazo."},
+    {"nome": "Prefixado", "nota": 8, "cor": "pre", "why": "Taxas de 14,6% a 15,1% contra Selic esperada de 12,5% em 2027."},
+    {"nome": "IPCA+", "nota": 7, "cor": "ipca", "why": "Juro real acima de 7,4% é historicamente alto, mas oscila muito antes do vencimento."}
+  ],
+  "top3": ["td-pre-2029", "td-ipca-2032", "mp-cofrinho"],
+  "topWhy": {
+    "td-pre-2029": "Trava cerca de 14,6% por 3 anos enquanto o mercado espera cortes da Selic em 2027. Paga quase o mesmo que o melhor CDB prefixado, com garantia do Tesouro.",
+    "td-ipca-2032": "Juro real maior que o do IPCA+ 2040 e prazo mais curto, então oscila menos. Protege da inflação, que segue acima do teto da meta.",
+    "mp-cofrinho": "Resgate imediato, FGC e 120% do CDI para quem assina o Meli+ (até R$ 10 mil). Sem condições, o PicPay paga 102%."
+  },
+  "offers": [
+    {"id": "bv-liq", "nome": "CDB liquidez diária", "emissor": "Banco BV", "onde": "Banco BV", "cat": "liq", "idx": "cdi", "taxa": 130, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": true, "risco": "medio", "nota": "Promoção para novos clientes", "data": "2026-10-31", "fonte": "iDinheiro"},
+    {"id": "mp-cofrinho", "nome": "Cofrinho", "emissor": "Mercado Pago", "onde": "Mercado Pago", "cat": "liq", "idx": "cdi", "taxa": 120, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Com Meli+, até R$ 10 mil", "data": "2026-10-06", "fonte": "Patrimo"},
+    {"id": "nu-turbo", "nome": "Caixinha Turbo", "emissor": "Nubank", "onde": "Nubank", "cat": "liq", "idx": "cdi", "taxa": 115, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Movimentando R$ 900/mês, até R$ 5 mil; 120% para Nubank+", "data": "2026-10-06", "fonte": "Me Poupe!"},
+    {"id": "dayc-liq", "nome": "CDB liquidez diária", "emissor": "Daycoval", "onde": "Daycoval", "cat": "liq", "idx": "cdi", "taxa": 104, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Mínimo de R$ 1.000", "data": "2026-10-31", "fonte": "InfinitePay"},
+    {"id": "picpay", "nome": "Cofrinho", "emissor": "PicPay", "onde": "PicPay", "cat": "liq", "idx": "cdi", "taxa": 102, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Sem condições", "data": "2026-10-06", "fonte": "Patrimo"},
+    {"id": "td-selic-2031", "nome": "Tesouro Selic 2031", "emissor": "Tesouro Nacional", "onde": "Tesouro Direto (qualquer corretora)", "cat": "tesouro", "idx": "selic", "taxa": 0.1072, "prazo": "2031", "liq": true, "garantia": "Tesouro", "isento": false, "promo": false, "risco": "baixo", "nota": "Selic + 0,1072%", "data": "2026-11-10", "fonte": "EuQueroInvestir"},
+    {"id": "infinite-cdb", "nome": "CDB", "emissor": "InfinitePay", "onde": "InfinitePay", "cat": "pos", "idx": "cdi", "taxa": 111.11, "prazo": "360 ou 720 dias", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-10-31", "fonte": "InfinitePay"},
+    {"id": "xp-pos", "nome": "CDB pós", "emissor": "Emissor não divulgado", "onde": "XP", "cat": "pos", "idx": "cdi", "taxa": 105, "prazo": "12 meses", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "InfoMoney"},
+    {"id": "sofisa", "nome": "CDB", "emissor": "Sofisa", "onde": "Sofisa Direto", "cat": "pos", "idx": "cdi", "taxa": 105, "prazo": "3 anos (liquidez diária)", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-10-31", "fonte": "InfinitePay"},
+    {"id": "xp-pre", "nome": "CDB prefixado", "emissor": "Emissor não divulgado", "onde": "XP", "cat": "pre", "idx": "pre", "taxa": 14.65, "prazo": "Mais de 12 meses", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "InfoMoney", "delta": 0.45},
+    {"id": "td-pre-2029", "nome": "Tesouro Prefixado 2029", "emissor": "Tesouro Nacional", "onde": "Tesouro Direto (qualquer corretora)", "cat": "tesouro", "idx": "pre", "taxa": 14.63, "prazo": "2029", "liq": true, "garantia": "Tesouro", "isento": false, "promo": false, "risco": "baixo", "nota": "Preço oscila antes do vencimento", "data": "2026-11-11", "fonte": "EuQueroInvestir", "delta": -0.07},
+    {"id": "bancoxp-pre", "nome": "CDB prefixado", "emissor": "Banco XP", "onde": "XP", "cat": "pre", "idx": "pre", "taxa": 14.42, "prazo": "nov/2028", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Novo na lista", "data": "2026-11-11", "fonte": "InfoMoney"},
+    {"id": "td-pre-2032", "nome": "Tesouro Prefixado 2032", "emissor": "Tesouro Nacional", "onde": "Tesouro Direto (qualquer corretora)", "cat": "tesouro", "idx": "pre", "taxa": 15.08, "prazo": "2032", "liq": true, "garantia": "Tesouro", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "EuQueroInvestir", "delta": -0.07},
+    {"id": "xp-ipca", "nome": "CDB IPCA+", "emissor": "Emissor não divulgado", "onde": "XP", "cat": "ipca", "idx": "ipca", "taxa": 8.6, "prazo": "Mais de 1 ano", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-06", "fonte": "Agora Litoral"},
+    {"id": "genial-ipca", "nome": "CDB IPCA+", "emissor": "Não divulgado", "onde": "Genial", "cat": "ipca", "idx": "ipca", "taxa": 8.35, "prazo": "2030", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Carteira recomendada de novembro", "data": "2026-11-02", "fonte": "Genial"},
+    {"id": "td-ipca-2032", "nome": "Tesouro IPCA+ 2032", "emissor": "Tesouro Nacional", "onde": "Tesouro Direto (qualquer corretora)", "cat": "tesouro", "idx": "ipca", "taxa": 7.66, "prazo": "2032", "liq": true, "garantia": "Tesouro", "isento": false, "promo": false, "risco": "baixo", "nota": "Outra fonte: 7,68%", "data": "2026-11-11", "fonte": "EuQueroInvestir", "delta": -0.07},
+    {"id": "c6-ipca", "nome": "CDB IPCA+", "emissor": "C6 Bank", "onde": "C6 Bank", "cat": "ipca", "idx": "ipca", "taxa": 7.05, "prazo": "1 ano", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-05", "fonte": "Meelion"},
+    {"id": "brb-lci", "nome": "LCI", "emissor": "BRB", "onde": "Plataformas parceiras", "cat": "isento", "idx": "cdi", "taxa": 106.5, "prazo": "Carência mínima", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "alto", "nota": "Risco de crédito considerável", "data": "2026-11-03", "fonte": "Investidor10"},
+    {"id": "original-lca", "nome": "LCA", "emissor": "Banco Original", "onde": "Banco Original", "cat": "isento", "idx": "cdi", "taxa": 93, "prazo": "Carência mínima", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-03", "fonte": "Investidor10"},
+    {"id": "asa-lca", "nome": "LCA", "emissor": "ASA", "onde": "XP", "cat": "isento", "idx": "cdi", "taxa": 90, "prazo": "Carência mínima", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "medio", "nota": "Novo na lista", "data": "2026-11-11", "fonte": "InfoMoney"},
+    {"id": "xp-lca-pre", "nome": "LCA prefixada", "emissor": "Não divulgado", "onde": "XP", "cat": "isento", "idx": "pre", "taxa": 11.3, "prazo": "1 ano", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "InfoMoney"},
+    {"id": "btg-lca-ipca", "nome": "LCA IPCA+", "emissor": "BTG Pactual", "onde": "XP", "cat": "isento", "idx": "ipca", "taxa": 4.64, "prazo": "12 meses", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "InfoMoney"}
+  ],
+  "tesouro": {
+    "pre": [{"t": "2029", "taxa": 14.63, "prev": 14.70, "data": "11/11"}, {"t": "2032", "taxa": 15.08, "prev": 15.15, "data": "11/11"}, {"t": "2037 JS", "taxa": 15.02, "prev": 15.02, "data": "11/11"}],
+    "ipca": [{"t": "Renda+ 2030", "taxa": 7.72, "prev": null, "data": "03/11"}, {"t": "2032", "taxa": 7.66, "prev": 7.73, "data": "11/11"}, {"t": "2040", "taxa": 7.46, "prev": 7.46, "data": "10/11"}, {"t": "2050", "taxa": 7.47, "prev": 7.47, "data": "11/11"}]
+  },
+  "history": [
+    {"date": "2026-11-11", "pre2029": 14.70, "ipca2032": 7.73, "cdbPreXP": 14.20, "ipca12m": 4.58},
+    {"date": "2026-11-12", "pre2029": 14.63, "ipca2032": 7.66, "cdbPreXP": 14.65, "ipca12m": 4.63}
+  ],
+  "alerts": [
+    {"nivel": "alto", "titulo": "LCI do BRB a 106,5% do CDI", "texto": "O Investidor10 classifica o risco de crédito como considerável. Se investir, fique dentro do limite do FGC."},
+    {"nivel": "alto", "titulo": "PagBank a 130% do CDI", "texto": "Essa taxa só vale depois de 18 meses. Quem resgatar antes de 1 ano recebe 30% do CDI."},
+    {"nivel": "medio", "titulo": "Taxas acima de 130% do CDI", "texto": "Podem indicar um emissor frágil, como no caso do Banco Master. Antes de comprar, confira o rating e o Índice de Basileia (acima de 15%)."},
+    {"nivel": "medio", "titulo": "Marcação a mercado", "texto": "O preço de prefixados e IPCA+ longos oscila com o fiscal, as eleições e os juros dos EUA. A taxa contratada só está garantida no vencimento."},
+    {"nivel": "info", "titulo": "Limite do FGC", "texto": "Até R$ 250 mil por CPF por instituição, com teto de R$ 1 milhão a cada 4 anos. O Tesouro Direto não depende do FGC."},
+    {"nivel": "info", "titulo": "Isenção de LCI e LCA", "texto": "O governo discute acabar com a isenção. Por enquanto ela vale para pessoa física, mas há carência mínima."}
+  ],
+  "changes": [
+    {"tag": "IPCA", "texto": "Outubro fechou em 0,14% e 4,63% em 12 meses, abaixo do esperado (4,74%)."},
+    {"tag": "Copom", "texto": "Data confirmada: reunião em 8 e 9/12, com decisão no dia 9 às 18h30."},
+    {"tag": "Tesouro", "texto": "Prefixado 2029 recuou de 14,70% para 14,63%. IPCA+ 2032 recuou de 7,73% para 7,66%."},
+    {"tag": "XP", "texto": "O CDB prefixado mais alto subiu de 14,20% para 14,65%. Entraram LCA da ASA, LCA do BTG e CDB do Banco XP."},
+    {"tag": "Top 3", "texto": "O IPCA+ 2032 entrou no lugar do IPCA+ 2040."}
+  ],
+  "agenda": [
+    {"data": "16/11", "evento": "Boletim Focus"},
+    {"data": "09/12", "evento": "Decisão do Copom, às 18h30"},
+    {"data": "15/12", "evento": "Ata do Copom, às 8h"}
+  ],
+  "dica": {"titulo": "Como comparar LCI/LCA com CDB", "texto": "Divida a taxa isenta por (1 − IR). Em 1 ano o IR é 17,5%, então uma LCA de 90% do CDI equivale a um CDB de 90 ÷ 0,825 = 109% do CDI. Se o CDB pagar mais que isso, ele rende mais."},
+  "sources": [
+    {"nome": "Brasil 247: IPCA de outubro", "url": "https://www.brasil247.com/economia/ipca-desacelera-fica-em-014-em-outubro-e-acumula-alta-de-463-em-12-meses/"},
+    {"nome": "Melhor Investimento: IPCA abaixo do esperado", "url": "https://melhorinvestimento.net/noticias/ipca-de-outubro-2026"},
+    {"nome": "Valor Final: calendário do Copom", "url": "https://valorfinal.com.br/copom"},
+    {"nome": "Sou Brasília: Copom mantém a Selic", "url": "https://soubrasilia.com/copom-mantem-selic-13-75-unanimidade-4-novembro-2026/"},
+    {"nome": "Sou Brasília: Boletim Focus de 09/11", "url": "https://soubrasilia.com/boletim-focus-9-novembro-2026-selic-13-75-ipca-4-90-2027-pib-1-75-dolar-5-35/"},
+    {"nome": "EuQueroInvestir: Tesouro Direto em 11/11", "url": "https://euqueroinvestir.com/tesouro-direto/tesouro-direto-hoje-prefixados-caem-ajuste-fiscal"},
+    {"nome": "InfoMoney: Renda Fixa Hoje na XP (11/11)", "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-11112026/"},
+    {"nome": "Agora Litoral: taxas da XP (06/11)", "url": "https://agoralitoral.com.br/2026/11/06/renda-fixa-hoje-veja-taxas-de-cdbs-lcis-e-lcas-na-xp/"},
+    {"nome": "Creditas: CDI hoje", "url": "https://www.creditas.com/exponencial/cdi-hoje-qual-rendimento-cdi/"},
+    {"nome": "iDinheiro: CDB com liquidez diária", "url": "https://www.idinheiro.com.br/investimentos/melhor-cdb-liquidez-diaria-hoje/"},
+    {"nome": "InfinitePay: ranking de CDB", "url": "https://www.infinitepay.io/blog/qual-o-melhor-banco-para-investir-em-cdb"},
+    {"nome": "Investidor10: LCI e LCA de novembro", "url": "https://investidor10.com.br/noticias/taxas-em-lcas-e-lcis-pagam-ate-125-do-cdi-em-2026-equivalente-a-15-ao-ano-123779/"},
+    {"nome": "Genial: carteira de renda fixa", "url": "https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/renda-fixa/Carteiras-Recomendadas-Renda-Fixa/"},
+    {"nome": "Me Poupe!: qual banco rende mais", "url": "https://mepoupe.com/dicas-de-riqueza/qual-banco-rende-mais/"},
+    {"nome": "Patrimo: qual conta rende mais", "url": "https://www.patrimo.app/blog/qual-conta-rende-mais-2026"},
+    {"nome": "Meelion: renda fixa na eleição", "url": "https://www.meelion.com/blog/mercado-financeiro/eleicao-2026-renda-fixa-pos-ipca/"},
+    {"nome": "Adriano Freire: risco de banco médio", "url": "https://www.adrianofreire.com.br/blog/cdb-banco-medio-vale-a-pena-2026"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  const D = JSON.parse(document.getElementById('radar-data').textContent);
+  const $ = s => document.querySelector(s);
+  const el = (t, a = {}, ...kids) => { const e = document.createElement(t); for (const k in a) { if (k === 'class') e.className = a[k]; else if (k === 'style') e.style.cssText = a[k]; else e.setAttribute(k, a[k]); } kids.flat().forEach(k => k != null && e.append(k)); return e; };
+  const pct = (v, d = 2) => v.toLocaleString('pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d}) + '%';
+  const brl = v => v.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL', maximumFractionDigits: 0});
+  const CAT = {liq: ['Liquidez diária', 'var(--liq)'], pos: ['Pós (CDI)', 'var(--pos)'], pre: ['Prefixado', 'var(--pre)'], ipca: ['IPCA+', 'var(--ipca)'], isento: ['Isento de IR', 'var(--iso)'], tesouro: ['Tesouro Direto', 'var(--fg)']};
+  const today = new Date(D.edition.date + 'T12:00:00');
+
+  // tema
+  const themes = ['sistema', 'claro', 'escuro'];
+  let ti = 0; try { ti = Math.max(0, themes.indexOf(localStorage.getItem('rrf-theme') || 'sistema')); } catch (e) {}
+  const applyTheme = () => { const t = themes[ti]; if (t === 'sistema') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', t === 'claro' ? 'light' : 'dark'); $('#theme').textContent = 'Tema: ' + t; };
+  $('#theme').onclick = () => { ti = (ti + 1) % 3; try { localStorage.setItem('rrf-theme', themes[ti]); } catch (e) {} applyTheme(); };
+  applyTheme();
+
+  // cabeçalho e ticker
+  $('#ed-n').textContent = 'Edição diária · nº ' + D.edition.n;
+  $('#ed-date').textContent = D.edition.label;
+  $('#ed-time').textContent = D.edition.time;
+  const M = D.macro;
+  const days = Math.round((new Date(M.copomDate + 'T12:00:00') - today) / 864e5);
+  const H = D.history, last = H[H.length - 1], prev = H.length > 1 ? H[H.length - 2] : null;
+  const dlt = (k) => prev ? +(last[k] - prev[k]).toFixed(2) : null;
+  const delta = (v, suf = ' p.p.') => v == null ? el('span', {class: 'd flat'}, 'sem comparação') : el('span', {class: 'd ' + (v > 0 ? 'up' : v < 0 ? 'down' : 'flat')}, (v > 0 ? '▲ ' : v < 0 ? '▼ ' : '= ') + (v === 0 ? 'estável' : Math.abs(v).toLocaleString('pt-BR') + suf));
+  const tks = [
+    ['Selic', pct(M.selic), el('span', {class: 'd flat'}, 'mantida em 04/11')],
+    ['CDI', pct(M.cdi), el('span', {class: 'd flat'}, 'ao ano')],
+    ['IPCA 12 meses', pct(M.ipca12m), delta(+(M.ipca12m - M.ipca12mPrev).toFixed(2))],
+    ['Prefixado 2029', pct(last.pre2029), delta(dlt('pre2029'))],
+    ['IPCA+ 2032', pct(last.ipca2032), delta(dlt('ipca2032'))],
+    ['Próximo Copom', days + ' dias', el('span', {class: 'd flat'}, M.copomLabel)]
+  ];
+  tks.forEach(([k, v, d]) => $('#ticker').append(el('div', {class: 'tk'}, el('span', {class: 'eyebrow'}, k), el('span', {class: 'v'}, v), d)));
+
+  // resumo
+  D.tldr.forEach(t => $('#tldr').append(el('li', {}, t)));
+  D.gauges.forEach(g => $('#gauges').append(el('div', {class: 'g'},
+    el('b', {}, g.nome),
+    el('div', {class: 'bar', role: 'img', 'aria-label': g.nome + ': ' + g.nota + ' de 10'}, el('i', {style: 'width:' + g.nota * 10 + '%;background:var(--' + g.cor + ')'})),
+    el('span', {class: 'num'}, g.nota + '/10'),
+    el('span', {class: 'why'}, g.why))));
+
+  // cálculo
+  const state = {amt: 10000, months: 12, cdi: M.cdi, ipca: M.focusIpca2027, f: 'all', cat: 'all', q: '', sort: 'sort', dir: -1};
+  const irRate = m => { const d = m * 30.4; return d <= 180 ? .225 : d <= 360 ? .2 : d <= 720 ? .175 : .15; };
+  const annual = (o, s) => {
+    if (o.idx === 'cdi') { const daily = Math.pow(1 + s.cdi / 100, 1 / 252) - 1; return Math.pow(1 + daily * o.taxa / 100, 252) - 1; }
+    if (o.idx === 'selic') return (1 + s.cdi / 100 + 0.001) * (1 + o.taxa / 100) - 1;
+    if (o.idx === 'pre') return o.taxa / 100;
+    return (1 + s.ipca / 100) * (1 + o.taxa / 100) - 1;
+  };
+  const netGain = (o, s, amt = s.amt, m = s.months) => { const g = amt * (Math.pow(1 + annual(o, s), m / 12) - 1); return o.isento ? g : g * (1 - irRate(m)); };
+  const rateLabel = o => o.idx === 'cdi' ? pct(o.taxa, o.taxa % 1 ? 2 : 0).replace('%', '% CDI') : o.idx === 'selic' ? 'Selic + ' + pct(o.taxa, 4) : o.idx === 'pre' ? pct(o.taxa) + ' a.a.' : 'IPCA + ' + pct(o.taxa);
+  const gChip = o => el('span', {class: 'chip ' + (o.garantia === 'Tesouro' ? 'sov' : o.garantia === 'FGC' ? 'fgc' : 'risk')}, o.garantia === 'Tesouro' ? 'Garantia do Tesouro' : o.garantia === 'FGC' ? 'FGC' : 'Sem FGC');
+  const ageDays = o => Math.round((today - new Date(o.data + 'T12:00:00')) / 864e5);
+  const fmtDate = s => s.slice(8, 10) + '/' + s.slice(5, 7);
+  const byId = Object.fromEntries(D.offers.map(o => [o.id, o]));
+
+  // top 3
+  D.top3.forEach((id, i) => {
+    const o = byId[id]; if (!o) return;
+    $('#topcards').append(el('article', {class: 'card', id: 'top-' + id},
+      el('div', {class: 'rk'}, el('b', {}, String(i + 1)), el('span', {class: 'eyebrow'}, CAT[o.cat][0])),
+      el('h3', {}, o.nome + (o.cat === 'tesouro' ? '' : ' · ' + o.emissor)),
+      el('div', {class: 'rate'}, rateLabel(o)),
+      el('div', {class: 'chips'}, el('span', {class: 'chip where'}, 'Onde: ' + o.onde), gChip(o), el('span', {class: 'chip'}, o.liq ? 'Resgate diário' : 'No vencimento')),
+      el('p', {class: 'why', style: 'margin:0'}, D.topWhy[id] || o.nota),
+      el('div', {class: 'net'}, el('span', {}, 'R$ 10 mil em 1 ano'), el('b', {class: 'num', 'data-net': id}, ''))));
+  });
+
+  // simulador
+  const TERMS = [[6, '6 meses'], [12, '1 ano'], [24, '2 anos'], [36, '3 anos']];
+  TERMS.forEach(([m, l]) => { const b = el('button', {type: 'button', 'aria-pressed': String(m === 12)}, l); b.onclick = () => { state.months = m; $('#terms').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true'); render(); }; $('#terms').append(b); });
+  $('#cdi').value = state.cdi; $('#ipca').value = state.ipca;
+  $('#amt').oninput = e => { state.amt = Math.max(0, +e.target.value || 0); render(); };
+  $('#cdi').oninput = e => { state.cdi = +e.target.value; render(); };
+  $('#ipca').oninput = e => { state.ipca = +e.target.value; render(); };
+  $('#simf').querySelectorAll('button').forEach(b => b.onclick = () => { state.f = b.dataset.v; $('#simf').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); });
+
+  // filtros do ranking
+  const cats = [['all', 'Todas']].concat(Object.entries(CAT).map(([k, v]) => [k, v[0]]));
+  cats.forEach(([k, l]) => { const b = el('button', {type: 'button', class: 'fchip', 'aria-pressed': String(k === 'all')}, l); b.onclick = () => { state.cat = k; $('#cats').querySelectorAll('.fchip').forEach(x => x.setAttribute('aria-pressed', String(x === b))); renderTable(); }; $('#cats').append(b); });
+  const q = el('input', {type: 'search', id: 'q', placeholder: 'Buscar banco ou produto', 'aria-label': 'Buscar banco ou produto'}); q.oninput = () => { state.q = q.value.toLowerCase(); renderTable(); }; $('#cats').append(q);
+  document.querySelectorAll('#tbl th').forEach(th => th.onclick = () => { const k = th.dataset.k; state.dir = state.sort === k ? -state.dir : -1; state.sort = k; document.querySelectorAll('#tbl th').forEach(x => x.removeAttribute('aria-sort')); th.setAttribute('aria-sort', state.dir < 0 ? 'descending' : 'ascending'); renderTable(); });
+
+  function render() {
+    $('#cdi-o').textContent = pct(state.cdi); $('#ipca-o').textContent = pct(state.ipca);
+    let list = D.offers.filter(o => state.f === 'all' || (state.f === 'safe' ? (o.garantia === 'Tesouro' || o.garantia === 'FGC') && o.risco !== 'alto' : o.liq));
+    const rows = list.map(o => ({o, v: netGain(o, state)})).sort((a, b) => b.v - a.v);
+    const max = Math.max(...rows.map(r => r.v), 1);
+    const box = $('#simres'); box.textContent = '';
+    box.append(el('div', {class: 'note', style: 'margin-bottom:8px'}, 'Ganho líquido de ' + brl(state.amt) + ' em ' + TERMS.find(t => t[0] === state.months)[1] + ' · IR de ' + pct(irRate(state.months) * 100, 1).replace(',0', '') + ' (isentos não pagam)'));
+    rows.forEach(({o, v}) => box.append(el('div', {class: 'simrow' + (o.risco === 'alto' || o.promo ? ' na' : '')},
+      el('div', {class: 'nm', title: o.nome + ' · ' + o.emissor}, o.nome + ' · ' + o.emissor, el('small', {}, rateLabel(o) + ' · ' + o.onde + (o.promo ? ' · promoção' : '') + (o.risco === 'alto' ? ' · risco alto' : ''))),
+      el('div', {class: 'track'}, el('i', {style: 'width:' + (v / max * 100).toFixed(1) + '%;background:' + CAT[o.cat][1]})),
+      el('div', {class: 'val'}, '+' + brl(v)))));
+    document.querySelectorAll('[data-net]').forEach(n => n.textContent = '+' + brl(netGain(byId[n.dataset.net], state, 10000, 12)));
+    renderTable();
+  }
+
+  function renderTable() {
+    const tb = $('#tbl tbody'); tb.textContent = '';
+    const s = {...state};
+    let list = D.offers.filter(o => (state.cat === 'all' || o.cat === state.cat) && (!state.q || (o.nome + o.emissor + o.onde).toLowerCase().includes(state.q)))
+      .map(o => ({...o, sort: annual(o, s), net1: netGain(o, s, 10000, 12)}));
+    const k = state.sort;
+    list.sort((a, b) => (typeof a[k] === 'number' ? a[k] - b[k] : String(a[k]).localeCompare(String(b[k]), 'pt-BR')) * state.dir);
+    list.forEach(o => {
+      const age = ageDays(o);
+      tb.append(el('tr', {},
+        el('td', {}, el('span', {class: 'cat', style: 'background:' + CAT[o.cat][1]}), el('b', {}, o.nome), el('br'), el('span', {class: 'note'}, o.emissor + (o.nota ? ' · ' + o.nota : ''))),
+        el('td', {}, el('span', {class: 'chip where'}, o.onde)),
+        el('td', {class: 'r'}, rateLabel(o), o.delta != null ? el('div', {class: o.delta > 0 ? 'up' : o.delta < 0 ? 'down' : 'flat', style: 'font-size:11px'}, (o.delta > 0 ? '▲ ' : o.delta < 0 ? '▼ ' : '') + Math.abs(o.delta).toLocaleString('pt-BR') + ' p.p.') : ''),
+        el('td', {}, o.prazo),
+        el('td', {}, gChip(o), o.risco === 'alto' ? el('span', {class: 'chip risk', style: 'margin-left:4px'}, 'Risco alto') : '', o.promo ? el('span', {class: 'chip promo', style: 'margin-left:4px'}, 'Promoção') : ''),
+        el('td', {class: 'r'}, '+' + brl(o.net1)),
+        el('td', {class: 'r'}, fmtDate(o.data), age > 3 ? el('div', {class: 'old'}, 'há ' + age + ' dias') : '')));
+    });
+  }
+
+  // curvas (SVG desenhado com a largura real do contêiner)
+  const tip = el('div', {class: 'tip', hidden: ''});
+  function drawCurve(id, title, pts, color) {
+    const host = $('#' + id); host.textContent = '';
+    host.append(el('div', {class: 'eyebrow', style: 'margin-bottom:6px'}, title));
+    const W = Math.max(260, host.clientWidth - 32), Hh = 200, pad = {l: 44, r: 14, t: 24, b: 36};
+    const vals = pts.map(p => p.taxa).concat(pts.filter(p => p.prev != null).map(p => p.prev));
+    let lo = Math.min(...vals), hi = Math.max(...vals); const span = Math.max(hi - lo, 0.2); lo -= span * .35; hi += span * .35;
+    const x = i => pad.l + (pts.length === 1 ? 0 : i * (W - pad.l - pad.r) / (pts.length - 1));
+    const y = v => pad.t + (hi - v) / (hi - lo) * (Hh - pad.t - pad.b);
+    const NS = 'http://www.w3.org/2000/svg', s = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+    const svg = s('svg', {viewBox: `0 0 ${W} ${Hh}`, role: 'img', 'aria-label': title});
+    for (let i = 0; i <= 3; i++) { const v = lo + (hi - lo) * i / 3; svg.append(s('line', {x1: pad.l, x2: W - pad.r, y1: y(v), y2: y(v), stroke: 'var(--line)', 'stroke-width': 1})); const t = s('text', {x: pad.l - 6, y: y(v) + 4, 'text-anchor': 'end'}); t.textContent = v.toFixed(2).replace('.', ','); svg.append(t); }
+    const prevPts = pts.filter(p => p.prev != null);
+    if (prevPts.length > 1) svg.append(s('polyline', {points: pts.map((p, i) => p.prev != null ? x(i) + ',' + y(p.prev) : '').filter(Boolean).join(' '), fill: 'none', stroke: 'var(--muted)', 'stroke-width': 1.5, 'stroke-dasharray': '4 4'}));
+    svg.append(s('polyline', {points: pts.map((p, i) => x(i) + ',' + y(p.taxa)).join(' '), fill: 'none', stroke: color, 'stroke-width': 2.5}));
+    pts.forEach((p, i) => {
+      const c = s('circle', {cx: x(i), cy: y(p.taxa), r: 5, fill: color, stroke: 'var(--surface)', 'stroke-width': 2, tabindex: 0});
+      const show = () => { tip.hidden = false; tip.textContent = p.t + ': ' + pct(p.taxa) + (p.prev != null ? ' (antes ' + pct(p.prev) + ')' : '') + ' · ' + p.data; const r = host.getBoundingClientRect(), cr = c.getBoundingClientRect(); host.append(tip); tip.style.left = Math.min(Math.max(0, cr.left - r.left - tip.offsetWidth / 2), r.width - tip.offsetWidth) + 'px'; tip.style.top = (cr.top - r.top - 30) + 'px'; };
+      c.addEventListener('pointerenter', show); c.addEventListener('focus', show); c.addEventListener('pointerleave', () => tip.hidden = true); c.addEventListener('blur', () => tip.hidden = true);
+      svg.append(c);
+      const v = s('text', {x: x(i), y: y(p.taxa) - 10, 'text-anchor': i === 0 ? 'start' : i === pts.length - 1 ? 'end' : 'middle', class: 'lbl'}); v.textContent = p.taxa.toFixed(2).replace('.', ','); svg.append(v);
+      const l = s('text', {x: x(i), y: Hh - 12, 'text-anchor': i === 0 ? 'start' : i === pts.length - 1 ? 'end' : 'middle'}); l.textContent = p.t; svg.append(l);
+    });
+    host.append(svg, el('div', {class: 'note'}, 'Linha cheia: hoje · tracejada: última edição'));
+  }
+  const drawAll = () => { drawCurve('c-pre', 'Prefixados (% ao ano)', D.tesouro.pre, 'var(--pre)'); drawCurve('c-ipca', 'IPCA+ (juro real, % ao ano)', D.tesouro.ipca, 'var(--ipca)'); };
+
+  // histórico (sparklines)
+  [['pre2029', 'Tesouro Prefixado 2029', 'var(--pre)'], ['ipca2032', 'Tesouro IPCA+ 2032', 'var(--ipca)'], ['cdbPreXP', 'Melhor CDB prefixado na XP', 'var(--pos)'], ['ipca12m', 'IPCA em 12 meses', 'var(--warn)']].forEach(([k, l, c]) => {
+    const vs = H.map(h => h[k]); const lo = Math.min(...vs), hi = Math.max(...vs), sp = (hi - lo) || 1;
+    const pts = vs.map((v, i) => (vs.length === 1 ? 50 : i * 100 / (vs.length - 1)) + ',' + (34 - (v - lo) / sp * 28)).join(' ');
+    const box = el('div', {class: 'sp'}, el('span', {class: 'eyebrow'}, l), el('b', {class: 'num', style: 'font-size:18px'}, pct(vs[vs.length - 1])), delta(vs.length > 1 ? +(vs[vs.length - 1] - vs[vs.length - 2]).toFixed(2) : null));
+    box.insertAdjacentHTML('beforeend', `<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`);
+    box.append(el('span', {class: 'note'}, H.length + ' edições de histórico'));
+    $('#spark').append(box);
+  });
+
+  // radar, mudanças, agenda, dica, fontes
+  D.alerts.forEach(a => $('#alerts').append(el('div', {class: 'rk-item'}, el('span', {class: 'dot ' + a.nivel, 'aria-label': 'nível ' + a.nivel}), el('div', {}, el('b', {}, a.titulo), el('br'), el('span', {class: 'note'}, a.texto)))));
+  D.changes.forEach(c => $('#changes').append(el('li', {}, el('span', {class: 'when'}, c.tag), el('span', {}, c.texto))));
+  D.agenda.forEach(a => $('#agenda').append(el('li', {}, el('span', {class: 'when'}, a.data), el('span', {}, a.evento))));
+  $('#tip').append(el('span', {class: 'eyebrow'}, 'Dica do dia'), el('h3', {style: 'font-size:20px'}, D.dica.titulo), el('p', {style: 'margin:0'}, D.dica.texto));
+  D.sources.forEach(s => $('#sources').append(el('li', {}, el('a', {href: s.url, target: '_blank', rel: 'noopener'}, s.nome))));
+
+  render(); drawAll();
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(drawAll, 150); });
+})();
+</script>

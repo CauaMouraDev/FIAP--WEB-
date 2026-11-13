@@ -228,96 +228,766 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <!-- DADOS DA EDIÇÃO: o agente diário substitui apenas este bloco JSON. -->
 <script type="application/json" id="radar-data">
 {
-  "edition": {"n": 2, "date": "2026-11-12", "label": "quinta-feira, 12 de novembro de 2026", "time": "Enviado às 10h · Tesouro com taxas de 11/11"},
-  "macro": {"selic": 13.75, "cdi": 13.65, "ipcaMes": 0.14, "ipca12m": 4.63, "ipca12mPrev": 4.58, "focusSelic2026": 13.75, "focusSelic2027": 12.5, "focusIpca2026": 5.22, "focusIpca2027": 4.9, "copomDate": "2026-12-09", "copomLabel": "8 e 9/12"},
-  "tldr": [
-    "O IPCA de outubro veio em 0,14% (4,63% em 12 meses), abaixo dos 4,74% esperados. Isso ajuda os prefixados.",
-    "O Tesouro Prefixado 2029 paga 14,63% ao ano, quase o mesmo que o melhor CDB prefixado da XP (14,65%), com risco do Tesouro e resgate diário.",
-    "A Selic fica em 13,75% pelo menos até o Copom de 9/12. Para a reserva, até 120% do CDI no Mercado Pago ou no Nubank, com condições."
-  ],
-  "gauges": [
-    {"nome": "Pós (CDI)", "nota": 8, "cor": "pos", "why": "Selic alta e estável até dezembro; ideal para reserva e curto prazo."},
-    {"nome": "Prefixado", "nota": 8, "cor": "pre", "why": "Taxas de 14,6% a 15,1% contra Selic esperada de 12,5% em 2027."},
-    {"nome": "IPCA+", "nota": 7, "cor": "ipca", "why": "Juro real acima de 7,4% é historicamente alto, mas oscila muito antes do vencimento."}
-  ],
-  "top3": ["td-pre-2029", "td-ipca-2032", "mp-cofrinho"],
-  "topWhy": {
-    "td-pre-2029": "Trava cerca de 14,6% por 3 anos enquanto o mercado espera cortes da Selic em 2027. Paga quase o mesmo que o melhor CDB prefixado, com garantia do Tesouro.",
-    "td-ipca-2032": "Juro real maior que o do IPCA+ 2040 e prazo mais curto, então oscila menos. Protege da inflação, que segue acima do teto da meta.",
-    "mp-cofrinho": "Resgate imediato, FGC e 120% do CDI para quem assina o Meli+ (até R$ 10 mil). Sem condições, o PicPay paga 102%."
+ "edition": {
+  "n": 3,
+  "date": "2026-11-13",
+  "label": "sexta-feira, 13 de novembro de 2026",
+  "time": "Enviado às 10h · Tesouro com taxas de 11/11 (fechamento de 12/11 não encontrado)"
+ },
+ "macro": {
+  "selic": 13.75,
+  "cdi": 13.65,
+  "ipcaMes": 0.14,
+  "ipca12m": 4.63,
+  "ipca12mPrev": 4.63,
+  "focusSelic2026": 13.75,
+  "focusSelic2027": 12.5,
+  "focusIpca2026": 5.22,
+  "focusIpca2027": 4.9,
+  "copomDate": "2026-12-09",
+  "copomLabel": "8 e 9/12"
+ },
+ "tldr": [
+  "Os juros futuros subiram em toda a curva em 12/11, puxados pelo fiscal e pelo exterior, mesmo com o IPCA abaixo do esperado. Na XP, CDBs prefixados passaram de 15% ao ano.",
+  "O mercado espera a Selic mantida em 13,75% no Copom de 9/12. O pós-fixado segue forte para a reserva.",
+  "A LCA prefixada do Banco Original paga 12,23% (nov/2027) sem IR, o que equivale a um CDB de cerca de 14,8%."
+ ],
+ "gauges": [
+  {
+   "nome": "Pós (CDI)",
+   "nota": 8,
+   "cor": "pos",
+   "why": "Mercado espera Selic mantida em 13,75% em dezembro; ideal para reserva e curto prazo."
   },
-  "offers": [
-    {"id": "bv-liq", "nome": "CDB liquidez diária", "emissor": "Banco BV", "onde": "Banco BV", "cat": "liq", "idx": "cdi", "taxa": 130, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": true, "risco": "medio", "nota": "Promoção para novos clientes", "data": "2026-10-31", "fonte": "iDinheiro"},
-    {"id": "mp-cofrinho", "nome": "Cofrinho", "emissor": "Mercado Pago", "onde": "Mercado Pago", "cat": "liq", "idx": "cdi", "taxa": 120, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Com Meli+, até R$ 10 mil", "data": "2026-10-06", "fonte": "Patrimo"},
-    {"id": "nu-turbo", "nome": "Caixinha Turbo", "emissor": "Nubank", "onde": "Nubank", "cat": "liq", "idx": "cdi", "taxa": 115, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Movimentando R$ 900/mês, até R$ 5 mil; 120% para Nubank+", "data": "2026-10-06", "fonte": "Me Poupe!"},
-    {"id": "dayc-liq", "nome": "CDB liquidez diária", "emissor": "Daycoval", "onde": "Daycoval", "cat": "liq", "idx": "cdi", "taxa": 104, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Mínimo de R$ 1.000", "data": "2026-10-31", "fonte": "InfinitePay"},
-    {"id": "picpay", "nome": "Cofrinho", "emissor": "PicPay", "onde": "PicPay", "cat": "liq", "idx": "cdi", "taxa": 102, "prazo": "Diária", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Sem condições", "data": "2026-10-06", "fonte": "Patrimo"},
-    {"id": "td-selic-2031", "nome": "Tesouro Selic 2031", "emissor": "Tesouro Nacional", "onde": "Tesouro Direto (qualquer corretora)", "cat": "tesouro", "idx": "selic", "taxa": 0.1072, "prazo": "2031", "liq": true, "garantia": "Tesouro", "isento": false, "promo": false, "risco": "baixo", "nota": "Selic + 0,1072%", "data": "2026-11-10", "fonte": "EuQueroInvestir"},
-    {"id": "infinite-cdb", "nome": "CDB", "emissor": "InfinitePay", "onde": "InfinitePay", "cat": "pos", "idx": "cdi", "taxa": 111.11, "prazo": "360 ou 720 dias", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-10-31", "fonte": "InfinitePay"},
-    {"id": "xp-pos", "nome": "CDB pós", "emissor": "Emissor não divulgado", "onde": "XP", "cat": "pos", "idx": "cdi", "taxa": 105, "prazo": "12 meses", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "InfoMoney"},
-    {"id": "sofisa", "nome": "CDB", "emissor": "Sofisa", "onde": "Sofisa Direto", "cat": "pos", "idx": "cdi", "taxa": 105, "prazo": "3 anos (liquidez diária)", "liq": true, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-10-31", "fonte": "InfinitePay"},
-    {"id": "xp-pre", "nome": "CDB prefixado", "emissor": "Emissor não divulgado", "onde": "XP", "cat": "pre", "idx": "pre", "taxa": 14.65, "prazo": "Mais de 12 meses", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "InfoMoney", "delta": 0.45},
-    {"id": "td-pre-2029", "nome": "Tesouro Prefixado 2029", "emissor": "Tesouro Nacional", "onde": "Tesouro Direto (qualquer corretora)", "cat": "tesouro", "idx": "pre", "taxa": 14.63, "prazo": "2029", "liq": true, "garantia": "Tesouro", "isento": false, "promo": false, "risco": "baixo", "nota": "Preço oscila antes do vencimento", "data": "2026-11-11", "fonte": "EuQueroInvestir", "delta": -0.07},
-    {"id": "bancoxp-pre", "nome": "CDB prefixado", "emissor": "Banco XP", "onde": "XP", "cat": "pre", "idx": "pre", "taxa": 14.42, "prazo": "nov/2028", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Novo na lista", "data": "2026-11-11", "fonte": "InfoMoney"},
-    {"id": "td-pre-2032", "nome": "Tesouro Prefixado 2032", "emissor": "Tesouro Nacional", "onde": "Tesouro Direto (qualquer corretora)", "cat": "tesouro", "idx": "pre", "taxa": 15.08, "prazo": "2032", "liq": true, "garantia": "Tesouro", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "EuQueroInvestir", "delta": -0.07},
-    {"id": "xp-ipca", "nome": "CDB IPCA+", "emissor": "Emissor não divulgado", "onde": "XP", "cat": "ipca", "idx": "ipca", "taxa": 8.6, "prazo": "Mais de 1 ano", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-06", "fonte": "Agora Litoral"},
-    {"id": "genial-ipca", "nome": "CDB IPCA+", "emissor": "Não divulgado", "onde": "Genial", "cat": "ipca", "idx": "ipca", "taxa": 8.35, "prazo": "2030", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "Carteira recomendada de novembro", "data": "2026-11-02", "fonte": "Genial"},
-    {"id": "td-ipca-2032", "nome": "Tesouro IPCA+ 2032", "emissor": "Tesouro Nacional", "onde": "Tesouro Direto (qualquer corretora)", "cat": "tesouro", "idx": "ipca", "taxa": 7.66, "prazo": "2032", "liq": true, "garantia": "Tesouro", "isento": false, "promo": false, "risco": "baixo", "nota": "Outra fonte: 7,68%", "data": "2026-11-11", "fonte": "EuQueroInvestir", "delta": -0.07},
-    {"id": "c6-ipca", "nome": "CDB IPCA+", "emissor": "C6 Bank", "onde": "C6 Bank", "cat": "ipca", "idx": "ipca", "taxa": 7.05, "prazo": "1 ano", "liq": false, "garantia": "FGC", "isento": false, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-05", "fonte": "Meelion"},
-    {"id": "brb-lci", "nome": "LCI", "emissor": "BRB", "onde": "Plataformas parceiras", "cat": "isento", "idx": "cdi", "taxa": 106.5, "prazo": "Carência mínima", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "alto", "nota": "Risco de crédito considerável", "data": "2026-11-03", "fonte": "Investidor10"},
-    {"id": "original-lca", "nome": "LCA", "emissor": "Banco Original", "onde": "Banco Original", "cat": "isento", "idx": "cdi", "taxa": 93, "prazo": "Carência mínima", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-03", "fonte": "Investidor10"},
-    {"id": "asa-lca", "nome": "LCA", "emissor": "ASA", "onde": "XP", "cat": "isento", "idx": "cdi", "taxa": 90, "prazo": "Carência mínima", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "medio", "nota": "Novo na lista", "data": "2026-11-11", "fonte": "InfoMoney"},
-    {"id": "xp-lca-pre", "nome": "LCA prefixada", "emissor": "Não divulgado", "onde": "XP", "cat": "isento", "idx": "pre", "taxa": 11.3, "prazo": "1 ano", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "InfoMoney"},
-    {"id": "btg-lca-ipca", "nome": "LCA IPCA+", "emissor": "BTG Pactual", "onde": "XP", "cat": "isento", "idx": "ipca", "taxa": 4.64, "prazo": "12 meses", "liq": false, "garantia": "FGC", "isento": true, "promo": false, "risco": "baixo", "nota": "", "data": "2026-11-11", "fonte": "InfoMoney"}
-  ],
-  "tesouro": {
-    "pre": [{"t": "2029", "taxa": 14.63, "prev": 14.70, "data": "11/11"}, {"t": "2032", "taxa": 15.08, "prev": 15.15, "data": "11/11"}, {"t": "2037 JS", "taxa": 15.02, "prev": 15.02, "data": "11/11"}],
-    "ipca": [{"t": "Renda+ 2030", "taxa": 7.72, "prev": null, "data": "03/11"}, {"t": "2032", "taxa": 7.66, "prev": 7.73, "data": "11/11"}, {"t": "2040", "taxa": 7.46, "prev": 7.46, "data": "10/11"}, {"t": "2050", "taxa": 7.47, "prev": 7.47, "data": "11/11"}]
+  {
+   "nome": "Prefixado",
+   "nota": 9,
+   "cor": "pre",
+   "why": "CDBs acima de 15% contra Selic esperada de 12,5% em 2027. O risco é o fiscal seguir pressionando os juros."
   },
-  "history": [
-    {"date": "2026-11-11", "pre2029": 14.70, "ipca2032": 7.73, "cdbPreXP": 14.20, "ipca12m": 4.58},
-    {"date": "2026-11-12", "pre2029": 14.63, "ipca2032": 7.66, "cdbPreXP": 14.65, "ipca12m": 4.63}
+  {
+   "nome": "IPCA+",
+   "nota": 7,
+   "cor": "ipca",
+   "why": "Juro real acima de 7,4% é historicamente alto, mas oscila muito antes do vencimento."
+  }
+ ],
+ "top3": [
+  "bancoxp-pre-2030",
+  "td-ipca-2032",
+  "mp-cofrinho"
+ ],
+ "topWhy": {
+  "bancoxp-pre-2030": "Trava 15% ao ano até novembro de 2030, acima do Tesouro Prefixado 2029 (14,63% em 11/11). Emissor conhecido e FGC. Não tem resgate antes do vencimento.",
+  "td-ipca-2032": "Juro real acima de 7,6% com prazo mais curto que o IPCA+ 2040, então oscila menos. As taxas subiram até 0,06 p.p. na manhã de 12/11.",
+  "mp-cofrinho": "Resgate imediato, FGC e 120% do CDI para quem assina o Meli+ (até R$ 10 mil). Sem condições, o PicPay paga 102%."
+ },
+ "offers": [
+  {
+   "id": "bv-liq",
+   "nome": "CDB liquidez diária",
+   "emissor": "Banco BV",
+   "onde": "Banco BV",
+   "cat": "liq",
+   "idx": "cdi",
+   "taxa": 130,
+   "prazo": "Diária",
+   "liq": true,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": true,
+   "risco": "medio",
+   "nota": "Promoção para novos clientes",
+   "data": "2026-10-31",
+   "fonte": "iDinheiro"
+  },
+  {
+   "id": "mp-cofrinho",
+   "nome": "Cofrinho",
+   "emissor": "Mercado Pago",
+   "onde": "Mercado Pago",
+   "cat": "liq",
+   "idx": "cdi",
+   "taxa": 120,
+   "prazo": "Diária",
+   "liq": true,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Com Meli+, até R$ 10 mil",
+   "data": "2026-10-06",
+   "fonte": "Patrimo"
+  },
+  {
+   "id": "nu-turbo",
+   "nome": "Caixinha Turbo",
+   "emissor": "Nubank",
+   "onde": "Nubank",
+   "cat": "liq",
+   "idx": "cdi",
+   "taxa": 115,
+   "prazo": "Diária",
+   "liq": true,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Movimentando R$ 900/mês, até R$ 5 mil; 120% para Nubank+",
+   "data": "2026-10-06",
+   "fonte": "Me Poupe!"
+  },
+  {
+   "id": "dayc-liq",
+   "nome": "CDB liquidez diária",
+   "emissor": "Daycoval",
+   "onde": "Daycoval",
+   "cat": "liq",
+   "idx": "cdi",
+   "taxa": 104,
+   "prazo": "Diária",
+   "liq": true,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Mínimo de R$ 1.000",
+   "data": "2026-10-31",
+   "fonte": "InfinitePay"
+  },
+  {
+   "id": "picpay",
+   "nome": "Cofrinho",
+   "emissor": "PicPay",
+   "onde": "PicPay",
+   "cat": "liq",
+   "idx": "cdi",
+   "taxa": 102,
+   "prazo": "Diária",
+   "liq": true,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Sem condições",
+   "data": "2026-10-06",
+   "fonte": "Patrimo"
+  },
+  {
+   "id": "td-selic-2031",
+   "nome": "Tesouro Selic 2031",
+   "emissor": "Tesouro Nacional",
+   "onde": "Tesouro Direto (qualquer corretora)",
+   "cat": "tesouro",
+   "idx": "selic",
+   "taxa": 0.1072,
+   "prazo": "2031",
+   "liq": true,
+   "garantia": "Tesouro",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Selic + 0,1072%",
+   "data": "2026-11-10",
+   "fonte": "EuQueroInvestir"
+  },
+  {
+   "id": "infinite-cdb",
+   "nome": "CDB",
+   "emissor": "InfinitePay",
+   "onde": "InfinitePay",
+   "cat": "pos",
+   "idx": "cdi",
+   "taxa": 111.11,
+   "prazo": "360 ou 720 dias",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-10-31",
+   "fonte": "InfinitePay"
+  },
+  {
+   "id": "xp-pos",
+   "nome": "CDB pós",
+   "emissor": "Emissor não divulgado",
+   "onde": "XP",
+   "cat": "pos",
+   "idx": "cdi",
+   "taxa": 105,
+   "prazo": "12 meses",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-11",
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "sofisa",
+   "nome": "CDB",
+   "emissor": "Sofisa",
+   "onde": "Sofisa Direto",
+   "cat": "pos",
+   "idx": "cdi",
+   "taxa": 105,
+   "prazo": "3 anos (liquidez diária)",
+   "liq": true,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-10-31",
+   "fonte": "InfinitePay"
+  },
+  {
+   "id": "td-pre-2029",
+   "nome": "Tesouro Prefixado 2029",
+   "emissor": "Tesouro Nacional",
+   "onde": "Tesouro Direto (qualquer corretora)",
+   "cat": "tesouro",
+   "idx": "pre",
+   "taxa": 14.63,
+   "prazo": "2029",
+   "liq": true,
+   "garantia": "Tesouro",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Fechamento de 12/11 não encontrado",
+   "data": "2026-11-11",
+   "fonte": "EuQueroInvestir"
+  },
+  {
+   "id": "td-pre-2032",
+   "nome": "Tesouro Prefixado 2032",
+   "emissor": "Tesouro Nacional",
+   "onde": "Tesouro Direto (qualquer corretora)",
+   "cat": "tesouro",
+   "idx": "pre",
+   "taxa": 15.08,
+   "prazo": "2032",
+   "liq": true,
+   "garantia": "Tesouro",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-11",
+   "fonte": "EuQueroInvestir"
+  },
+  {
+   "id": "xp-ipca",
+   "nome": "CDB IPCA+",
+   "emissor": "Emissor não divulgado",
+   "onde": "XP",
+   "cat": "ipca",
+   "idx": "ipca",
+   "taxa": 8.6,
+   "prazo": "Mais de 1 ano",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-06",
+   "fonte": "Agora Litoral"
+  },
+  {
+   "id": "genial-ipca",
+   "nome": "CDB IPCA+",
+   "emissor": "Não divulgado",
+   "onde": "Genial",
+   "cat": "ipca",
+   "idx": "ipca",
+   "taxa": 8.35,
+   "prazo": "2030",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Carteira recomendada de novembro",
+   "data": "2026-11-02",
+   "fonte": "Genial"
+  },
+  {
+   "id": "td-ipca-2032",
+   "nome": "Tesouro IPCA+ 2032",
+   "emissor": "Tesouro Nacional",
+   "onde": "Tesouro Direto (qualquer corretora)",
+   "cat": "tesouro",
+   "idx": "ipca",
+   "taxa": 7.66,
+   "prazo": "2032",
+   "liq": true,
+   "garantia": "Tesouro",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Outra fonte: 7,68%",
+   "data": "2026-11-11",
+   "fonte": "EuQueroInvestir"
+  },
+  {
+   "id": "c6-ipca",
+   "nome": "CDB IPCA+",
+   "emissor": "C6 Bank",
+   "onde": "C6 Bank",
+   "cat": "ipca",
+   "idx": "ipca",
+   "taxa": 7.05,
+   "prazo": "1 ano",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-05",
+   "fonte": "Meelion"
+  },
+  {
+   "id": "brb-lci",
+   "nome": "LCI",
+   "emissor": "BRB",
+   "onde": "Plataformas parceiras",
+   "cat": "isento",
+   "idx": "cdi",
+   "taxa": 106.5,
+   "prazo": "Carência mínima",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "alto",
+   "nota": "Risco de crédito considerável",
+   "data": "2026-11-03",
+   "fonte": "Investidor10"
+  },
+  {
+   "id": "original-lca",
+   "nome": "LCA",
+   "emissor": "Banco Original",
+   "onde": "Banco Original",
+   "cat": "isento",
+   "idx": "cdi",
+   "taxa": 93,
+   "prazo": "Carência mínima",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-03",
+   "fonte": "Investidor10"
+  },
+  {
+   "id": "asa-lca",
+   "nome": "LCA",
+   "emissor": "ASA",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "cdi",
+   "taxa": 90,
+   "prazo": "Carência mínima",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "medio",
+   "nota": "Novo na lista",
+   "data": "2026-11-11",
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "xp-lca-pre",
+   "nome": "LCA prefixada",
+   "emissor": "Não divulgado",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "pre",
+   "taxa": 11.4,
+   "prazo": "1 ano",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-13",
+   "fonte": "InfoMoney",
+   "delta": 0.1
+  },
+  {
+   "id": "btg-lca-ipca",
+   "nome": "LCA IPCA+",
+   "emissor": "BTG Pactual",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "ipca",
+   "taxa": 4.64,
+   "prazo": "12 meses",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-11",
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "xp-pre",
+   "nome": "CDB prefixado",
+   "emissor": "Emissor não divulgado",
+   "onde": "XP",
+   "cat": "pre",
+   "idx": "pre",
+   "taxa": 15.15,
+   "prazo": "Mais de 12 meses",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Teto da prateleira",
+   "data": "2026-11-12",
+   "fonte": "Spacemoney",
+   "delta": 0.5
+  },
+  {
+   "id": "bancoxp-pre-2030",
+   "nome": "CDB prefixado",
+   "emissor": "Banco XP",
+   "onde": "XP",
+   "cat": "pre",
+   "idx": "pre",
+   "taxa": 15.0,
+   "prazo": "nov/2030",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Novo na lista",
+   "data": "2026-11-13",
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "bancoxp-pre-2031",
+   "nome": "CDB prefixado",
+   "emissor": "Banco XP",
+   "onde": "XP",
+   "cat": "pre",
+   "idx": "pre",
+   "taxa": 14.9,
+   "prazo": "nov/2031",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-12",
+   "fonte": "Spacemoney"
+  },
+  {
+   "id": "picpay-cdb-2030",
+   "nome": "CDB pós",
+   "emissor": "PicPay",
+   "onde": "XP",
+   "cat": "pos",
+   "idx": "cdi",
+   "taxa": 104,
+   "prazo": "nov/2030",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Novo na lista",
+   "data": "2026-11-13",
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "original-lca-pre",
+   "nome": "LCA prefixada",
+   "emissor": "Banco Original",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "pre",
+   "taxa": 12.23,
+   "prazo": "nov/2027",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Equivale a CDB de ~14,8%",
+   "data": "2026-11-13",
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "btg-lca-pre",
+   "nome": "LCA prefixada",
+   "emissor": "BTG Pactual",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "pre",
+   "taxa": 11.26,
+   "prazo": "nov/2027",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "",
+   "data": "2026-11-12",
+   "fonte": "Spacemoney"
+  }
+ ],
+ "tesouro": {
+  "pre": [
+   {
+    "t": "2029",
+    "taxa": 14.63,
+    "prev": 14.63,
+    "data": "11/11"
+   },
+   {
+    "t": "2032",
+    "taxa": 15.08,
+    "prev": 15.08,
+    "data": "11/11"
+   },
+   {
+    "t": "2037 JS",
+    "taxa": 15.02,
+    "prev": 15.02,
+    "data": "11/11"
+   }
   ],
-  "alerts": [
-    {"nivel": "alto", "titulo": "LCI do BRB a 106,5% do CDI", "texto": "O Investidor10 classifica o risco de crédito como considerável. Se investir, fique dentro do limite do FGC."},
-    {"nivel": "alto", "titulo": "PagBank a 130% do CDI", "texto": "Essa taxa só vale depois de 18 meses. Quem resgatar antes de 1 ano recebe 30% do CDI."},
-    {"nivel": "medio", "titulo": "Taxas acima de 130% do CDI", "texto": "Podem indicar um emissor frágil, como no caso do Banco Master. Antes de comprar, confira o rating e o Índice de Basileia (acima de 15%)."},
-    {"nivel": "medio", "titulo": "Marcação a mercado", "texto": "O preço de prefixados e IPCA+ longos oscila com o fiscal, as eleições e os juros dos EUA. A taxa contratada só está garantida no vencimento."},
-    {"nivel": "info", "titulo": "Limite do FGC", "texto": "Até R$ 250 mil por CPF por instituição, com teto de R$ 1 milhão a cada 4 anos. O Tesouro Direto não depende do FGC."},
-    {"nivel": "info", "titulo": "Isenção de LCI e LCA", "texto": "O governo discute acabar com a isenção. Por enquanto ela vale para pessoa física, mas há carência mínima."}
-  ],
-  "changes": [
-    {"tag": "IPCA", "texto": "Outubro fechou em 0,14% e 4,63% em 12 meses, abaixo do esperado (4,74%)."},
-    {"tag": "Copom", "texto": "Data confirmada: reunião em 8 e 9/12, com decisão no dia 9 às 18h30."},
-    {"tag": "Tesouro", "texto": "Prefixado 2029 recuou de 14,70% para 14,63%. IPCA+ 2032 recuou de 7,73% para 7,66%."},
-    {"tag": "XP", "texto": "O CDB prefixado mais alto subiu de 14,20% para 14,65%. Entraram LCA da ASA, LCA do BTG e CDB do Banco XP."},
-    {"tag": "Top 3", "texto": "O IPCA+ 2032 entrou no lugar do IPCA+ 2040."}
-  ],
-  "agenda": [
-    {"data": "16/11", "evento": "Boletim Focus"},
-    {"data": "09/12", "evento": "Decisão do Copom, às 18h30"},
-    {"data": "15/12", "evento": "Ata do Copom, às 8h"}
-  ],
-  "dica": {"titulo": "Como comparar LCI/LCA com CDB", "texto": "Divida a taxa isenta por (1 − IR). Em 1 ano o IR é 17,5%, então uma LCA de 90% do CDI equivale a um CDB de 90 ÷ 0,825 = 109% do CDI. Se o CDB pagar mais que isso, ele rende mais."},
-  "sources": [
-    {"nome": "Brasil 247: IPCA de outubro", "url": "https://www.brasil247.com/economia/ipca-desacelera-fica-em-014-em-outubro-e-acumula-alta-de-463-em-12-meses/"},
-    {"nome": "Melhor Investimento: IPCA abaixo do esperado", "url": "https://melhorinvestimento.net/noticias/ipca-de-outubro-2026"},
-    {"nome": "Valor Final: calendário do Copom", "url": "https://valorfinal.com.br/copom"},
-    {"nome": "Sou Brasília: Copom mantém a Selic", "url": "https://soubrasilia.com/copom-mantem-selic-13-75-unanimidade-4-novembro-2026/"},
-    {"nome": "Sou Brasília: Boletim Focus de 09/11", "url": "https://soubrasilia.com/boletim-focus-9-novembro-2026-selic-13-75-ipca-4-90-2027-pib-1-75-dolar-5-35/"},
-    {"nome": "EuQueroInvestir: Tesouro Direto em 11/11", "url": "https://euqueroinvestir.com/tesouro-direto/tesouro-direto-hoje-prefixados-caem-ajuste-fiscal"},
-    {"nome": "InfoMoney: Renda Fixa Hoje na XP (11/11)", "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-11112026/"},
-    {"nome": "Agora Litoral: taxas da XP (06/11)", "url": "https://agoralitoral.com.br/2026/11/06/renda-fixa-hoje-veja-taxas-de-cdbs-lcis-e-lcas-na-xp/"},
-    {"nome": "Creditas: CDI hoje", "url": "https://www.creditas.com/exponencial/cdi-hoje-qual-rendimento-cdi/"},
-    {"nome": "iDinheiro: CDB com liquidez diária", "url": "https://www.idinheiro.com.br/investimentos/melhor-cdb-liquidez-diaria-hoje/"},
-    {"nome": "InfinitePay: ranking de CDB", "url": "https://www.infinitepay.io/blog/qual-o-melhor-banco-para-investir-em-cdb"},
-    {"nome": "Investidor10: LCI e LCA de novembro", "url": "https://investidor10.com.br/noticias/taxas-em-lcas-e-lcis-pagam-ate-125-do-cdi-em-2026-equivalente-a-15-ao-ano-123779/"},
-    {"nome": "Genial: carteira de renda fixa", "url": "https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/renda-fixa/Carteiras-Recomendadas-Renda-Fixa/"},
-    {"nome": "Me Poupe!: qual banco rende mais", "url": "https://mepoupe.com/dicas-de-riqueza/qual-banco-rende-mais/"},
-    {"nome": "Patrimo: qual conta rende mais", "url": "https://www.patrimo.app/blog/qual-conta-rende-mais-2026"},
-    {"nome": "Meelion: renda fixa na eleição", "url": "https://www.meelion.com/blog/mercado-financeiro/eleicao-2026-renda-fixa-pos-ipca/"},
-    {"nome": "Adriano Freire: risco de banco médio", "url": "https://www.adrianofreire.com.br/blog/cdb-banco-medio-vale-a-pena-2026"}
+  "ipca": [
+   {
+    "t": "Renda+ 2030",
+    "taxa": 7.72,
+    "prev": null,
+    "data": "03/11"
+   },
+   {
+    "t": "2032",
+    "taxa": 7.66,
+    "prev": 7.66,
+    "data": "11/11"
+   },
+   {
+    "t": "2040",
+    "taxa": 7.46,
+    "prev": 7.46,
+    "data": "10/11"
+   },
+   {
+    "t": "2050",
+    "taxa": 7.47,
+    "prev": 7.47,
+    "data": "11/11"
+   }
   ]
+ },
+ "history": [
+  {
+   "date": "2026-11-11",
+   "pre2029": 14.7,
+   "ipca2032": 7.73,
+   "cdbPreXP": 14.2,
+   "ipca12m": 4.58
+  },
+  {
+   "date": "2026-11-12",
+   "pre2029": 14.63,
+   "ipca2032": 7.66,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.63
+  },
+  {
+   "date": "2026-11-13",
+   "pre2029": 14.63,
+   "ipca2032": 7.66,
+   "cdbPreXP": 15.15,
+   "ipca12m": 4.63
+  }
+ ],
+ "alerts": [
+  {
+   "nivel": "alto",
+   "titulo": "LCI do BRB a 106,5% do CDI",
+   "texto": "O Investidor10 classifica o risco de crédito como considerável. Se investir, fique dentro do limite do FGC."
+  },
+  {
+   "nivel": "alto",
+   "titulo": "PagBank a 130% do CDI",
+   "texto": "Essa taxa só vale depois de 18 meses. Quem resgatar antes de 1 ano recebe 30% do CDI."
+  },
+  {
+   "nivel": "medio",
+   "titulo": "Pressão fiscal nos juros",
+   "texto": "Os DIs fecharam em alta em toda a curva em 12/11, com a ponta longa acima de 15%. Quem compra prefixado agora trava taxa alta, mas o preço pode cair mais se a pressão continuar."
+  },
+  {
+   "nivel": "medio",
+   "titulo": "Taxas acima de 130% do CDI",
+   "texto": "Podem indicar um emissor frágil, como no caso do Banco Master. Antes de comprar, confira o rating e o Índice de Basileia (acima de 15%)."
+  },
+  {
+   "nivel": "medio",
+   "titulo": "Marcação a mercado",
+   "texto": "O preço de prefixados e IPCA+ longos oscila com o fiscal, as eleições e os juros dos EUA. A taxa contratada só está garantida no vencimento."
+  },
+  {
+   "nivel": "info",
+   "titulo": "Limite do FGC",
+   "texto": "Até R$ 250 mil por CPF por instituição, com teto de R$ 1 milhão a cada 4 anos. O Tesouro Direto não depende do FGC."
+  },
+  {
+   "nivel": "info",
+   "titulo": "Isenção de LCI e LCA",
+   "texto": "O governo discute acabar com a isenção. Por enquanto ela vale para pessoa física, mas há carência mínima."
+  }
+ ],
+ "changes": [
+  {
+   "tag": "XP",
+   "texto": "O teto do CDB prefixado subiu de 14,65% (11/11) para 15,15% (12/11). O CDB do Banco XP chegou a 15,00% para nov/2030."
+  },
+  {
+   "tag": "Novos",
+   "texto": "CDB PicPay a 104% do CDI (nov/2030), LCA Original prefixada a 12,23% e LCA BTG a 11,26% (nov/2027), todos na XP."
+  },
+  {
+   "tag": "Juros",
+   "texto": "Os DIs subiram em toda a curva em 12/11, com fiscal e exterior pesando mais que o IPCA baixo."
+  },
+  {
+   "tag": "Tesouro",
+   "texto": "As taxas subiram até 0,06 p.p. na manhã de 12/11. O fechamento não foi encontrado, então os valores abaixo seguem os de 11/11."
+  },
+  {
+   "tag": "Top 3",
+   "texto": "O CDB do Banco XP a 15,00% entrou no lugar do Tesouro Prefixado 2029."
+  }
+ ],
+ "agenda": [
+  {
+   "data": "16/11",
+   "evento": "Boletim Focus"
+  },
+  {
+   "data": "09/12",
+   "evento": "Decisão do Copom, às 18h30"
+  },
+  {
+   "data": "15/12",
+   "evento": "Ata do Copom, às 8h"
+  }
+ ],
+ "dica": {
+  "titulo": "CDB prefixado ou Tesouro Prefixado?",
+  "texto": "O CDB costuma pagar um pouco mais e tem FGC até R$ 250 mil, mas em geral só pode ser resgatado no vencimento. O Tesouro pode ser vendido em qualquer dia útil, pelo preço do dia, e cobra custódia da B3 de 0,20% ao ano. Para dinheiro que você não vai tocar até o vencimento, compare só a taxa líquida."
+ },
+ "sources": [
+  {
+   "nome": "InfoMoney: Renda Fixa Hoje na XP (13/11)",
+   "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-13112026/"
+  },
+  {
+   "nome": "Spacemoney: CDBs da XP pagam até 15,15% (12/11)",
+   "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/cdbs-xp-taxas-renda-fixa-juros-futuros"
+  },
+  {
+   "nome": "InfoMoney: mercados em 12/11 (DI e dólar)",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-12112026/"
+  },
+  {
+   "nome": "InvestNews: Tesouro Direto na manhã de 12/11",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-12112026/"
+  },
+  {
+   "nome": "EBC: expectativa de manutenção da Selic",
+   "url": "https://www.ebc.com/pt/forex/juros-futuros-vao-subir-ou-cair-apos-o-pronunciamento-do-lula"
+  },
+  {
+   "nome": "IBGE: IPCA de outubro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro"
+  },
+  {
+   "nome": "Melhor Investimento: IPCA abaixo do esperado",
+   "url": "https://melhorinvestimento.net/noticias/ipca-de-outubro-2026"
+  },
+  {
+   "nome": "Valor Final: calendário do Copom",
+   "url": "https://valorfinal.com.br/copom"
+  },
+  {
+   "nome": "Sou Brasília: Copom mantém a Selic",
+   "url": "https://soubrasilia.com/copom-mantem-selic-13-75-unanimidade-4-novembro-2026/"
+  },
+  {
+   "nome": "Sou Brasília: Boletim Focus de 09/11",
+   "url": "https://soubrasilia.com/boletim-focus-9-novembro-2026-selic-13-75-ipca-4-90-2027-pib-1-75-dolar-5-35/"
+  },
+  {
+   "nome": "EuQueroInvestir: Tesouro Direto em 11/11",
+   "url": "https://euqueroinvestir.com/tesouro-direto/tesouro-direto-hoje-prefixados-caem-ajuste-fiscal"
+  },
+  {
+   "nome": "Agora Litoral: taxas da XP (06/11)",
+   "url": "https://agoralitoral.com.br/2026/11/06/renda-fixa-hoje-veja-taxas-de-cdbs-lcis-e-lcas-na-xp/"
+  },
+  {
+   "nome": "Creditas: CDI hoje",
+   "url": "https://www.creditas.com/exponencial/cdi-hoje-qual-rendimento-cdi/"
+  },
+  {
+   "nome": "iDinheiro: CDB com liquidez diária",
+   "url": "https://www.idinheiro.com.br/investimentos/melhor-cdb-liquidez-diaria-hoje/"
+  },
+  {
+   "nome": "InfinitePay: ranking de CDB",
+   "url": "https://www.infinitepay.io/blog/qual-o-melhor-banco-para-investir-em-cdb"
+  },
+  {
+   "nome": "Investidor10: LCI e LCA de novembro",
+   "url": "https://investidor10.com.br/noticias/taxas-em-lcas-e-lcis-pagam-ate-125-do-cdi-em-2026-equivalente-a-15-ao-ano-123779/"
+  },
+  {
+   "nome": "Genial: carteira de renda fixa",
+   "url": "https://analisa.genialinvestimentos.com.br/carteiras-recomendadas/renda-fixa/Carteiras-Recomendadas-Renda-Fixa/"
+  },
+  {
+   "nome": "Me Poupe!: qual banco rende mais",
+   "url": "https://mepoupe.com/dicas-de-riqueza/qual-banco-rende-mais/"
+  },
+  {
+   "nome": "Patrimo: qual conta rende mais",
+   "url": "https://www.patrimo.app/blog/qual-conta-rende-mais-2026"
+  },
+  {
+   "nome": "Meelion: renda fixa na eleição",
+   "url": "https://www.meelion.com/blog/mercado-financeiro/eleicao-2026-renda-fixa-pos-ipca/"
+  },
+  {
+   "nome": "Adriano Freire: risco de banco médio",
+   "url": "https://www.adrianofreire.com.br/blog/cdb-banco-medio-vale-a-pena-2026"
+  }
+ ]
 }
 </script>
 

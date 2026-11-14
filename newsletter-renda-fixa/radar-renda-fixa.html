@@ -229,10 +229,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 3,
-  "date": "2026-11-13",
-  "label": "sexta-feira, 13 de novembro de 2026",
-  "time": "Enviado às 10h · Tesouro com taxas de 11/11 (fechamento de 12/11 não encontrado)"
+  "n": 4,
+  "date": "2026-11-14",
+  "label": "sábado, 14 de novembro de 2026",
+  "time": "Edição de fim de semana · mercado fechado · taxas da semana até 13/11"
  },
  "macro": {
   "selic": 13.75,
@@ -248,9 +248,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "copomLabel": "8 e 9/12"
  },
  "tldr": [
-  "Os juros futuros subiram em toda a curva em 12/11, puxados pelo fiscal e pelo exterior, mesmo com o IPCA abaixo do esperado. Na XP, CDBs prefixados passaram de 15% ao ano.",
-  "O mercado espera a Selic mantida em 13,75% no Copom de 9/12. O pós-fixado segue forte para a reserva.",
-  "A LCA prefixada do Banco Original paga 12,23% (nov/2027) sem IR, o que equivale a um CDB de cerca de 14,8%."
+  "Fim de semana sem pregão: as ofertas abaixo são as últimas da semana. O dólar fechou a sexta a R$ 5,655, depois de disparar na quinta.",
+  "A semana termina com CDBs prefixados acima de 15% na XP e o mercado esperando a Selic mantida em 13,75% no Copom de 9/12.",
+  "Na segunda (16/11) sai o Boletim Focus, o primeiro depois do IPCA de outubro abaixo do esperado."
  ],
  "gauges": [
   {
@@ -263,7 +263,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nome": "Prefixado",
    "nota": 9,
    "cor": "pre",
-   "why": "CDBs acima de 15% contra Selic esperada de 12,5% em 2027. O risco é o fiscal seguir pressionando os juros."
+   "why": "CDBs acima de 15% contra Selic esperada de 12,5% em 2027. O fiscal e o dólar em alta seguem pressionando os juros."
   },
   {
    "nome": "IPCA+",
@@ -623,8 +623,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "",
    "data": "2026-11-13",
-   "fonte": "InfoMoney",
-   "delta": 0.1
+   "fonte": "InfoMoney"
   },
   {
    "id": "btg-lca-ipca",
@@ -660,8 +659,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Teto da prateleira",
    "data": "2026-11-12",
-   "fonte": "Spacemoney",
-   "delta": 0.5
+   "fonte": "Spacemoney"
   },
   {
    "id": "bancoxp-pre-2030",
@@ -823,6 +821,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.66,
    "cdbPreXP": 15.15,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-11-14",
+   "pre2029": 14.63,
+   "ipca2032": 7.66,
+   "cdbPreXP": 15.15,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
@@ -864,24 +869,24 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "XP",
-   "texto": "O teto do CDB prefixado subiu de 14,65% (11/11) para 15,15% (12/11). O CDB do Banco XP chegou a 15,00% para nov/2030."
+   "tag": "Mercado",
+   "texto": "Sábado sem pregão. Nenhuma taxa nova desde a edição de ontem."
   },
   {
-   "tag": "Novos",
-   "texto": "CDB PicPay a 104% do CDI (nov/2030), LCA Original prefixada a 12,23% e LCA BTG a 11,26% (nov/2027), todos na XP."
+   "tag": "Dólar",
+   "texto": "Fechou a sexta (13/11) a R$ 5,655, depois da disparada de quinta."
   },
   {
-   "tag": "Juros",
-   "texto": "Os DIs subiram em toda a curva em 12/11, com fiscal e exterior pesando mais que o IPCA baixo."
+   "tag": "CDI",
+   "texto": "Segue em 13,65% ao ano no fechamento de 13/11. O CDB prefixado médio de 30 dias estava em 13,67%."
   },
   {
    "tag": "Tesouro",
-   "texto": "As taxas subiram até 0,06 p.p. na manhã de 12/11. O fechamento não foi encontrado, então os valores abaixo seguem os de 11/11."
+   "texto": "O fechamento de 12/11 e 13/11 não foi encontrado nas fontes. Os valores seguem os de 11/11."
   },
   {
    "tag": "Top 3",
-   "texto": "O CDB do Banco XP a 15,00% entrou no lugar do Tesouro Prefixado 2029."
+   "texto": "Sem mudança: CDB Banco XP 15,00%, Tesouro IPCA+ 2032 e Cofrinho Mercado Pago."
   }
  ],
  "agenda": [
@@ -899,10 +904,18 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "CDB prefixado ou Tesouro Prefixado?",
-  "texto": "O CDB costuma pagar um pouco mais e tem FGC até R$ 250 mil, mas em geral só pode ser resgatado no vencimento. O Tesouro pode ser vendido em qualquer dia útil, pelo preço do dia, e cobra custódia da B3 de 0,20% ao ano. Para dinheiro que você não vai tocar até o vencimento, compare só a taxa líquida."
+  "titulo": "Por que a caixinha não rende no fim de semana",
+  "texto": "O CDI só rende em dias úteis. Sábado, domingo e feriados não contam, por isso o saldo da caixinha fica parado até segunda. São cerca de 252 dias de rendimento por ano, e é por isso que o simulador capitaliza o CDI em 252 dias."
  },
  "sources": [
+  {
+   "nome": "DGABC: fechamento do mercado em 13/11",
+   "url": "https://www.dgabc.com.br/Noticia/4368732/fechamento-do-mercado-financeiro"
+  },
+  {
+   "nome": "Tribuna do Sertão: dólar fecha a sexta a R$ 5,655",
+   "url": "https://tribunadosertao.com.br/geral/2026/11/13/1021494-dolar-fecha-a-sexta-feira-a-r-5655-apos-a-disparada-da-vespera"
+  },
   {
    "nome": "InfoMoney: Renda Fixa Hoje na XP (13/11)",
    "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-13112026/"

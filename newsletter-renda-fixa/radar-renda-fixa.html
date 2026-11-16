@@ -229,10 +229,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 5,
-  "date": "2026-11-15",
-  "label": "domingo, 15 de novembro de 2026",
-  "time": "Edição de fim de semana · feriado da Proclamação da República · taxas da semana até 13/11"
+  "n": 6,
+  "date": "2026-11-16",
+  "label": "segunda-feira, 16 de novembro de 2026",
+  "time": "Enviado às 10h · Tesouro com taxas da abertura de 16/11 (2029 e IPCA+ 2032)"
  },
  "macro": {
   "selic": 13.75,
@@ -241,35 +241,35 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca12m": 4.63,
   "ipca12mPrev": 4.63,
   "focusSelic2026": 13.75,
-  "focusSelic2027": 12.5,
-  "focusIpca2026": 5.22,
-  "focusIpca2027": 4.9,
+  "focusSelic2027": 12.75,
+  "focusIpca2026": 5.11,
+  "focusIpca2027": 5.0,
   "copomDate": "2026-12-09",
   "copomLabel": "8 e 9/12"
  },
  "tldr": [
-  "Domingo e feriado sem pregão: as ofertas são as últimas da semana. O mercado volta amanhã (16/11) com o Boletim Focus.",
-  "A semana que começa é curta: sexta (20/11) é feriado nacional da Consciência Negra. O CDI não rende no feriado.",
-  "O Top 3 segue o mesmo: CDB Banco XP a 15%, Tesouro IPCA+ 2032 e Cofrinho Mercado Pago a 120% do CDI."
+  "O Focus subiu a Selic esperada para 2027 de 12,50% para 12,75% e o IPCA de 2027 para 5%. Para 2026, o IPCA esperado caiu para 5,11%.",
+  "O Tesouro abriu em alta com as dúvidas sobre o pacote fiscal: Prefixado 2029 a 14,75% e IPCA+ 2032 a IPCA + 7,75%.",
+  "Semana curta, com feriado na sexta (20/11). O Top 3 segue com o CDB Banco XP a 15%."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 8,
    "cor": "pos",
-   "why": "Mercado espera Selic mantida em 13,75% em dezembro; ideal para reserva e curto prazo."
+   "why": "Selic esperada em 13,75% até o fim do ano; ideal para reserva e curto prazo."
   },
   {
    "nome": "Prefixado",
    "nota": 9,
    "cor": "pre",
-   "why": "CDBs acima de 15% contra Selic esperada de 12,5% em 2027. O fiscal e o dólar em alta seguem pressionando os juros."
+   "why": "Taxas de 14,75% a 15,15% contra Selic esperada de 12,75% em 2027. O fiscal pode empurrar os juros mais para cima."
   },
   {
    "nome": "IPCA+",
-   "nota": 7,
+   "nota": 8,
    "cor": "ipca",
-   "why": "Juro real acima de 7,4% é historicamente alto, mas oscila muito antes do vencimento."
+   "why": "IPCA+ 2032 voltou a 7,75% de juro real, com inflação esperada de 5% em 2027. Oscila antes do vencimento."
   }
  ],
  "top3": [
@@ -279,7 +279,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "topWhy": {
   "bancoxp-pre-2030": "Trava 15% ao ano até novembro de 2030, acima do Tesouro Prefixado 2029 (14,63% em 11/11). Emissor conhecido e FGC. Não tem resgate antes do vencimento.",
-  "td-ipca-2032": "Juro real acima de 7,6% com prazo mais curto que o IPCA+ 2040, então oscila menos. As taxas subiram até 0,06 p.p. na manhã de 12/11.",
+  "td-ipca-2032": "Juro real subiu para 7,75% na abertura de hoje, com o Focus vendo IPCA de 5% em 2027. Prazo mais curto que o 2040, então oscila menos.",
   "mp-cofrinho": "Resgate imediato, FGC e 120% do CDI para quem assina o Meli+ (até R$ 10 mil). Sem condições, o PicPay paga 102%."
  },
  "offers": [
@@ -452,16 +452,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.63,
+   "taxa": 14.75,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Fechamento de 12/11 não encontrado",
-   "data": "2026-11-11",
-   "fonte": "EuQueroInvestir"
+   "nota": "Abertura de 16/11",
+   "data": "2026-11-16",
+   "fonte": "InvestNews",
+   "delta": 0.12
   },
   {
    "id": "td-pre-2032",
@@ -524,16 +525,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "ipca",
-   "taxa": 7.66,
+   "taxa": 7.75,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Outra fonte: 7,68%",
-   "data": "2026-11-11",
-   "fonte": "EuQueroInvestir"
+   "nota": "Abertura de 16/11",
+   "data": "2026-11-16",
+   "fonte": "InvestNews",
+   "delta": 0.09
   },
   {
    "id": "c6-ipca",
@@ -756,9 +758,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "pre": [
    {
     "t": "2029",
-    "taxa": 14.63,
+    "taxa": 14.75,
     "prev": 14.63,
-    "data": "11/11"
+    "data": "16/11"
    },
    {
     "t": "2032",
@@ -782,9 +784,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 7.66,
+    "taxa": 7.75,
     "prev": 7.66,
-    "data": "11/11"
+    "data": "16/11"
    },
    {
     "t": "2040",
@@ -835,6 +837,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.66,
    "cdbPreXP": 15.15,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-11-16",
+   "pre2029": 14.75,
+   "ipca2032": 7.75,
+   "cdbPreXP": 15.15,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
@@ -876,26 +885,30 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Mercado",
-   "texto": "Domingo e feriado. Nenhuma taxa nova desde sexta (13/11)."
+   "tag": "Focus",
+   "texto": "Selic de 2027 subiu de 12,50% para 12,75%. IPCA de 2027 de 4,90% para 5%. IPCA de 2026 caiu de 5,22% para 5,11%. Dólar esperado em R$ 5,40."
   },
   {
-   "tag": "Semana",
-   "texto": "Semana curta: sexta (20/11) é feriado nacional da Consciência Negra. Confira o calendário da B3."
+   "tag": "Tesouro",
+   "texto": "Na abertura, o Prefixado 2029 subiu de 14,63% para 14,75% e o IPCA+ 2032 de 7,66% para 7,75%."
+  },
+  {
+   "tag": "XP",
+   "texto": "A edição de hoje da prateleira não foi encontrada. As ofertas seguem as de 12 e 13/11."
   },
   {
    "tag": "Top 3",
-   "texto": "Sem mudança em relação a ontem."
+   "texto": "Sem mudança de produtos. O IPCA+ 2032 ficou mais atrativo."
   }
  ],
  "agenda": [
   {
-   "data": "16/11",
-   "evento": "Boletim Focus"
-  },
-  {
    "data": "20/11",
    "evento": "Feriado da Consciência Negra (sem CDI)"
+  },
+  {
+   "data": "23/11",
+   "evento": "Boletim Focus"
   },
   {
    "data": "09/12",
@@ -907,10 +920,18 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "O degrau do IR na renda fixa",
-  "texto": "O IR cai com o tempo: 22,5% até 180 dias, 20% até 360, 17,5% até 720 e 15% depois disso. Se você vai resgatar perto de um desses prazos, esperar alguns dias para passar o degrau pode render mais do que a taxa do dia."
+  "titulo": "Como ler \"IPCA + 7,75%\"",
+  "texto": "O título paga a inflação do período mais 7,75% ao ano. Com IPCA de 5%, o rendimento bruto fica perto de 1,05 × 1,0775 − 1 = 13,1% ao ano. Se a inflação subir, o rendimento sobe junto, e os 7,75% acima dela ficam garantidos até o vencimento."
  },
  "sources": [
+  {
+   "nome": "InfoMoney: Boletim Focus de 16/11",
+   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-16112026/"
+  },
+  {
+   "nome": "InvestNews: Tesouro Direto na abertura de 16/11",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-alta-leve-16112026/"
+  },
   {
    "nome": "DGABC: fechamento do mercado em 13/11",
    "url": "https://www.dgabc.com.br/Noticia/4368732/fechamento-do-mercado-financeiro"
@@ -954,10 +975,6 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nome": "Sou Brasília: Copom mantém a Selic",
    "url": "https://soubrasilia.com/copom-mantem-selic-13-75-unanimidade-4-novembro-2026/"
-  },
-  {
-   "nome": "Sou Brasília: Boletim Focus de 09/11",
-   "url": "https://soubrasilia.com/boletim-focus-9-novembro-2026-selic-13-75-ipca-4-90-2027-pib-1-75-dolar-5-35/"
   },
   {
    "nome": "EuQueroInvestir: Tesouro Direto em 11/11",

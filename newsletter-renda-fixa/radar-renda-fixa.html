@@ -229,10 +229,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 9,
-  "date": "2026-11-19",
-  "label": "quinta-feira, 19 de novembro de 2026",
-  "time": "Enviado às 10h · Tesouro e XP de 18/11"
+  "n": 10,
+  "date": "2026-11-20",
+  "label": "sexta-feira, 20 de novembro de 2026",
+  "time": "Feriado da Consciência Negra · XP de 19/11 · Tesouro de 18/11"
  },
  "macro": {
   "selic": 13.75,
@@ -248,9 +248,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "copomLabel": "8 e 9/12"
  },
  "tldr": [
-  "Na XP, o CDB do Banco Original chegou a 16,05% ao ano (nov/2031) e o teto dos CDBs prefixados subiu para 15,85%.",
-  "No Tesouro, prefixados subiram e IPCA+ caiu: Prefixado 2029 a 14,94% e IPCA+ 2032 a IPCA + 7,74%. A inflação implícita até 2032 fica perto de 7% ao ano.",
-  "Amanhã (20/11) é feriado nacional, sem CDI. O Copom decide a Selic em 9/12."
+  "Hoje é feriado nacional, sem pregão e sem CDI. As taxas abaixo são as últimas encontradas, de 18 e 19/11.",
+  "Na XP, o teto dos CDBs prefixados saltou para 16,59% ao ano em 19/11, num dia de volatilidade nos juros. O emissor não foi informado.",
+  "Apareceu na prateleira uma LCD do BNDES a 80,5% do CDI, isenta de IR. A LCI prefixada de 12 meses subiu para 11,70%."
  ],
  "gauges": [
   {
@@ -461,8 +461,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "",
    "data": "2026-11-18",
-   "fonte": "InvestNews",
-   "delta": 0.04
+   "fonte": "InvestNews"
   },
   {
    "id": "td-pre-2032",
@@ -480,8 +479,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "",
    "data": "2026-11-18",
-   "fonte": "InvestNews",
-   "delta": 0.01
+   "fonte": "InvestNews"
   },
   {
    "id": "xp-ipca",
@@ -499,8 +497,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "",
    "data": "2026-11-18",
-   "fonte": "InfoMoney",
-   "delta": 0.35
+   "fonte": "InfoMoney"
   },
   {
    "id": "genial-ipca",
@@ -536,8 +533,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "",
    "data": "2026-11-18",
-   "fonte": "InvestNews",
-   "delta": -0.06
+   "fonte": "InvestNews"
   },
   {
    "id": "c6-ipca",
@@ -654,7 +650,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "pre",
    "idx": "pre",
-   "taxa": 15.85,
+   "taxa": 16.59,
    "prazo": "Mais de 12 meses",
    "liq": false,
    "garantia": "FGC",
@@ -662,9 +658,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "promo": false,
    "risco": "baixo",
    "nota": "Teto da prateleira; emissor não informado",
-   "data": "2026-11-18",
-   "fonte": "InfoMoney",
-   "delta": 0.35
+   "data": "2026-11-19",
+   "fonte": "SpaceMoney",
+   "delta": 0.74
   },
   {
    "id": "bancoxp-pre-2030",
@@ -763,16 +759,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "isento",
    "idx": "pre",
-   "taxa": 11.4,
+   "taxa": 11.7,
    "prazo": "12 meses",
    "liq": false,
    "garantia": "FGC",
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Equivale a CDB de ~13,8%",
-   "data": "2026-11-16",
-   "fonte": "Acionista"
+   "nota": "Equivale a CDB de ~14,2%",
+   "data": "2026-11-19",
+   "fonte": "SpaceMoney",
+   "delta": 0.3
   },
   {
    "id": "original-cdb-2031",
@@ -791,6 +788,24 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nota": "Taxa bem acima da média; confira o rating",
    "data": "2026-11-18",
    "fonte": "InfoMoney"
+  },
+  {
+   "id": "bndes-lcd",
+   "nome": "LCD",
+   "emissor": "BNDES",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "cdi",
+   "taxa": 80.5,
+   "prazo": "mar/2029",
+   "liq": false,
+   "garantia": "Sem FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Isenta de IR; sem cobertura do FGC",
+   "data": "2026-11-19",
+   "fonte": "SpaceMoney"
   }
  ],
  "tesouro": {
@@ -798,13 +813,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2029",
     "taxa": 14.94,
-    "prev": 14.9,
+    "prev": 14.94,
     "data": "18/11"
    },
    {
     "t": "2032",
     "taxa": 15.28,
-    "prev": 15.27,
+    "prev": 15.28,
     "data": "18/11"
    },
    {
@@ -824,7 +839,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 7.74,
-    "prev": 7.8,
+    "prev": 7.74,
     "data": "18/11"
    },
    {
@@ -904,6 +919,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.74,
    "cdbPreXP": 15.85,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-11-20",
+   "pre2029": 14.94,
+   "ipca2032": 7.74,
+   "cdbPreXP": 16.59,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
@@ -916,6 +938,11 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nivel": "alto",
    "titulo": "PagBank a 130% do CDI",
    "texto": "Essa taxa só vale depois de 18 meses. Quem resgatar antes de 1 ano recebe 30% do CDI."
+  },
+  {
+   "nivel": "medio",
+   "titulo": "CDB a 16,59% sem emissor informado",
+   "texto": "O teto da XP subiu 0,74 p.p. em um dia. Confira o banco emissor, o rating e o prazo antes de aplicar, e fique dentro do FGC."
   },
   {
    "nivel": "medio",
@@ -955,23 +982,19 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "XP",
-   "texto": "Teto do CDB prefixado de 15,50% para 15,85%. CDB do Banco Original a 16,05% (nov/2031). CDB IPCA+ subiu de 7,60% para 7,95%."
+   "tag": "Feriado",
+   "texto": "Hoje (20/11) não há pregão nem CDI. Taxas do Tesouro seguem as de 18/11; as de 19/11 não foram encontradas."
   },
   {
-   "tag": "Tesouro",
-   "texto": "Prefixados subiram e IPCA+ caiu: Prefixado 2029 de 14,90% para 14,94%, Prefixado 2032 a 15,28%, IPCA+ 2032 de 7,80% para 7,74%."
+   "tag": "XP",
+   "texto": "Teto do CDB prefixado de 15,85% para 16,59% (19/11). LCI prefixada de 12 meses de 11,40% para 11,70%. Nova LCD do BNDES a 80,5% do CDI."
   },
   {
    "tag": "Top 3",
-   "texto": "O CDB do Banco Original entrou no lugar do CDB sem emissor informado."
+   "texto": "Mesmos produtos. O CDB do Original segue no topo por ter emissor identificado."
   }
  ],
  "agenda": [
-  {
-   "data": "20/11",
-   "evento": "Feriado da Consciência Negra (sem CDI)"
-  },
   {
    "data": "23/11",
    "evento": "Boletim Focus"
@@ -986,10 +1009,14 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Inflação implícita: prefixado ou IPCA+?",
-  "texto": "Divida o prefixado pelo IPCA+ do mesmo prazo. Em 2032: 1,1528 ÷ 1,0774 − 1 ≈ 7% ao ano. Esse é o IPCA que empata os dois. Se você acha que a inflação vai ficar abaixo de 7% ao ano até 2032, o prefixado rende mais; acima disso, o IPCA+ ganha."
+  "titulo": "O que é LCD",
+  "texto": "A Letra de Crédito do Desenvolvimento é emitida por bancos de desenvolvimento, como o BNDES, para financiar projetos. Para pessoa física é isenta de IR, como LCI e LCA, mas não tem garantia do FGC: o risco é do próprio emissor. A de hoje paga 80,5% do CDI, o que equivale a um CDB de cerca de 97,6% do CDI em 1 ano."
  },
  "sources": [
+  {
+   "nome": "SpaceMoney: XP oferece CDB de 16,59% (19/11)",
+   "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/cdbs-da-xp-renda-fixa-16-59"
+  },
   {
    "nome": "InvestNews: Tesouro Direto em 18/11",
    "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-inflacao-implicita-18112026/"

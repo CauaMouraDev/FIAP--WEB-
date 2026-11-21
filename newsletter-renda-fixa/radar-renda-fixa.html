@@ -229,10 +229,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 10,
-  "date": "2026-11-20",
-  "label": "sexta-feira, 20 de novembro de 2026",
-  "time": "Feriado da Consciência Negra · XP de 19/11 · Tesouro de 18/11"
+  "n": 11,
+  "date": "2026-11-21",
+  "label": "sábado, 21 de novembro de 2026",
+  "time": "Edição de fim de semana · Tesouro de 19/11 · XP de 19/11"
  },
  "macro": {
   "selic": 13.75,
@@ -248,9 +248,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "copomLabel": "8 e 9/12"
  },
  "tldr": [
-  "Hoje é feriado nacional, sem pregão e sem CDI. As taxas abaixo são as últimas encontradas, de 18 e 19/11.",
-  "Na XP, o teto dos CDBs prefixados saltou para 16,59% ao ano em 19/11, num dia de volatilidade nos juros. O emissor não foi informado.",
-  "Apareceu na prateleira uma LCD do BNDES a 80,5% do CDI, isenta de IR. A LCI prefixada de 12 meses subiu para 11,70%."
+  "Na quinta (19/11), os juros dispararam e o Tesouro Direto suspendeu a negociação de prefixados e IPCA+. O DI de jan/2029 foi a 15,30% após declarações do presidente Lula.",
+  "Na retomada, o Prefixado 2029 pagava 15,33%, o Prefixado 2032 até 15,60% e o IPCA+ 2032 entre IPCA + 7,82% e 7,86%. São as maiores taxas desde o início da newsletter.",
+  "Sexta foi feriado e hoje não há pregão. A volatilidade deve continuar na segunda, dia de Boletim Focus."
  ],
  "gauges": [
   {
@@ -263,7 +263,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nome": "Prefixado",
    "nota": 9,
    "cor": "pre",
-   "why": "CDBs a 15,5% e LCA isenta a 12,5% contra Selic esperada de 12,75% em 2027. O fiscal pode empurrar as taxas mais para cima."
+   "why": "Taxas acima de 15% no Tesouro e de 16% em CDBs. Prêmio alto, mas a volatilidade está extrema: só para quem leva até o vencimento."
   },
   {
    "nome": "IPCA+",
@@ -280,7 +280,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  "topWhy": {
   "original-cdb-2031": "Maior taxa prefixada com emissor identificado na XP em 18/11, com FGC. Taxa bem acima da média: confira o rating e fique dentro do limite do FGC.",
   "xp-lca-pre": "Isenta de IR por 12 meses. 12,50% sem imposto equivale a um CDB de cerca de 15,2%, com prazo curto e FGC (prateleira de 16/11).",
-  "td-ipca-2032": "Juro real de 7,74% com garantia do Tesouro e resgate diário. Alternativa com FGC: CDB IPCA+ a 7,95% na XP, sem resgate antes do vencimento."
+  "td-ipca-2032": "Juro real entre 7,82% e 7,86% depois da disparada de 19/11, com garantia do Tesouro. A negociação chegou a ser suspensa: só para quem leva até 2032."
  },
  "offers": [
   {
@@ -452,16 +452,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.94,
+   "taxa": 15.33,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "",
-   "data": "2026-11-18",
-   "fonte": "InvestNews"
+   "nota": "Após a retomada; InfoMoney: acima de 15%",
+   "data": "2026-11-19",
+   "fonte": "Aciara",
+   "delta": 0.39
   },
   {
    "id": "td-pre-2032",
@@ -470,16 +471,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 15.28,
+   "taxa": 15.6,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "",
-   "data": "2026-11-18",
-   "fonte": "InvestNews"
+   "nota": "Faixa do dia: 15,40% a 15,60%",
+   "data": "2026-11-19",
+   "fonte": "Aciara",
+   "delta": 0.32
   },
   {
    "id": "xp-ipca",
@@ -524,16 +526,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "ipca",
-   "taxa": 7.74,
+   "taxa": 7.82,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "",
-   "data": "2026-11-18",
-   "fonte": "InvestNews"
+   "nota": "Faixa do dia: 7,82% a 7,86%",
+   "data": "2026-11-19",
+   "fonte": "InfoMoney",
+   "delta": 0.08
   },
   {
    "id": "c6-ipca",
@@ -659,8 +662,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Teto da prateleira; emissor não informado",
    "data": "2026-11-19",
-   "fonte": "SpaceMoney",
-   "delta": 0.74
+   "fonte": "SpaceMoney"
   },
   {
    "id": "bancoxp-pre-2030",
@@ -768,8 +770,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Equivale a CDB de ~14,2%",
    "data": "2026-11-19",
-   "fonte": "SpaceMoney",
-   "delta": 0.3
+   "fonte": "SpaceMoney"
   },
   {
    "id": "original-cdb-2031",
@@ -812,15 +813,15 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "pre": [
    {
     "t": "2029",
-    "taxa": 14.94,
+    "taxa": 15.33,
     "prev": 14.94,
-    "data": "18/11"
+    "data": "19/11"
    },
    {
     "t": "2032",
-    "taxa": 15.28,
+    "taxa": 15.6,
     "prev": 15.28,
-    "data": "18/11"
+    "data": "19/11"
    },
    {
     "t": "2037 JS",
@@ -838,9 +839,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 7.74,
+    "taxa": 7.82,
     "prev": 7.74,
-    "data": "18/11"
+    "data": "19/11"
    },
    {
     "t": "2040",
@@ -926,9 +927,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.74,
    "cdbPreXP": 16.59,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-11-21",
+   "pre2029": 15.33,
+   "ipca2032": 7.82,
+   "cdbPreXP": 16.59,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
+  {
+   "nivel": "alto",
+   "titulo": "Tesouro suspendeu negociação em 19/11",
+   "texto": "Com a disparada dos juros, prefixados e IPCA+ ficaram temporariamente fora do ar. Só o Tesouro Selic e o Tesouro Reserva seguiram disponíveis. Em dias assim, você pode não conseguir vender na hora."
+  },
   {
    "nivel": "alto",
    "titulo": "LCI do BRB a 106,5% do CDI",
@@ -982,16 +995,20 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Feriado",
-   "texto": "Hoje (20/11) não há pregão nem CDI. Taxas do Tesouro seguem as de 18/11; as de 19/11 não foram encontradas."
+   "tag": "Tesouro",
+   "texto": "Negociação suspensa em 19/11. Na retomada: Prefixado 2029 de 14,94% para 15,33%, Prefixado 2032 de 15,28% para até 15,60%, IPCA+ 2032 de 7,74% para 7,82%–7,86%."
+  },
+  {
+   "tag": "Juros",
+   "texto": "O DI de jan/2029 subiu para 15,30% após declarações do presidente Lula em Brasília."
   },
   {
    "tag": "XP",
-   "texto": "Teto do CDB prefixado de 15,85% para 16,59% (19/11). LCI prefixada de 12 meses de 11,40% para 11,70%. Nova LCD do BNDES a 80,5% do CDI."
+   "texto": "Sem prateleira nova: sexta foi feriado e hoje é sábado. Ofertas seguem as de 19/11."
   },
   {
    "tag": "Top 3",
-   "texto": "Mesmos produtos. O CDB do Original segue no topo por ter emissor identificado."
+   "texto": "Mesmos produtos. O IPCA+ 2032 subiu para 7,82%."
   }
  ],
  "agenda": [
@@ -1009,10 +1026,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "O que é LCD",
-  "texto": "A Letra de Crédito do Desenvolvimento é emitida por bancos de desenvolvimento, como o BNDES, para financiar projetos. Para pessoa física é isenta de IR, como LCI e LCA, mas não tem garantia do FGC: o risco é do próprio emissor. A de hoje paga 80,5% do CDI, o que equivale a um CDB de cerca de 97,6% do CDI em 1 ano."
+  "titulo": "Por que o Tesouro suspende a negociação",
+  "texto": "Quando as taxas oscilam demais em pouco tempo, o Tesouro pausa a compra e a venda dos títulos afetados para atualizar os preços. O Tesouro Selic costuma seguir disponível. Por isso a reserva de emergência deve ficar no pós-fixado, e não em prefixado ou IPCA+."
  },
  "sources": [
+  {
+   "nome": "InfoMoney: Tesouro suspende negociação (19/11)",
+   "url": "https://www.infomoney.com.br/onde-investir/juros-disparam-e-tesouro-direto-suspende-negociacao-de-prefixados-e-ipca/"
+  },
+  {
+   "nome": "Acionista: suspensão de prefixados e IPCA+",
+   "url": "https://acionista.com.br/tesouro-direto-suspende-prefixados-ipca/"
+  },
+  {
+   "nome": "Aciara: taxas após a retomada",
+   "url": "https://aciara.com.br/tesouro-direto-suspenso-apos-alta-dos-juros"
+  },
   {
    "nome": "SpaceMoney: XP oferece CDB de 16,59% (19/11)",
    "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/cdbs-da-xp-renda-fixa-16-59"

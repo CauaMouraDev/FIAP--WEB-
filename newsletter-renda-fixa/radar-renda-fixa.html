@@ -229,10 +229,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 12,
-  "date": "2026-11-22",
-  "label": "domingo, 22 de novembro de 2026",
-  "time": "Edição de fim de semana · taxas de 19/11"
+  "n": 13,
+  "date": "2026-11-23",
+  "label": "segunda-feira, 23 de novembro de 2026",
+  "time": "Enviado às 10h · Tesouro: fechamento oficial de 19/11 · XP de 17 a 19/11"
  },
  "macro": {
   "selic": 13.75,
@@ -241,23 +241,23 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca12m": 4.63,
   "ipca12mPrev": 4.63,
   "focusSelic2026": 13.75,
-  "focusSelic2027": 12.75,
-  "focusIpca2026": 5.11,
-  "focusIpca2027": 5.0,
+  "focusSelic2027": 13.0,
+  "focusIpca2026": 5.15,
+  "focusIpca2027": 5.12,
   "copomDate": "2026-12-09",
   "copomLabel": "8 e 9/12"
  },
  "tldr": [
-  "Domingo sem pregão: as taxas são as de quinta (19/11), dia em que o Tesouro suspendeu a negociação de prefixados e IPCA+.",
-  "Em uma semana e meia, o Prefixado 2029 foi de 14,63% para 15,33% e o melhor CDB prefixado da XP, de 14,65% para 16,59%.",
-  "Amanhã (23/11) sai o Boletim Focus. O IPCA-15 de novembro deve sair nesta semana; a data não foi confirmada."
+  "O Focus subiu a Selic esperada para 2027 de 12,75% para 13%, a segunda alta seguida. O IPCA de 2027 foi a 5,12% e o dólar de 2026, a R$ 5,55.",
+  "O fechamento oficial de 19/11 ficou abaixo dos picos do dia: Prefixado 2029 a 15,04%, Prefixado 2032 a 15,43% e IPCA+ 2032 a IPCA + 7,82%.",
+  "Na XP, a LCA prefixada de 12 meses chegou a 12,65% sem IR (17/11), o que equivale a um CDB de cerca de 15,3%."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 8,
    "cor": "pos",
-   "why": "Selic esperada em 13,75% até o fim do ano; ideal para reserva e curto prazo."
+   "why": "Selic esperada em 13,75% até o fim do ano e 13% em 2027: o pós continua rendendo bem por mais tempo."
   },
   {
    "nome": "Prefixado",
@@ -279,8 +279,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "topWhy": {
   "original-cdb-2031": "Maior taxa prefixada com emissor identificado na XP em 18/11, com FGC. Taxa bem acima da média: confira o rating e fique dentro do limite do FGC.",
-  "xp-lca-pre": "Isenta de IR por 12 meses. 12,50% sem imposto equivale a um CDB de cerca de 15,2%, com prazo curto e FGC (prateleira de 16/11).",
-  "td-ipca-2032": "Juro real entre 7,82% e 7,86% depois da disparada de 19/11, com garantia do Tesouro. A negociação chegou a ser suspensa: só para quem leva até 2032."
+  "xp-lca-pre": "Isenta de IR por 12 meses. 12,65% sem imposto equivale a um CDB de cerca de 15,3%, com prazo curto e FGC (17/11).",
+  "td-ipca-2032": "Juro real de 7,82% no fechamento oficial de 19/11, com garantia do Tesouro. Inflação esperada de 5,12% em 2027 reforça a proteção."
  },
  "offers": [
   {
@@ -452,16 +452,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 15.33,
+   "taxa": 15.04,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Após a retomada; InfoMoney: acima de 15%",
+   "nota": "Fechamento oficial; pico do dia: 15,33%",
    "data": "2026-11-19",
-   "fonte": "Aciara"
+   "fonte": "Calculadora.com.br (Tesouro Nacional)",
+   "delta": -0.29
   },
   {
    "id": "td-pre-2032",
@@ -470,16 +471,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 15.6,
+   "taxa": 15.43,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Faixa do dia: 15,40% a 15,60%",
+   "nota": "Fechamento oficial; pico do dia: 15,60%",
    "data": "2026-11-19",
-   "fonte": "Aciara"
+   "fonte": "Calculadora.com.br (Tesouro Nacional)",
+   "delta": -0.17
   },
   {
    "id": "xp-ipca",
@@ -531,9 +533,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Faixa do dia: 7,82% a 7,86%",
+   "nota": "Fechamento oficial",
    "data": "2026-11-19",
-   "fonte": "InfoMoney"
+   "fonte": "Calculadora.com.br (Tesouro Nacional)"
   },
   {
    "id": "c6-ipca",
@@ -614,16 +616,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "isento",
    "idx": "pre",
-   "taxa": 12.5,
+   "taxa": 12.65,
    "prazo": "1 ano",
    "liq": false,
    "garantia": "FGC",
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "12 meses; equivale a CDB de ~15,2%",
-   "data": "2026-11-16",
-   "fonte": "Acionista"
+   "nota": "12 meses; equivale a CDB de ~15,3%",
+   "data": "2026-11-17",
+   "fonte": "InfoMoney",
+   "delta": 0.15
   },
   {
    "id": "btg-lca-ipca",
@@ -810,13 +813,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "pre": [
    {
     "t": "2029",
-    "taxa": 15.33,
+    "taxa": 15.04,
     "prev": 15.33,
     "data": "19/11"
    },
    {
     "t": "2032",
-    "taxa": 15.6,
+    "taxa": 15.43,
     "prev": 15.6,
     "data": "19/11"
    },
@@ -842,9 +845,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2040",
-    "taxa": 7.52,
+    "taxa": 7.54,
     "prev": 7.52,
-    "data": "17/11"
+    "data": "19/11"
    },
    {
     "t": "2050",
@@ -938,6 +941,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.82,
    "cdbPreXP": 16.59,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-11-23",
+   "pre2029": 15.04,
+   "ipca2032": 7.82,
+   "cdbPreXP": 16.59,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
@@ -999,26 +1009,30 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Mercado",
-   "texto": "Domingo sem pregão. Nenhuma taxa nova desde quinta (19/11)."
+   "tag": "Focus",
+   "texto": "Selic de 2027 de 12,75% para 13%. IPCA de 2026 de 5,11% para 5,15% e de 2027 de 5% para 5,12%. Dólar de 2026 a R$ 5,55."
   },
   {
-   "tag": "Semana",
-   "texto": "Prefixado 2029 de 14,63% (11/11) para 15,33% (19/11). Melhor CDB prefixado da XP de 14,65% para 16,59%."
+   "tag": "Tesouro",
+   "texto": "Trocamos os valores do meio do dia pelo fechamento oficial de 19/11: Prefixado 2029 a 15,04% (pico de 15,33%), Prefixado 2032 a 15,43% (pico de 15,60%), IPCA+ 2040 a 7,54%."
+  },
+  {
+   "tag": "XP",
+   "texto": "LCA prefixada de 12 meses de 12,50% para 12,65% (17/11). A prateleira de hoje não foi encontrada."
   },
   {
    "tag": "Top 3",
-   "texto": "Sem mudança em relação a ontem."
+   "texto": "Mesmos produtos. A LCA subiu para 12,65%."
   }
  ],
  "agenda": [
   {
-   "data": "23/11",
-   "evento": "Boletim Focus"
-  },
-  {
    "data": "24–25/11",
    "evento": "IPCA-15 de novembro (data a confirmar)"
+  },
+  {
+   "data": "30/11",
+   "evento": "Boletim Focus"
   },
   {
    "data": "09/12",
@@ -1030,10 +1044,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Escada de vencimentos",
-  "texto": "Em vez de colocar tudo num único prazo, divida o dinheiro em títulos que vencem em anos diferentes, como 2027, 2029 e 2032. Assim parte do dinheiro volta todo ano, você reinveste com as taxas da época e não depende de vender nada em dias de estresse como 19/11."
+  "titulo": "Taxa do meio do dia ou de fechamento?",
+  "texto": "As taxas do Tesouro mudam ao longo do pregão. Notícias publicadas à tarde mostram o momento em que foram escritas, enquanto o fechamento oficial é o que o Tesouro registra no fim do dia. Em dias agitados como 19/11, a diferença passou de 0,2 p.p. Ao comprar, vale a taxa que aparece na tela na hora."
  },
  "sources": [
+  {
+   "nome": "InfoMoney: Boletim Focus de 23/11",
+   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-23112026/"
+  },
+  {
+   "nome": "Calculadora.com.br: taxas oficiais do Tesouro (19/11)",
+   "url": "https://www.calculadora.com.br/tesouro/"
+  },
+  {
+   "nome": "InfoMoney: CDBs pagam até 15,61% na XP (17/11)",
+   "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-cdbs-pagam-ate-1561-ao-ano-na-xp-veja-outros-rendimentos-hoje/"
+  },
   {
    "nome": "InfoMoney: Tesouro suspende negociação (19/11)",
    "url": "https://www.infomoney.com.br/onde-investir/juros-disparam-e-tesouro-direto-suspende-negociacao-de-prefixados-e-ipca/"
@@ -1069,10 +1095,6 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nome": "Genial: resumo da semana (pacote fiscal e DI)",
    "url": "https://analisa.genialinvestimentos.com.br/macro-strategy/analises/expresso-bolsa-semanal-pacote-fiscal-juros-americanos-balancos"
-  },
-  {
-   "nome": "InfoMoney: Boletim Focus de 16/11",
-   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-16112026/"
   },
   {
    "nome": "InvestNews: Tesouro Direto na abertura de 16/11",

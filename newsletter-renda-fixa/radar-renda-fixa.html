@@ -229,10 +229,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 16,
-  "date": "2026-11-26",
-  "label": "quinta-feira, 26 de novembro de 2026",
-  "time": "Enviado às 10h · Tesouro: tarde de 25/11 · XP de 25/11 · IPCA-15 de hoje"
+  "n": 17,
+  "date": "2026-11-27",
+  "label": "sexta-feira, 27 de novembro de 2026",
+  "time": "Enviado às 10h · Tesouro: tarde de 26/11 · XP de 26/11"
  },
  "macro": {
   "selic": 13.75,
@@ -249,39 +249,39 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "O IPCA-15 de novembro veio em 0,22%, abaixo das projeções (0,34% a 0,37%). Em 12 meses, 4,64%.",
-  "No Tesouro, os prefixados recuaram mais em 25/11: 2029 a 14,76% e 2032 a 15,15%. Já o IPCA+ 2032 subiu para 7,84%, em meio a rumores sobre a Fazenda.",
-  "Na XP, o CDB IPCA+ chegou a IPCA + 8,80% e o teto do prefixado voltou a 15,45%. O pós-fixado caiu para 100,25% do CDI."
+  "Os prefixados do Tesouro caíram abaixo de 15% em 26/11, com o IPCA-15 fraco e a notícia de que Lula sondou Luiz Carlos Trabuco para a Fazenda: 2029 a 14,47% e 2032 a 14,82%.",
+  "Na XP, o teto do CDB prefixado saltou para 16,72%, com emissor não informado. A LCA prefixada de 12 meses caiu para 12,43% sem IR, ainda equivalente a um CDB de cerca de 15,1%.",
+  "O Tesouro IPCA+ 2032 recuou para 7,69%. Na XP, o CDB IPCA+ do Banco XP para 2031 paga IPCA + 7,62%."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 7,
    "cor": "pos",
-   "why": "Selic em 13,75%, mas o teto do pós na XP caiu para 100,25% do CDI (25/11). Liquidez diária com 110%+ ainda é boa reserva."
+   "why": "Selic em 13,75% e Copom em 12 dias. Pós de 12 meses a 104% do CDI na XP (26/11)."
   },
   {
    "nome": "Prefixado",
    "nota": 8,
    "cor": "pre",
-   "why": "Inflação abaixo do esperado ajuda os prefixados, que recuaram de novo. Tesouro 2032 ainda acima de 15%."
+   "why": "Tesouro abaixo de 15% pela primeira vez desde o início de novembro, mas CDBs ainda passam de 15%. A janela das taxas mais altas está se fechando."
   },
   {
    "nome": "IPCA+",
-   "nota": 9,
+   "nota": 8,
    "cor": "ipca",
-   "why": "CDB IPCA+ a 8,80% na XP e Tesouro IPCA+ 2032 de volta a 7,84%: juro real muito alto para quem leva até o vencimento."
+   "why": "Tesouro IPCA+ 2032 a 7,69% e CDB Banco XP a 7,62%: juro real ainda alto, mas recuando."
   }
  ],
  "top3": [
   "xp-lca-pre",
-  "xp-ipca",
+  "bancoxp-ipca-2031",
   "td-pre-2032"
  ],
  "topWhy": {
-  "xp-lca-pre": "Isenta de IR por 12 meses. 12,80% sem imposto equivale a um CDB de cerca de 15,5%, com prazo curto e FGC (XP, 24/11; prateleira de 25/11 não encontrada).",
-  "xp-ipca": "Juro real de até 8,80% acima da inflação, com FGC (XP, 25/11). Emissor não informado: confira banco e rating.",
-  "td-pre-2032": "15,15% ao ano com garantia do Tesouro (tarde de 25/11). Trava taxa alta por 6 anos, com resgate diário a preço de mercado."
+  "xp-lca-pre": "Isenta de IR por 12 meses. 12,43% sem imposto equivale a um CDB de cerca de 15,1%, com prazo curto e FGC (XP, 26/11).",
+  "bancoxp-ipca-2031": "CDB do Banco XP a IPCA + 7,62% até nov/2031, com FGC e emissor identificado (26/11). Juro real perto do Tesouro, com proteção do FGC.",
+  "td-pre-2032": "14,82% ao ano com garantia do Tesouro (tarde de 26/11). Mesmo abaixo de 15%, trava uma taxa alta por 6 anos, com resgate diário a preço de mercado."
  },
  "offers": [
   {
@@ -417,7 +417,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "pos",
    "idx": "cdi",
-   "taxa": 100.25,
+   "taxa": 104.0,
    "prazo": "12 meses",
    "liq": false,
    "garantia": "FGC",
@@ -425,9 +425,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "promo": false,
    "risco": "baixo",
    "nota": "",
-   "data": "2026-11-25",
+   "data": "2026-11-26",
    "fonte": "InfoMoney",
-   "delta": -4.75
+   "delta": 3.75
   },
   {
    "id": "sofisa",
@@ -454,17 +454,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.76,
+   "taxa": 14.47,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Tarde de 25/11 (pouco antes das 16h)",
-   "data": "2026-11-25",
+   "nota": "Tarde de 26/11; AVNews: 14,53%",
+   "data": "2026-11-26",
    "fonte": "InfoMoney",
-   "delta": -0.11
+   "delta": -0.29
   },
   {
    "id": "td-pre-2032",
@@ -473,17 +473,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 15.15,
+   "taxa": 14.82,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Tarde de 25/11; fechamento de 24/11: 15,32%",
-   "data": "2026-11-25",
+   "nota": "Tarde de 26/11; AVNews: 14,92%",
+   "data": "2026-11-26",
    "fonte": "InfoMoney",
-   "delta": -0.07
+   "delta": -0.33
   },
   {
    "id": "xp-ipca",
@@ -492,17 +492,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "ipca",
    "idx": "ipca",
-   "taxa": 8.8,
+   "taxa": 6.95,
    "prazo": "Mais de 1 ano",
    "liq": false,
    "garantia": "FGC",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "",
-   "data": "2026-11-25",
+   "nota": "Teto informado; a mesma prateleira lista CDB Banco XP a IPCA + 7,62%",
+   "data": "2026-11-26",
    "fonte": "InfoMoney",
-   "delta": 0.35
+   "delta": -1.85
   },
   {
    "id": "genial-ipca",
@@ -529,17 +529,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "ipca",
-   "taxa": 7.84,
+   "taxa": 7.69,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Tarde de 25/11",
-   "data": "2026-11-25",
+   "nota": "Tarde de 26/11; Money Times: 7,72%",
+   "data": "2026-11-26",
    "fonte": "InfoMoney",
-   "delta": 0.05
+   "delta": -0.15
   },
   {
    "id": "c6-ipca",
@@ -620,16 +620,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "isento",
    "idx": "pre",
-   "taxa": 12.8,
+   "taxa": 12.43,
    "prazo": "1 ano",
    "liq": false,
    "garantia": "FGC",
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "12 meses; equivale a CDB de ~15,5%",
-   "data": "2026-11-24",
-   "fonte": "InfoMoney"
+   "nota": "12 meses; equivale a CDB de ~15,1%",
+   "data": "2026-11-26",
+   "fonte": "InfoMoney",
+   "delta": -0.37
   },
   {
    "id": "btg-lca-ipca",
@@ -656,17 +657,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "pre",
    "idx": "pre",
-   "taxa": 15.45,
+   "taxa": 16.72,
    "prazo": "Mais de 12 meses",
    "liq": false,
    "garantia": "FGC",
    "isento": false,
    "promo": false,
-   "risco": "baixo",
-   "nota": "Teto da prateleira; emissor não informado",
-   "data": "2026-11-25",
+   "risco": "medio",
+   "nota": "Teto da prateleira; emissor não informado; salto de 1,27 p.p.",
+   "data": "2026-11-26",
    "fonte": "InfoMoney",
-   "delta": 0.18
+   "delta": 1.27
   },
   {
    "id": "bancoxp-pre-2030",
@@ -765,16 +766,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "isento",
    "idx": "pre",
-   "taxa": 11.5,
+   "taxa": 11.2,
    "prazo": "12 meses",
    "liq": false,
    "garantia": "FGC",
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Equivale a CDB de ~13,9%",
-   "data": "2026-11-23",
-   "fonte": "Gazeta Mercantil"
+   "nota": "Equivale a CDB de ~13,6%",
+   "data": "2026-11-26",
+   "fonte": "InfoMoney",
+   "delta": -0.3
   },
   {
    "id": "original-cdb-2031",
@@ -837,7 +839,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "isento",
    "idx": "ipca",
-   "taxa": 3.99,
+   "taxa": 3.96,
    "prazo": "12 meses",
    "liq": false,
    "garantia": "FGC",
@@ -845,8 +847,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "promo": false,
    "risco": "baixo",
    "nota": "Teto do dia",
-   "data": "2026-11-24",
-   "fonte": "InfoMoney"
+   "data": "2026-11-26",
+   "fonte": "InfoMoney",
+   "delta": -0.03
   },
   {
    "id": "bancoxp-pre-2029",
@@ -883,26 +886,44 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nota": "Novo na lista",
    "data": "2026-11-25",
    "fonte": "InfoMoney"
+  },
+  {
+   "id": "bancoxp-ipca-2031",
+   "nome": "CDB IPCA+",
+   "emissor": "Banco XP",
+   "onde": "XP",
+   "cat": "ipca",
+   "idx": "ipca",
+   "taxa": 7.62,
+   "prazo": "nov/2031",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": false,
+   "promo": false,
+   "risco": "baixo",
+   "nota": "Novo na lista",
+   "data": "2026-11-26",
+   "fonte": "InfoMoney"
   }
  ],
  "tesouro": {
   "pre": [
    {
     "t": "2029",
-    "taxa": 14.76,
-    "prev": 14.87,
-    "data": "25/11"
+    "taxa": 14.47,
+    "prev": 14.76,
+    "data": "26/11"
    },
    {
     "t": "2032",
-    "taxa": 15.15,
-    "prev": 15.22,
-    "data": "25/11"
+    "taxa": 14.82,
+    "prev": 15.15,
+    "data": "26/11"
    },
    {
     "t": "2037 JS",
     "taxa": 15.12,
-    "prev": 15.52,
+    "prev": 15.12,
     "data": "25/11"
    }
   ],
@@ -915,21 +936,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 7.84,
-    "prev": 7.79,
-    "data": "25/11"
+    "taxa": 7.69,
+    "prev": 7.84,
+    "data": "26/11"
    },
    {
     "t": "2040",
     "taxa": 7.56,
-    "prev": 7.48,
+    "prev": 7.56,
     "data": "25/11"
    },
    {
     "t": "2050",
-    "taxa": 7.58,
-    "prev": 7.48,
-    "data": "25/11"
+    "taxa": 7.39,
+    "prev": 7.58,
+    "data": "26/11"
    }
   ]
  },
@@ -1045,6 +1066,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.84,
    "cdbPreXP": 15.45,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-11-27",
+   "pre2029": 14.47,
+   "ipca2032": 7.69,
+   "cdbPreXP": 16.72,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
@@ -1055,8 +1083,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "medio",
-   "titulo": "Pós-fixado mais fraco na XP",
-   "texto": "O teto do CDB pós de 12 meses caiu de 105% para 100,25% do CDI em um dia. Para reserva, caixinhas e CDBs de liquidez diária com mais de 100% do CDI seguem melhores."
+   "titulo": "CDB a 16,72% sem emissor",
+   "texto": "O teto da XP saltou 1,27 p.p. em um dia, enquanto o Tesouro caiu. Taxa muito acima do mercado costuma vir de emissor menor: confira banco, rating e prazo, e fique dentro do FGC."
   },
   {
    "nivel": "medio",
@@ -1116,20 +1144,20 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "IPCA-15",
-   "texto": "Novembro em 0,22% (outubro: 0,32%), abaixo das projeções de 0,34% a 0,37%. Em 12 meses, 4,64%."
+   "tag": "Tesouro",
+   "texto": "Tarde de 26/11: Prefixado 2029 de 14,76% para 14,47%, 2032 de 15,15% para 14,82%. IPCA+ 2032 de 7,84% para 7,69%, 2050 a 7,39%."
   },
   {
-   "tag": "Tesouro",
-   "texto": "Tarde de 25/11: Prefixado 2029 de 14,87% para 14,76%, 2032 de 15,22% para 15,15%, 2037 JS a 15,12%. IPCA+ 2032 de 7,79% para 7,84%, 2040 a 7,56%, 2050 a 7,58%."
+   "tag": "Fazenda",
+   "texto": "Lula sondou Luiz Carlos Trabuco para o Ministério da Fazenda; o mercado reagiu com queda dos juros."
   },
   {
    "tag": "XP",
-   "texto": "CDB IPCA+ de 8,45% para 8,80%. Teto do CDB pré de 15,27% para 15,45%. Pós de 105% para 100,25% do CDI. Entra CDB Banco XP IPCA+ 7,81% (2032)."
+   "texto": "Teto do CDB pré de 15,45% para 16,72%. LCA pré de 12,80% para 12,43%. LCI pré a 11,20%. Pós a 104% do CDI. CDB IPCA+: teto informado de 6,95%, mas CDB Banco XP a 7,62%."
   },
   {
    "tag": "Top 3",
-   "texto": "Sai o CDB Banco XP 2031 (taxa de 23/11, já antiga); entram o CDB IPCA+ a 8,80% e o Tesouro Prefixado 2032. Sai o Tesouro IPCA+ 2032."
+   "texto": "Sai o CDB IPCA+ sem emissor; entra o CDB IPCA+ do Banco XP a 7,62%. LCA e Tesouro Prefixado 2032 seguem, com taxas menores."
   }
  ],
  "agenda": [
@@ -1151,10 +1179,26 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "O que é o IPCA-15?",
-  "texto": "É a prévia da inflação oficial: o IBGE mede os preços de meados do mês anterior a meados do mês atual. Sai cerca de duas semanas antes do IPCA cheio e mexe com as taxas do Tesouro IPCA+ e prefixado. Inflação abaixo do esperado, como hoje, costuma derrubar as taxas dos prefixados."
+  "titulo": "Quando o Tesouro cai e o CDB sobe",
+  "texto": "Em 26/11 o Tesouro Prefixado caiu abaixo de 15%, mas o teto do CDB na XP subiu para 16,72%. Bancos menores pagam mais para captar, e essa diferença é o prêmio pelo risco de crédito. Até o limite do FGC o risco é coberto; acima dele, o Tesouro é mais seguro."
  },
  "sources": [
+  {
+   "nome": "InfoMoney: CDBs pagam até 16,72% na XP (26/11)",
+   "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-26112026/"
+  },
+  {
+   "nome": "InfoMoney: título do Tesouro cai quase 1 p.p. com efeito Trabuco (26/11)",
+   "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-26112026/"
+  },
+  {
+   "nome": "Money Times: prefixados caem abaixo de 15% (26/11)",
+   "url": "https://www.moneytimes.com.br/tesouro-direto-prefixados-caem-abaixo-de-15-com-trabuco-no-radar-e-surpresa-na-inflacao-jcav/"
+  },
+  {
+   "nome": "AVNews: prefixado 2032 cai a 14,92% (26/11)",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/tesouro-direto-prefixado-2032-cai-a-1492-ao-ano"
+  },
   {
    "nome": "IBGE: IPCA-15 de novembro é de 0,22% (26/11)",
    "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48751-noticiaipca15novembro"

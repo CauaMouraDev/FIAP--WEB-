@@ -229,10 +229,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 19,
-  "date": "2026-11-29",
-  "label": "domingo, 29 de novembro de 2026",
-  "time": "Enviado às 10h · Sem pregão no fim de semana: Tesouro e XP de 27/11"
+  "n": 20,
+  "date": "2026-11-30",
+  "label": "segunda-feira, 30 de novembro de 2026",
+  "time": "Enviado às 10h · Tesouro: manhã de 30/11 · XP de 27/11 · Focus de hoje"
  },
  "macro": {
   "selic": 13.75,
@@ -242,35 +242,35 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca12mPrev": 4.63,
   "focusSelic2026": 13.75,
   "focusSelic2027": 13.0,
-  "focusIpca2026": 5.15,
-  "focusIpca2027": 5.12,
+  "focusIpca2026": 5.17,
+  "focusIpca2027": 5.19,
   "copomDate": "2026-12-09",
   "copomLabel": "8 e 9/12",
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "Fim de semana sem pregão: as taxas são as do fechamento de sexta (27/11), dia em que o 'sim' de Trabuco à Fazenda derrubou os juros.",
-  "A taxa da LCA de 27/11 apareceu: 12,48% sem IR na XP, o que equivale a um CDB de cerca de 15,1%. Segue como a melhor opção prefixada de 1 ano da prateleira.",
-  "Amanhã (30/11) sai o Boletim Focus, o primeiro depois da escolha de Trabuco. O Copom decide a Selic em 10 dias."
+  "O Focus de hoje subiu a inflação esperada: 5,17% em 2026 e 5,19% em 2027. A Selic esperada segue em 13,75% no fim deste ano e 13% em 2027; o dólar foi a R$ 5,60.",
+  "No Tesouro, os prefixados seguem caindo na manhã de 30/11 (2029 a 13,72%, 2032 a 14,09%), enquanto o IPCA+ 2032 subiu para 7,44% com a inflação esperada maior.",
+  "A prateleira da XP de hoje não foi encontrada. Pelas taxas de 27/11, a LCA de 12,48% sem IR (≈ CDB de 15,1%) segue como a melhor opção prefixada de 1 ano."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 8,
    "cor": "pos",
-   "why": "O Tesouro Selic e o CDB a 105% do CDI rendem mais em 1 ano que o Prefixado 2029 (13,80%), com menos risco."
+   "why": "Selic esperada em 13,75% até o fim do ano. Tesouro Selic e CDBs a 105% do CDI rendem mais em 1 ano que o Prefixado 2029, com menos risco."
   },
   {
    "nome": "Prefixado",
    "nota": 7,
    "cor": "pre",
-   "why": "Taxas caíram até 0,86 p.p. em um dia. Ainda pagam perto de 14%, mas o grosso do prêmio ficou para quem comprou antes."
+   "why": "Taxas abaixo de 14,1% no Tesouro. A inflação implícita no 2032 está em cerca de 6,2% ao ano, acima do Focus: prefixado só ganha do IPCA+ se a inflação ficar acima disso."
   },
   {
    "nome": "IPCA+",
-   "nota": 7,
+   "nota": 8,
    "cor": "ipca",
-   "why": "Tesouro IPCA+ 2032 a 7,35% e longos perto de 7,2%. Juro real ainda alto, mas bem abaixo dos 7,9% da semana passada."
+   "why": "IPCA+ 2032 voltou a 7,44% e CDB IPCA+ a 8,10% na XP (27/11). Com a inflação esperada subindo, proteção contra inflação ganha valor."
   }
  ],
  "top3": [
@@ -280,8 +280,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "topWhy": {
   "xp-lca-pre": "Isenta de IR por 12 meses. 12,48% sem imposto equivale a um CDB de cerca de 15,1%, acima do teto do CDB prefixado (14,30%), com FGC (XP, 27/11).",
-  "xp-ipca": "Juro real de até 8,10% acima da inflação, com FGC (XP, 27/11), bem acima do Tesouro IPCA+ 2032 (7,35%). Emissor não informado: confira banco e rating.",
-  "td-pre-2032": "14,17% ao ano com garantia do Tesouro (fechamento de 27/11). Caiu forte, mas ainda trava taxa alta por 6 anos."
+  "xp-ipca": "Juro real de até 8,10% acima da inflação, com FGC (XP, 27/11), acima do Tesouro IPCA+ 2032 (7,44%). Emissor não informado: confira banco e rating.",
+  "td-pre-2032": "14,09% ao ano com garantia do Tesouro (manhã de 30/11). Ainda trava taxa alta por 6 anos, mas só ganha do IPCA+ se a inflação média ficar abaixo de ~6,2% ao ano."
  },
  "offers": [
   {
@@ -453,16 +453,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 13.8,
+   "taxa": 13.72,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Fechamento de 27/11; chegou a ~13% no dia",
-   "data": "2026-11-27",
-   "fonte": "InfoMoney"
+   "nota": "Manhã de 30/11",
+   "data": "2026-11-30",
+   "fonte": "InvestNews",
+   "delta": -0.08
   },
   {
    "id": "td-pre-2032",
@@ -471,16 +472,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.17,
+   "taxa": 14.09,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Fechamento de 27/11; Spacemoney citou 13,96% no meio do dia",
-   "data": "2026-11-27",
-   "fonte": "InfoMoney"
+   "nota": "Manhã de 30/11",
+   "data": "2026-11-30",
+   "fonte": "InvestNews",
+   "delta": -0.08
   },
   {
    "id": "xp-ipca",
@@ -525,16 +527,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "ipca",
-   "taxa": 7.35,
+   "taxa": 7.44,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Fechamento de 27/11; chegou a 6,98% na abertura",
-   "data": "2026-11-27",
-   "fonte": "InfoMoney"
+   "nota": "Manhã de 30/11",
+   "data": "2026-11-30",
+   "fonte": "InvestNews",
+   "delta": 0.09
   },
   {
    "id": "c6-ipca",
@@ -624,8 +627,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "12 meses; equivale a CDB de ~15,1%",
    "data": "2026-11-27",
-   "fonte": "InfoMoney",
-   "delta": 0.05
+   "fonte": "InfoMoney"
   },
   {
    "id": "btg-lca-ipca",
@@ -769,8 +771,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Equivale a CDB de ~13,5%",
    "data": "2026-11-27",
-   "fonte": "InfoMoney",
-   "delta": -0.1
+   "fonte": "InfoMoney"
   },
   {
    "id": "original-cdb-2031",
@@ -921,21 +922,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "pre": [
    {
     "t": "2029",
-    "taxa": 13.8,
+    "taxa": 13.72,
     "prev": 13.8,
-    "data": "27/11"
+    "data": "30/11"
    },
    {
     "t": "2032",
-    "taxa": 14.17,
+    "taxa": 14.09,
     "prev": 14.17,
-    "data": "27/11"
+    "data": "30/11"
    },
    {
     "t": "2037 JS",
-    "taxa": 15.12,
+    "taxa": 14.2,
     "prev": 15.12,
-    "data": "25/11"
+    "data": "30/11"
    }
   ],
   "ipca": [
@@ -947,21 +948,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 7.35,
+    "taxa": 7.44,
     "prev": 7.35,
-    "data": "27/11"
+    "data": "30/11"
    },
    {
     "t": "2040",
-    "taxa": 7.15,
+    "taxa": 7.2,
     "prev": 7.15,
-    "data": "27/11"
+    "data": "30/11"
    },
    {
     "t": "2050",
     "taxa": 7.19,
     "prev": 7.19,
-    "data": "27/11"
+    "data": "30/11"
    }
   ]
  },
@@ -1098,6 +1099,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.35,
    "cdbPreXP": 14.3,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-11-30",
+   "pre2029": 13.72,
+   "ipca2032": 7.44,
+   "cdbPreXP": 14.3,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
@@ -1174,22 +1182,26 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Mercado",
-   "texto": "Sem pregão no sábado e no domingo. Tesouro e CDBs seguem com as taxas do fechamento de sexta (27/11)."
+   "tag": "Focus",
+   "texto": "IPCA de 2026 de 5,15% para 5,17% e de 2027 de 5,12% para 5,19%. Selic: 13,75% em 2026 e 13% em 2027 (mantidas); 2028 de 11% para 11,25%. Dólar de R$ 5,55 para R$ 5,60."
+  },
+  {
+   "tag": "Tesouro",
+   "texto": "Manhã de 30/11: Prefixado 2029 de 13,80% para 13,72%, 2032 de 14,17% para 14,09%, 2037 JS a 14,20%. IPCA+ 2032 de 7,35% para 7,44%, 2040 a 7,20%."
   },
   {
    "tag": "XP",
-   "texto": "Encontrada a LCA de 27/11: 12,48% (antes, 12,43% de 26/11). LCI prefixada a 11,10%, LCI pós a 85% do CDI."
+   "texto": "Prateleira de 30/11 não encontrada; seguem as taxas de 27/11."
   },
   {
-   "tag": "Top 3",
-   "texto": "Mesmos produtos de ontem; a LCA passa a ter taxa de 27/11."
+   "tag": "Simulador",
+   "texto": "A inflação usada nas simulações de IPCA+ passou de 5,12% para 5,19% (Focus 2027)."
   }
  ],
  "agenda": [
   {
-   "data": "30/11",
-   "evento": "Boletim Focus (amanhã)"
+   "data": "07/12",
+   "evento": "Boletim Focus"
   },
   {
    "data": "09/12",
@@ -1205,10 +1217,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Dá para comprar Tesouro no fim de semana?",
-  "texto": "Dá para fazer o pedido, mas ele fica agendado e é executado no próximo dia útil, com a taxa da abertura. Depois de um dia como sexta (27/11), a taxa de segunda pode ser bem diferente da que aparece na tela no domingo. Confira o valor final antes de confirmar."
+  "titulo": "Inflação implícita: prefixado ou IPCA+?",
+  "texto": "Divida (1 + taxa do prefixado) por (1 + juro real do IPCA+) do mesmo prazo. Hoje, no 2032: 1,1409 ÷ 1,0744 ≈ 6,2% ao ano. Se a inflação média até 2032 ficar abaixo disso, o prefixado ganha; se ficar acima, o IPCA+ ganha. O Focus espera pouco mais de 5% ao ano."
  },
  "sources": [
+  {
+   "nome": "InfoMoney: Focus de 30/11",
+   "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+  },
+  {
+   "nome": "InvestNews: prefixados caem, IPCA+ sobe (30/11)",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-caem-ipca-sobe-30112026/"
+  },
+  {
+   "nome": "IstoÉ Dinheiro: Focus de 30/11",
+   "url": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar"
+  },
   {
    "nome": "InfoMoney: Tesouro tem 'circuit breaker' e taxas fecham em forte queda (27/11)",
    "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-27112026/"

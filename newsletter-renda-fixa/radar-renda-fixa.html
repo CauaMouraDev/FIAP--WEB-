@@ -229,9 +229,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 25,
-  "date": "2026-12-05",
-  "label": "sábado, 5 de dezembro de 2026",
+  "n": 26,
+  "date": "2026-12-06",
+  "label": "domingo, 6 de dezembro de 2026",
   "time": "Enviado às 10h · Sem pregão hoje · Tesouro e XP de 04/12"
  },
  "macro": {
@@ -249,9 +249,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "Na sexta (04/12), os prefixados do Tesouro abriram no maior nível desde 26/11 (2032 a 14,52%) e recuaram à tarde (14,37%). O mercado espera os detalhes da segunda etapa do ajuste fiscal.",
-  "A XP trouxe CDBs com emissor identificado: Pine a 14,65% (dez/2029), Fibra a IPCA + 8,10% e Omni a 106% do CDI. Bancos médios pagam mais: fique dentro do FGC.",
-  "Fim de semana sem pregão. O Copom decide a Selic na quarta (09/12); o Focus sai na segunda."
+  "Domingo sem pregão: as taxas são as de sexta (04/12). O Tesouro Prefixado 2032 ficou entre 14,37% e 14,52%, e o IPCA+ 2032 em 7,55%.",
+  "Na XP, os destaques seguem com emissor identificado: Pine a 14,65% (dez/2029), Fibra a IPCA + 8,10% e Omni a 106% do CDI. Fique dentro do FGC.",
+  "O Copom decide a Selic na quarta (09/12), e a expectativa citada é de manutenção em 13,75%. O Focus sai amanhã."
  ],
  "gauges": [
   {
@@ -462,8 +462,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Abertura de 04/12",
    "data": "2026-12-04",
-   "fonte": "InfoMoney",
-   "delta": 0.0
+   "fonte": "InfoMoney"
   },
   {
    "id": "td-pre-2032",
@@ -481,8 +480,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Fim da tarde de 04/12; abertura: 14,52%",
    "data": "2026-12-04",
-   "fonte": "Melhor Investimento / InfoMoney",
-   "delta": -0.15
+   "fonte": "Melhor Investimento / InfoMoney"
   },
   {
    "id": "xp-ipca",
@@ -536,8 +534,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "04/12",
    "data": "2026-12-04",
-   "fonte": "IstoÉ Dinheiro",
-   "delta": 0.09
+   "fonte": "IstoÉ Dinheiro"
   },
   {
    "id": "c6-ipca",
@@ -663,8 +660,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Teto da prateleira; emissor não informado",
    "data": "2026-12-04",
-   "fonte": "InfoMoney",
-   "delta": -0.05
+   "fonte": "InfoMoney"
   },
   {
    "id": "bancoxp-pre-2030",
@@ -1020,13 +1016,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 14.37,
-    "prev": 14.52,
+    "prev": 14.37,
     "data": "04/12"
    },
    {
     "t": "2037 JS",
     "taxa": 14.61,
-    "prev": 14.27,
+    "prev": 14.61,
     "data": "04/12"
    }
   ],
@@ -1040,7 +1036,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 7.55,
-    "prev": 7.46,
+    "prev": 7.55,
     "data": "04/12"
    },
    {
@@ -1232,6 +1228,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.55,
    "cdbPreXP": 14.3,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-12-06",
+   "pre2029": 14.03,
+   "ipca2032": 7.55,
+   "cdbPreXP": 14.3,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
@@ -1319,19 +1322,19 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  "changes": [
   {
    "tag": "Tesouro",
-   "texto": "04/12: Prefixado 2032 abriu a 14,52% e recuou para 14,37% no fim da tarde; 2037 JS a 14,61%. IPCA+ 2032 de 7,46% para 7,55%. Fechamento oficial não encontrado."
+   "texto": "Sem pregão desde sexta: nenhuma taxa nova. Os números são de 04/12; o fechamento oficial de sexta não foi encontrado."
+  },
+  {
+   "tag": "Copom",
+   "texto": "Para a reunião de 8 e 9/12, a expectativa citada é de manutenção da Selic em 13,75% (uma fonte)."
   },
   {
    "tag": "XP",
-   "texto": "04/12: teto do CDB pré a 14,30%. Novos: CDB Pine 14,65% (dez/2029), Fibra IPCA + 8,10%, Omni 106% do CDI, Banco XP 13,78% (dez/2028). LCA e LCI de 04/12 não encontradas."
-  },
-  {
-   "tag": "Fiscal",
-   "texto": "O mercado aguarda os detalhes da segunda etapa do ajuste fiscal."
+   "texto": "Sem ofertas novas no fim de semana; valem as de 04/12. LCA e LCI de 04/12 seguem não encontradas."
   },
   {
    "tag": "Top 3",
-   "texto": "Entram CDBs com emissor identificado: Pine 14,65% e Fibra IPCA + 8,10%. Tesouro Prefixado 2032 vai para o 3º lugar."
+   "texto": "Sem mudanças: CDB Pine, CDB Fibra IPCA+ e Tesouro Prefixado 2032."
   }
  ],
  "agenda": [
@@ -1353,10 +1356,14 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Como checar um banco médio antes de investir",
-  "texto": "Antes de aplicar em um CDB de banco menor, olhe três coisas: a nota de crédito (rating) da agência que avalia o banco, se o valor somado nesse banco fica abaixo de R$ 250 mil (limite do FGC) e o prazo. Prazos longos em bancos médios aumentam o tempo em que você fica exposto ao risco."
+  "titulo": "O IR cai com o tempo (tabela regressiva)",
+  "texto": "CDB, Tesouro e debêntures comuns pagam IR de 22,5% até 180 dias, 20% até 1 ano, 17,5% até 2 anos e 15% acima de 2 anos. Por isso, um título isento a 10,91% equivale a um CDB de 13,2% em 1 ano, mas só a 12,8% acima de 2 anos. Compare isentos e tributados sempre no mesmo prazo."
  },
  "sources": [
+  {
+   "nome": "Acionista: Copom e Fed em 8 e 9/12",
+   "url": "https://acionista.com.br/superquarta-copom-e-fed-podem-frustrar-investidores-em-dezembro/"
+  },
   {
    "nome": "InfoMoney: renda fixa na XP (04/12)",
    "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-04122026/"

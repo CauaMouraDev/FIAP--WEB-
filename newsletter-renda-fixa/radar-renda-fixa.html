@@ -229,10 +229,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 26,
-  "date": "2026-12-06",
-  "label": "domingo, 6 de dezembro de 2026",
-  "time": "Enviado às 10h · Sem pregão hoje · Tesouro e XP de 04/12"
+  "n": 27,
+  "date": "2026-12-07",
+  "label": "segunda, 7 de dezembro de 2026",
+  "time": "Enviado às 10h · Focus de 07/12 · Tesouro e XP de 04/12"
  },
  "macro": {
   "selic": 13.75,
@@ -242,16 +242,16 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca12mPrev": 4.63,
   "focusSelic2026": 13.75,
   "focusSelic2027": 13.0,
-  "focusIpca2026": 5.17,
-  "focusIpca2027": 5.19,
+  "focusIpca2026": 5.18,
+  "focusIpca2027": 5.32,
   "copomDate": "2026-12-09",
   "copomLabel": "8 e 9/12",
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "Domingo sem pregão: as taxas são as de sexta (04/12). O Tesouro Prefixado 2032 ficou entre 14,37% e 14,52%, e o IPCA+ 2032 em 7,55%.",
-  "Na XP, os destaques seguem com emissor identificado: Pine a 14,65% (dez/2029), Fibra a IPCA + 8,10% e Omni a 106% do CDI. Fique dentro do FGC.",
-  "O Copom decide a Selic na quarta (09/12), e a expectativa citada é de manutenção em 13,75%. O Focus sai amanhã."
+  "O Focus de hoje subiu a inflação esperada para 2027 de 5,19% para 5,32% (8ª alta seguida) e manteve a Selic em 13,75% no fim de 2026 e 13% em 2027.",
+  "As taxas do Tesouro de hoje ainda não saíram nas fontes: valem as de sexta (2032 entre 14,37% e 14,52%; IPCA+ 2032 a 7,55%).",
+  "Na XP (04/12), a LCA prefixada de 1 ano subiu para 11,17% sem IR (≈ CDB de 13,5%). O Copom decide a Selic na quarta (09/12), e a expectativa é de manutenção."
  ],
  "gauges": [
   {
@@ -280,7 +280,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "topWhy": {
   "pine-cdb-2029": "CDB do Banco Pine a 14,65% até dez/2029, com FGC (XP, 04/12). Acima do teto informado da prateleira (14,30%): banco médio, fique dentro do limite do FGC.",
-  "fibra-ipca": "CDB do Banco Fibra a IPCA + 8,10%, com FGC (XP, 04/12), 0,55 p.p. acima do Tesouro IPCA+ 2032. Banco médio: confira o rating.",
+  "fibra-ipca": "CDB do Banco Fibra a IPCA + 8,10%, com FGC (XP, 04/12), acima do teto informado da prateleira (8,00%) e 0,55 p.p. acima do Tesouro IPCA+ 2032. Banco médio: confira o rating.",
   "td-pre-2032": "Entre 14,37% e 14,52% ao ano em 04/12 (abertura e fim da tarde), com garantia do Tesouro. Só para quem leva até 2032."
  },
  "offers": [
@@ -489,16 +489,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "ipca",
    "idx": "ipca",
-   "taxa": 8.11,
+   "taxa": 8.0,
    "prazo": "Mais de 1 ano",
    "liq": false,
    "garantia": "FGC",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Teto da prateleira; emissor não informado",
-   "data": "2026-12-03",
-   "fonte": "InfoMoney"
+   "nota": "Teto informado da prateleira",
+   "data": "2026-12-04",
+   "fonte": "InfoMoney",
+   "delta": -0.11
   },
   {
    "id": "genial-ipca",
@@ -615,7 +616,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "isento",
    "idx": "pre",
-   "taxa": 10.91,
+   "taxa": 11.17,
    "prazo": "1 ano",
    "liq": false,
    "garantia": "FGC",
@@ -623,8 +624,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "promo": false,
    "risco": "baixo",
    "nota": "12 meses; equivale a CDB de ~13,2%",
-   "data": "2026-12-03",
-   "fonte": "InfoMoney"
+   "data": "2026-12-04",
+   "fonte": "InfoMoney",
+   "delta": 0.26
   },
   {
    "id": "btg-lca-ipca",
@@ -1235,6 +1237,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.55,
    "cdbPreXP": 14.3,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-12-07",
+   "pre2029": 14.03,
+   "ipca2032": 7.55,
+   "cdbPreXP": 14.3,
+   "ipca12m": 4.63
   }
  ],
  "alerts": [
@@ -1321,20 +1330,20 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Tesouro",
-   "texto": "Sem pregão desde sexta: nenhuma taxa nova. Os números são de 04/12; o fechamento oficial de sexta não foi encontrado."
+   "tag": "Focus",
+   "texto": "07/12: IPCA 2027 de 5,19% para 5,32% (8ª alta seguida); IPCA 2026 de 5,17% para 5,18%. Selic: 13,75% em 2026 e 13% em 2027."
   },
   {
-   "tag": "Copom",
-   "texto": "Para a reunião de 8 e 9/12, a expectativa citada é de manutenção da Selic em 13,75% (uma fonte)."
+   "tag": "Tesouro",
+   "texto": "Taxas de hoje não encontradas até o envio; valem as de 04/12."
   },
   {
    "tag": "XP",
-   "texto": "Sem ofertas novas no fim de semana; valem as de 04/12. LCA e LCI de 04/12 seguem não encontradas."
+   "texto": "04/12: LCA pré de 1 ano a 11,17% (antes 10,91%, de 03/12). Teto do CDB IPCA+ a 8,00%. LCI de 04/12 não encontrada."
   },
   {
    "tag": "Top 3",
-   "texto": "Sem mudanças: CDB Pine, CDB Fibra IPCA+ e Tesouro Prefixado 2032."
+   "texto": "Sem mudanças. Com o IPCA projetado de 5,32%, o CDB do Fibra passa a render R$ 1.143 líquidos por R$ 10 mil em 1 ano."
   }
  ],
  "agenda": [
@@ -1356,10 +1365,18 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "O IR cai com o tempo (tabela regressiva)",
-  "texto": "CDB, Tesouro e debêntures comuns pagam IR de 22,5% até 180 dias, 20% até 1 ano, 17,5% até 2 anos e 15% acima de 2 anos. Por isso, um título isento a 10,91% equivale a um CDB de 13,2% em 1 ano, mas só a 12,8% acima de 2 anos. Compare isentos e tributados sempre no mesmo prazo."
+  "titulo": "Por que o ganho do IPCA+ muda sem a taxa mudar",
+  "texto": "No IPCA+, só o juro real é garantido (ex.: 8,10%). O total depende da inflação que de fato acontecer. Com o Focus subindo o IPCA de 2027 de 5,19% para 5,32%, a projeção do CDB do Fibra passou de R$ 1.131 para R$ 1.143 líquidos por R$ 10 mil em 1 ano, sem a taxa ter mudado."
  },
  "sources": [
+  {
+   "nome": "IstoÉ Dinheiro: Boletim Focus de 07/12",
+   "url": "https://istoedinheiro.com.br/boletim-focus-07-dezembro-2026-selic-inflacao-pib"
+  },
+  {
+   "nome": "TV Sim Brasil: Focus eleva inflação antes do Copom (07/12)",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/07/boletim-focus-eleva-inflacao-corta-pib-2027-antes-copom"
+  },
   {
    "nome": "Acionista: Copom e Fed em 8 e 9/12",
    "url": "https://acionista.com.br/superquarta-copom-e-fed-podem-frustrar-investidores-em-dezembro/"

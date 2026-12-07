@@ -71,6 +71,9 @@ section{padding-top:36px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font:500 11px var(--mono);padding:3px 8px;border-radius:999px;background:var(--surface-2);color:var(--fg);white-space:nowrap}
 .chip.where{background:var(--accent-soft);color:var(--accent);font-weight:600;white-space:normal}
+.bankbox{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;background:var(--accent-soft);border-radius:10px;padding:8px 12px;margin:6px 0 8px;font-size:13px}
+.bankbox span{color:var(--muted,#55665f)}
+.bankbox b{color:var(--accent)}
 .chip.sov{background:var(--ok-soft)} .chip.fgc{background:var(--accent-soft)} .chip.risk{background:var(--bad-soft)} .chip.promo{background:var(--warn-soft)}
 .card .why{color:var(--muted);font-size:13px}
 .card .net{border-top:1px dashed var(--line);padding-top:8px;font-size:13px;display:flex;justify-content:space-between}
@@ -191,7 +194,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
     <div class="sh"><h2>Todas as ofertas</h2><p>Clique no cabeçalho para ordenar</p></div>
     <div class="filters" id="cats"></div>
     <div class="tbl"><table id="tbl"><thead><tr>
-      <th data-k="nome">Produto</th><th data-k="onde">Onde comprar</th><th data-k="sort" aria-sort="descending">Taxa</th><th data-k="prazo">Prazo</th><th data-k="garantia">Garantia</th><th data-k="net1">Líquido 1 ano*</th><th data-k="data">Data</th>
+      <th data-k="nome">Produto · banco</th><th data-k="onde">Onde comprar</th><th data-k="sort" aria-sort="descending">Taxa</th><th data-k="prazo">Prazo</th><th data-k="garantia">Garantia</th><th data-k="net1">Líquido 1 ano*</th><th data-k="data">Data</th>
     </tr></thead><tbody></tbody></table></div>
     <p class="note">*Para R$ 10.000, com o CDI e o IPCA escolhidos no simulador. Taxas com mais de 3 dias aparecem marcadas.</p>
   </section>
@@ -1752,7 +1755,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
       el('div', {class: 'rk'}, el('b', {}, String(i + 1)), el('span', {class: 'eyebrow'}, CAT[o.cat][0])),
       el('h3', {}, o.nome + (o.cat === 'tesouro' ? '' : ' · ' + o.emissor)),
       el('div', {class: 'rate'}, rateLabel(o)),
-      el('div', {class: 'chips'}, el('span', {class: 'chip where'}, 'Onde: ' + o.onde), gChip(o), el('span', {class: 'chip'}, o.liq ? 'Resgate diário' : 'No vencimento')),
+      el('div', {class: 'bankbox'}, el('span', {}, '🏦 Banco'), el('b', {}, o.emissor), el('span', {}, '📲 Onde comprar'), el('b', {}, o.onde)),
+      el('div', {class: 'chips'}, gChip(o), el('span', {class: 'chip'}, o.liq ? 'Resgate diário' : 'No vencimento')),
       el('p', {class: 'why', style: 'margin:0'}, D.topWhy[id] || o.nota),
       el('div', {class: 'net'}, el('span', {}, 'R$ 10 mil em 1 ano'), el('b', {class: 'num', 'data-net': id}, ''))));
   });
@@ -1797,7 +1801,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
     list.forEach(o => {
       const age = ageDays(o);
       tb.append(el('tr', {},
-        el('td', {}, el('span', {class: 'cat', style: 'background:' + CAT[o.cat][1]}), el('b', {}, o.nome), el('br'), el('span', {class: 'note'}, o.emissor + (o.nota ? ' · ' + o.nota : ''))),
+        el('td', {}, el('span', {class: 'cat', style: 'background:' + CAT[o.cat][1]}), el('b', {}, o.nome), el('br'), el('span', {class: 'note'}, '🏦 ', el('b', {}, o.emissor), o.nota ? ' · ' + o.nota : '')),
         el('td', {}, el('span', {class: 'chip where'}, o.onde)),
         el('td', {class: 'r'}, rateLabel(o), o.delta != null ? el('div', {class: o.delta > 0 ? 'up' : o.delta < 0 ? 'down' : 'flat', style: 'font-size:11px'}, (o.delta > 0 ? '▲ ' : o.delta < 0 ? '▼ ' : '') + Math.abs(o.delta).toLocaleString('pt-BR') + ' p.p.') : ''),
         el('td', {}, o.prazo),

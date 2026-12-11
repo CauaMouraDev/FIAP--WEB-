@@ -232,16 +232,16 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 30,
-  "date": "2026-12-10",
-  "label": "quinta, 10 de dezembro de 2026",
-  "time": "Enviado às 10h · Copom de 09/12 · taxas de 08/12 (09/12 não encontradas)"
+  "n": 31,
+  "date": "2026-12-11",
+  "label": "sexta, 11 de dezembro de 2026",
+  "time": "Enviado às 10h · IPCA de hoje · Tesouro de 10/12 · XP de 08/12"
  },
  "macro": {
   "selic": 13.75,
   "cdi": 13.65,
-  "ipcaMes": 0.14,
-  "ipca12m": 4.63,
+  "ipcaMes": 0.36,
+  "ipca12m": 4.82,
   "ipca12mPrev": 4.63,
   "focusSelic2026": 13.75,
   "focusSelic2027": 13.0,
@@ -252,9 +252,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "O Copom manteve a Selic em 13,75% por unanimidade na quarta (09/12), como o mercado esperava, com comunicado neutro sobre os próximos passos.",
-  "A próxima reunião é em 26 e 27 de janeiro. Com a Selic parada, pós-fixados seguem rendendo cerca de 13,65% ao ano antes do IR.",
-  "As taxas do Tesouro e da XP de 09/12 não foram encontradas: valem as de 08/12 (Prefixado 2032 a 14,61% na abertura; LCA do Rabobank a 11,80%)."
+  "O IPCA de novembro saiu hoje: alta de 0,36%, puxada por alimentos, e 4,82% em 12 meses, acima do teto da meta (4,5%) pelo 3º mês seguido.",
+  "Depois do Copom, os prefixados do Tesouro recuaram: o 2032 foi a 14,41% e o 2029 a 13,86% na quinta (10/12); o IPCA+ 2032 caiu para 7,47%.",
+  "O Top 3 se mantém: Tesouro Prefixado 2032, LCA do Rabobank (11,80%) e CDB da Cloudwalk (105% do CDI). As ofertas da XP são de 08/12."
  ],
  "gauges": [
   {
@@ -267,13 +267,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nome": "Prefixado",
    "nota": 8,
    "cor": "pre",
-   "why": "Tesouro 2032 abriu a 14,61% em 08/12 e o teto do CDB pré na XP ficou em 14,50%. Taxas no maior nível desde novembro, com muita volatilidade."
+   "why": "Tesouro 2032 a 14,41% em 10/12, depois de 14,61% em 08/12. Ainda acima do CDI atual, com volatilidade."
   },
   {
    "nome": "IPCA+",
    "nota": 8,
    "cor": "ipca",
-   "why": "Tesouro IPCA+ 2032 abriu a 7,63% em 08/12; teto do CDB IPCA+ na XP a 8,00% (banco não informado)."
+   "why": "IPCA de 4,82% em 12 meses favorece quem trava juro real: Tesouro IPCA+ 2032 a 7,47% (10/12) e CDB IPCA+ até 8,00% na XP (08/12)."
   }
  ],
  "top3": [
@@ -282,7 +282,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "cloudwalk-cdb-2027"
  ],
  "topWhy": {
-  "td-pre-2032": "14,61% ao ano na abertura de 08/12, com garantia do Tesouro Nacional. Taxa de 09/12 não encontrada: confira no app antes de comprar. Só para quem leva até 2032.",
+  "td-pre-2032": "14,41% ao ano em 10/12, depois do Copom, com garantia do Tesouro Nacional. Recuou de 14,61% (08/12), mas segue acima do CDI. Só para quem leva até 2032.",
   "rabobank-lca-2028": "LCA do Rabobank a 11,80% até dez/2028, sem IR e com FGC (XP, 08/12; confira se segue disponível). Equivale a um CDB de ~14,3%. Atenção ao IOF anunciado para novas aplicações em LCA.",
   "cloudwalk-cdb-2027": "CDB da Cloudwalk a 105% do CDI até dez/2027 (XP, 08/12). Com a Selic mantida em 13,75%, o pós-fixado segue forte. Instituição de menor porte: confira o FGC e fique dentro do limite."
  },
@@ -456,16 +456,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.12,
+   "taxa": 13.86,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Abertura de 08/12; fechamento não encontrado",
-   "data": "2026-12-08",
-   "fonte": "Portal AZ / Acionista"
+   "nota": "10/12, primeira atualização após o Copom",
+   "data": "2026-12-10",
+   "fonte": "InvestNews",
+   "delta": -0.26
   },
   {
    "id": "td-pre-2032",
@@ -474,16 +475,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.61,
+   "taxa": 14.41,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Abertura de 08/12; fechamento não encontrado",
-   "data": "2026-12-08",
-   "fonte": "InfoMoney"
+   "nota": "10/12, primeira atualização após o Copom",
+   "data": "2026-12-10",
+   "fonte": "InvestNews",
+   "delta": -0.2
   },
   {
    "id": "xp-ipca",
@@ -528,16 +530,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "ipca",
-   "taxa": 7.63,
+   "taxa": 7.47,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Abertura de 08/12; fechamento não encontrado",
-   "data": "2026-12-08",
-   "fonte": "InfoMoney"
+   "nota": "10/12, primeira atualização após o Copom",
+   "data": "2026-12-10",
+   "fonte": "InvestNews",
+   "delta": -0.16
   },
   {
    "id": "c6-ipca",
@@ -1066,21 +1069,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "pre": [
    {
     "t": "2029",
-    "taxa": 14.12,
+    "taxa": 13.86,
     "prev": 14.12,
-    "data": "08/12 abertura"
+    "data": "10/12"
    },
    {
     "t": "2032",
-    "taxa": 14.61,
+    "taxa": 14.41,
     "prev": 14.61,
-    "data": "08/12 abertura"
+    "data": "10/12"
    },
    {
     "t": "2037 JS",
-    "taxa": 14.68,
+    "taxa": 14.53,
     "prev": 14.68,
-    "data": "08/12 abertura"
+    "data": "10/12"
    }
   ],
   "ipca": [
@@ -1092,9 +1095,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 7.63,
+    "taxa": 7.47,
     "prev": 7.63,
-    "data": "08/12 abertura"
+    "data": "10/12"
    },
    {
     "t": "2040",
@@ -1320,13 +1323,25 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.63,
    "cdbPreXP": 14.5,
    "ipca12m": 4.63
+  },
+  {
+   "date": "2026-12-11",
+   "pre2029": 13.86,
+   "ipca2032": 7.47,
+   "cdbPreXP": 14.5,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
   {
    "nivel": "medio",
-   "titulo": "Dados de 08/12",
-   "texto": "As taxas do Tesouro e da XP desta edição são de 08/12 (Tesouro na abertura). Confira a taxa no app antes de investir."
+   "titulo": "Ofertas da XP de 08/12",
+   "texto": "Os boletins da XP de 09 e 10/12 não foram encontrados: CDBs e LCAs desta edição são de 08/12. Confira no app se seguem disponíveis."
+  },
+  {
+   "nivel": "alto",
+   "titulo": "Inflação acima do teto",
+   "texto": "IPCA de 4,82% em 12 meses (novembro), acima do teto de 4,5% pelo 3º mês. Em pós e prefixados, o ganho real encolhe; no IPCA+, o juro real fica protegido."
   },
   {
    "nivel": "alto",
@@ -1336,7 +1351,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "alto",
    "titulo": "Vai e vem nos prefixados",
-   "texto": "Na segunda (07/12), o Prefixado 2032 fechou a 14,40%. Na terça (08/12), abriu a 14,61%, e o Tesouro Direto suspendeu as negociações duas vezes. Quem vende antes do vencimento fica exposto a essas oscilações."
+   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12) e voltou a 14,41% (10/12). Quem vende antes do vencimento fica exposto a essas oscilações."
   },
   {
    "nivel": "medio",
@@ -1416,26 +1431,26 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Copom",
-   "texto": "09/12: Selic mantida em 13,75% por unanimidade. Comunicado neutro; projeção de inflação no horizonte relevante subiu de 3,5% para 3,6%."
+   "tag": "IPCA",
+   "texto": "Novembro: 0,36% no mês (outubro: 0,14%) e 4,82% em 12 meses (antes 4,63%). Alimentos subiram 1,70%."
   },
   {
    "tag": "Tesouro",
-   "texto": "Taxas de 09/12 não encontradas nas fontes; valem as da abertura de 08/12."
+   "texto": "10/12, após o Copom: Prefixado 2032 de 14,61% para 14,41%; 2029 de 14,12% para 13,86%; IPCA+ 2032 de 7,63% para 7,47%."
   },
   {
    "tag": "XP",
-   "texto": "Boletim de 09/12 não encontrado; valem as ofertas de 08/12."
+   "texto": "Boletins de 09 e 10/12 não encontrados; valem as ofertas de 08/12."
   },
   {
    "tag": "Top 3",
-   "texto": "Sem mudanças: Tesouro Prefixado 2032, LCA do Rabobank e CDB da Cloudwalk."
+   "texto": "Sem mudanças de produto. O Tesouro 2032 passa a 14,41% (R$ 1.189 por R$ 10 mil em 1 ano)."
   }
  ],
  "agenda": [
   {
    "data": "11/12",
-   "evento": "IPCA de novembro (IBGE)"
+   "evento": "IPCA de novembro saiu hoje: 0,36%"
   },
   {
    "data": "14/12",
@@ -1451,10 +1466,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Selic parada: o que muda para pós e prefixado",
-  "texto": "Com a Selic mantida, um CDB pós-fixado continua rendendo perto do CDI de 13,65% ao ano. O prefixado só ganha do pós se a Selic média até o vencimento ficar abaixo da taxa travada. Hoje, o Tesouro 2032 a 14,61% supera o CDI atual, mas aposta que os juros não vão subir ainda mais."
+  "titulo": "Inflação acima do teto: quem ganha e quem perde",
+  "texto": "Com o IPCA a 4,82% em 12 meses, um CDB que rende 12% líquidos entrega cerca de 6,8% de ganho real. No IPCA+, o juro real (ex.: 7,47% no Tesouro 2032) é somado à inflação que vier, então a alta de preços não corrói o ganho. Já o prefixado perde se a inflação subir mais do que o mercado espera."
  },
  "sources": [
+  {
+   "nome": "InvestNews: Tesouro Direto após o Copom (10/12)",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-copom-10122026/"
+  },
+  {
+   "nome": "Agência IBGE: IPCA de novembro de 2026",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+  },
+  {
+   "nome": "BP Money: IPCA sobe 0,36% em novembro",
+   "url": "https://bpmoney.com.br/economia/ipca-inflacao-novembro-2026-sobe-ibge/"
+  },
   {
    "nome": "Suno: Copom mantém Selic em 13,75% (09/12)",
    "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"

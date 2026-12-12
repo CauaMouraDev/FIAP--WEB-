@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 31,
-  "date": "2026-12-11",
-  "label": "sexta, 11 de dezembro de 2026",
-  "time": "Enviado às 10h · IPCA de hoje · Tesouro de 10/12 · XP de 08/12"
+  "n": 32,
+  "date": "2026-12-12",
+  "label": "sábado, 12 de dezembro de 2026",
+  "time": "Enviado às 10h · sem pregão no sábado · Tesouro e XP de 11/12"
  },
  "macro": {
   "selic": 13.75,
@@ -252,39 +252,39 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "O IPCA de novembro saiu hoje: alta de 0,36%, puxada por alimentos, e 4,82% em 12 meses, acima do teto da meta (4,5%) pelo 3º mês seguido.",
-  "Depois do Copom, os prefixados do Tesouro recuaram: o 2032 foi a 14,41% e o 2029 a 13,86% na quinta (10/12); o IPCA+ 2032 caiu para 7,47%.",
-  "O Top 3 se mantém: Tesouro Prefixado 2032, LCA do Rabobank (11,80%) e CDB da Cloudwalk (105% do CDI). As ofertas da XP são de 08/12."
+  "Sábado sem pregão: os números são de sexta (11/12). Com o IPCA de novembro em linha com o esperado e o pacote fiscal avançando na Câmara, as taxas do Tesouro recuaram levemente: o Prefixado 2032 foi a 14,36%.",
+  "A XP voltou a publicar ofertas: CDB prefixado até 14,70% (11/12) e LCA do Banco Original a 93% do CDI, sem IR (10/12), o que equivale a um CDB de cerca de 112,7% do CDI.",
+  "O Top 3 muda: Tesouro Prefixado 2032, LCA do Banco Original (93% do CDI) e CDB da Omni (106,5% do CDI)."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 8,
    "cor": "pos",
-   "why": "Selic mantida em 13,75% (09/12), sem sinal de corte no comunicado. CDB da Cloudwalk a 105% do CDI e Omni a 106% (04/12)."
+   "why": "Selic mantida em 13,75%. CDB da Omni a 106,5% do CDI e LCA do Original a 93% do CDI sem IR (XP, 10 e 11/12)."
   },
   {
    "nome": "Prefixado",
    "nota": 8,
    "cor": "pre",
-   "why": "Tesouro 2032 a 14,41% em 10/12, depois de 14,61% em 08/12. Ainda acima do CDI atual, com volatilidade."
+   "why": "Tesouro 2032 a 14,36% e CDB prefixado até 14,70% na XP (11/12). Ainda acima do CDI, com volatilidade."
   },
   {
    "nome": "IPCA+",
-   "nota": 8,
+   "nota": 7,
    "cor": "ipca",
-   "why": "IPCA de 4,82% em 12 meses favorece quem trava juro real: Tesouro IPCA+ 2032 a 7,47% (10/12) e CDB IPCA+ até 8,00% na XP (08/12)."
+   "why": "IPCA+ longos recuaram (2040 a 7,16% e 2050 a 7,14% em 11/12). IPCA+ 2032 sem atualização em 11/12 (7,47% em 10/12). CDB IPCA+ até 8,00% na XP."
   }
  ],
  "top3": [
   "td-pre-2032",
-  "rabobank-lca-2028",
-  "cloudwalk-cdb-2027"
+  "original-lca-2030",
+  "omni-pos"
  ],
  "topWhy": {
-  "td-pre-2032": "14,41% ao ano em 10/12, depois do Copom, com garantia do Tesouro Nacional. Recuou de 14,61% (08/12), mas segue acima do CDI. Só para quem leva até 2032.",
-  "rabobank-lca-2028": "LCA do Rabobank a 11,80% até dez/2028, sem IR e com FGC (XP, 08/12; confira se segue disponível). Equivale a um CDB de ~14,3%. Atenção ao IOF anunciado para novas aplicações em LCA.",
-  "cloudwalk-cdb-2027": "CDB da Cloudwalk a 105% do CDI até dez/2027 (XP, 08/12). Com a Selic mantida em 13,75%, o pós-fixado segue forte. Instituição de menor porte: confira o FGC e fique dentro do limite."
+  "td-pre-2032": "14,36% ao ano em 11/12, com garantia do Tesouro Nacional. Recuou um pouco (14,41% em 10/12), mas segue acima do CDI. Só para quem leva até 2032.",
+  "original-lca-2030": "LCA do Banco Original a 93% do CDI até jan/2030, sem IR e com FGC (XP, 10/12). Equivale a um CDB de ~112,7% do CDI. Atenção ao IOF anunciado para novas aplicações em LCA.",
+  "omni-pos": "CDB da Omni a 106,5% do CDI até dez/2029 (XP, 11/12). Acompanha a Selic de 13,75%. É uma financeira de menor porte: fique dentro do limite do FGC."
  },
  "offers": [
   {
@@ -456,17 +456,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 13.86,
+   "taxa": 13.83,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "10/12, primeira atualização após o Copom",
-   "data": "2026-12-10",
+   "nota": "11/12, leve queda com IPCA em linha",
+   "data": "2026-12-11",
    "fonte": "InvestNews",
-   "delta": -0.26
+   "delta": -0.03
   },
   {
    "id": "td-pre-2032",
@@ -475,17 +475,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.41,
+   "taxa": 14.36,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "10/12, primeira atualização após o Copom",
-   "data": "2026-12-10",
+   "nota": "11/12; em 10/12 as fontes variaram de 14,41% a 14,49%",
+   "data": "2026-12-11",
    "fonte": "InvestNews",
-   "delta": -0.2
+   "delta": -0.05
   },
   {
    "id": "xp-ipca",
@@ -502,7 +502,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "promo": false,
    "risco": "baixo",
    "nota": "Teto informado; banco não informado",
-   "data": "2026-12-08",
+   "data": "2026-12-11",
    "fonte": "InfoMoney"
   },
   {
@@ -537,10 +537,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "10/12, primeira atualização após o Copom",
+   "nota": "10/12; taxa de 11/12 não encontrada",
    "data": "2026-12-10",
-   "fonte": "InvestNews",
-   "delta": -0.16
+   "fonte": "InvestNews"
   },
   {
    "id": "c6-ipca",
@@ -610,8 +609,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "medio",
-   "nota": "Novo na lista",
-   "data": "2026-12-08",
+   "nota": "",
+   "data": "2026-12-10",
    "fonte": "InfoMoney"
   },
   {
@@ -621,16 +620,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "isento",
    "idx": "pre",
-   "taxa": 11.1,
+   "taxa": 10.9,
    "prazo": "1 ano",
    "liq": false,
    "garantia": "FGC",
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "12 meses; equivale a CDB de ~13,5%",
-   "data": "2026-12-08",
-   "fonte": "InfoMoney"
+   "nota": "12 meses; equivale a CDB de ~13,2%",
+   "data": "2026-12-11",
+   "fonte": "InfoMoney",
+   "delta": -0.2
   },
   {
    "id": "btg-lca-ipca",
@@ -657,7 +657,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "pre",
    "idx": "pre",
-   "taxa": 14.5,
+   "taxa": 14.7,
    "prazo": "Mais de 12 meses",
    "liq": false,
    "garantia": "FGC",
@@ -665,8 +665,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "promo": false,
    "risco": "baixo",
    "nota": "Teto informado; banco não informado",
-   "data": "2026-12-08",
-   "fonte": "InfoMoney"
+   "data": "2026-12-11",
+   "fonte": "InfoMoney",
+   "delta": 0.2
   },
   {
    "id": "bancoxp-pre-2030",
@@ -765,16 +766,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "isento",
    "idx": "pre",
-   "taxa": 11.03,
+   "taxa": 10.5,
    "prazo": "12 meses",
    "liq": false,
    "garantia": "FGC",
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "12 meses; equivale a CDB de ~13,4%",
-   "data": "2026-12-07",
-   "fonte": "InfoMoney"
+   "nota": "12 meses; equivale a CDB de ~12,7%",
+   "data": "2026-12-11",
+   "fonte": "InfoMoney",
+   "delta": -0.53
   },
   {
    "id": "original-cdb-2031",
@@ -891,16 +893,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "XP",
    "cat": "ipca",
    "idx": "ipca",
-   "taxa": 7.36,
+   "taxa": 7.4,
    "prazo": "dez/2031",
    "liq": false,
    "garantia": "FGC",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "Novo na lista",
-   "data": "2026-12-08",
-   "fonte": "InfoMoney"
+   "nota": "",
+   "data": "2026-12-11",
+   "fonte": "InfoMoney",
+   "delta": 0.04
   },
   {
    "id": "bancoxp-pre-2032",
@@ -976,21 +979,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "id": "omni-pos",
-   "nome": "CDB pós",
+   "nome": "CDB pós-fixado",
    "emissor": "Omni",
    "onde": "XP",
    "cat": "pos",
    "idx": "cdi",
-   "taxa": 106.0,
-   "prazo": "Não informado",
+   "taxa": 106.5,
+   "prazo": "dez/2029",
    "liq": false,
    "garantia": "FGC",
    "isento": false,
    "promo": false,
    "risco": "medio",
-   "nota": "Financeira; fique dentro do FGC",
-   "data": "2026-12-04",
-   "fonte": "InfoMoney"
+   "nota": "Financeira de menor porte; fique dentro do FGC",
+   "data": "2026-12-11",
+   "fonte": "InfoMoney",
+   "delta": 0.5
   },
   {
    "id": "bancoxp-pre-2028",
@@ -1063,27 +1067,99 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nota": "Instituição de menor porte: confira no app a cobertura do FGC",
    "data": "2026-12-08",
    "fonte": "InfoMoney"
+  },
+  {
+   "id": "original-lca-2030",
+   "nome": "LCA pós-fixada",
+   "emissor": "Banco Original",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "cdi",
+   "taxa": 93,
+   "prazo": "jan/2030",
+   "isento": true,
+   "risco": "baixo",
+   "nota": "Equivale a CDB de ~112,7% do CDI. IOF anunciado para novas aplicações",
+   "data": "2026-12-10",
+   "liq": false,
+   "garantia": "FGC",
+   "promo": false,
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "rabobank-lca-2029",
+   "nome": "LCA pós-fixada",
+   "emissor": "Rabobank",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "cdi",
+   "taxa": 86.15,
+   "prazo": "dez/2029",
+   "isento": true,
+   "risco": "baixo",
+   "nota": "Equivale a CDB de ~104,4% do CDI",
+   "data": "2026-12-11",
+   "liq": false,
+   "garantia": "FGC",
+   "promo": false,
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "btg-lca-2028",
+   "nome": "LCA pós-fixada",
+   "emissor": "BTG Pactual",
+   "onde": "XP",
+   "cat": "isento",
+   "idx": "cdi",
+   "taxa": 85,
+   "prazo": "jun/2028",
+   "isento": true,
+   "risco": "baixo",
+   "nota": "Equivale a CDB de ~103% do CDI",
+   "data": "2026-12-11",
+   "liq": false,
+   "garantia": "FGC",
+   "promo": false,
+   "fonte": "InfoMoney"
+  },
+  {
+   "id": "pine-cdb-2027",
+   "nome": "CDB pós-fixado",
+   "emissor": "Banco Pine",
+   "onde": "XP",
+   "cat": "pos",
+   "idx": "cdi",
+   "taxa": 90,
+   "prazo": "jul/2027",
+   "isento": false,
+   "risco": "medio",
+   "nota": "Abaixo do CDI; há opções melhores",
+   "data": "2026-12-10",
+   "liq": false,
+   "garantia": "FGC",
+   "promo": false,
+   "fonte": "InfoMoney"
   }
  ],
  "tesouro": {
   "pre": [
    {
     "t": "2029",
-    "taxa": 13.86,
-    "prev": 14.12,
-    "data": "10/12"
+    "taxa": 13.83,
+    "prev": 13.86,
+    "data": "11/12"
    },
    {
     "t": "2032",
-    "taxa": 14.41,
-    "prev": 14.61,
-    "data": "10/12"
+    "taxa": 14.36,
+    "prev": 14.41,
+    "data": "11/12"
    },
    {
     "t": "2037 JS",
-    "taxa": 14.53,
-    "prev": 14.68,
-    "data": "10/12"
+    "taxa": 14.48,
+    "prev": 14.53,
+    "data": "11/12"
    }
   ],
   "ipca": [
@@ -1096,20 +1172,20 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 7.47,
-    "prev": 7.63,
+    "prev": 7.47,
     "data": "10/12"
    },
    {
     "t": "2040",
-    "taxa": 7.23,
+    "taxa": 7.16,
     "prev": 7.23,
-    "data": "07/12"
+    "data": "11/12"
    },
    {
     "t": "2050",
-    "taxa": 7.21,
+    "taxa": 7.14,
     "prev": 7.21,
-    "data": "07/12"
+    "data": "11/12"
    }
   ]
  },
@@ -1330,13 +1406,25 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.47,
    "cdbPreXP": 14.5,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-12",
+   "pre2029": 13.83,
+   "ipca2032": 7.47,
+   "cdbPreXP": 14.7,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
   {
    "nivel": "medio",
-   "titulo": "Ofertas da XP de 08/12",
-   "texto": "Os boletins da XP de 09 e 10/12 não foram encontrados: CDBs e LCAs desta edição são de 08/12. Confira no app se seguem disponíveis."
+   "titulo": "Fim de semana: taxas de referência",
+   "texto": "Esta edição sai no sábado e usa as taxas de sexta (11/12). No Tesouro Direto, preços e taxas exibidos no fim de semana são só referência; a compra é liquidada com o preço do próximo dia útil (14/12)."
+  },
+  {
+   "nivel": "medio",
+   "titulo": "Fontes divergem no Prefixado 2032",
+   "texto": "Em 10/12, o título aparece a 14,41% (InvestNews) e a 14,49% no fim da tarde (BP Money). Em 11/12, abriu a 14,36%. Confira a taxa no app na hora da compra."
   },
   {
    "nivel": "alto",
@@ -1351,12 +1439,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "alto",
    "titulo": "Vai e vem nos prefixados",
-   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12) e voltou a 14,41% (10/12). Quem vende antes do vencimento fica exposto a essas oscilações."
+   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), voltou a 14,41% (10/12) e a 14,36% (11/12). Quem vende antes do vencimento fica exposto a essas oscilações."
   },
   {
    "nivel": "medio",
    "titulo": "Bancos médios pagam mais",
-   "texto": "Pine (14,65%), Fibra (IPCA + 8,10%) e Omni (106% do CDI) pagam acima dos grandes bancos porque têm mais risco de crédito. O FGC cobre até R$ 250 mil por CPF por instituição; acima disso, o risco é seu."
+   "texto": "Pine (14,65%), Fibra (IPCA + 8,10%) e Omni (106,5% do CDI) pagam acima dos grandes bancos porque têm mais risco de crédito. O FGC cobre até R$ 250 mil por CPF por instituição; acima disso, o risco é seu."
   },
   {
    "nivel": "alto",
@@ -1431,30 +1519,30 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "IPCA",
-   "texto": "Novembro: 0,36% no mês (outubro: 0,14%) e 4,82% em 12 meses (antes 4,63%). Alimentos subiram 1,70%."
-  },
-  {
    "tag": "Tesouro",
-   "texto": "10/12, após o Copom: Prefixado 2032 de 14,61% para 14,41%; 2029 de 14,12% para 13,86%; IPCA+ 2032 de 7,63% para 7,47%."
+   "texto": "11/12: Prefixado 2032 de 14,41% para 14,36%; 2029 de 13,86% para 13,83%; IPCA+ 2040 de 7,23% para 7,16% e 2050 de 7,21% para 7,14%."
   },
   {
    "tag": "XP",
-   "texto": "Boletins de 09 e 10/12 não encontrados; valem as ofertas de 08/12."
+   "texto": "Boletim de 11/12 voltou: CDB prefixado até 14,70% (antes 14,50%), LCA prefixada até 10,90% e LCI até 10,50%."
+  },
+  {
+   "tag": "LCA",
+   "texto": "Novas na XP: Banco Original a 93% do CDI (jan/2030), Rabobank a 86,15% (dez/2029) e BTG a 85% (jun/2028)."
   },
   {
    "tag": "Top 3",
-   "texto": "Sem mudanças de produto. O Tesouro 2032 passa a 14,41% (R$ 1.189 por R$ 10 mil em 1 ano)."
+   "texto": "Entram LCA do Original (93% do CDI) e CDB da Omni (106,5%). Saem a LCA prefixada do Rabobank e o CDB da Cloudwalk, ofertas de 08/12 que não voltaram a aparecer."
   }
  ],
  "agenda": [
   {
-   "data": "11/12",
-   "evento": "IPCA de novembro saiu hoje: 0,36%"
+   "data": "14/12",
+   "evento": "Boletim Focus"
   },
   {
    "data": "14/12",
-   "evento": "Boletim Focus"
+   "evento": "Tesouro volta a negociar com taxas novas"
   },
   {
    "data": "15/12",
@@ -1466,10 +1554,30 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Inflação acima do teto: quem ganha e quem perde",
-  "texto": "Com o IPCA a 4,82% em 12 meses, um CDB que rende 12% líquidos entrega cerca de 6,8% de ganho real. No IPCA+, o juro real (ex.: 7,47% no Tesouro 2032) é somado à inflação que vier, então a alta de preços não corrói o ganho. Já o prefixado perde se a inflação subir mais do que o mercado espera."
+  "titulo": "% do CDI sem IR: como comparar LCA e CDB",
+  "texto": "Divida a taxa da LCA por (1 − IR). Em 1 ano o IR do CDB é 17,5%: uma LCA a 93% do CDI equivale a um CDB de 93 ÷ 0,825 ≈ 112,7% do CDI. Acima de 2 anos o IR cai para 15% e a mesma LCA equivale a 109,4%. Por isso a LCA do Original ganha do CDB da Omni (106,5%) em qualquer prazo."
  },
  "sources": [
+  {
+   "nome": "InvestNews: Tesouro Direto hoje (11/12)",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-leve-queda-11122026/"
+  },
+  {
+   "nome": "BP Money: Tesouro cai com IPCA em linha (11/12)",
+   "url": "https://bpmoney.com.br/mercado/renda-fixa/tesouro-direto-taxas-caem-ipca-pacote-fiscal-11122026/"
+  },
+  {
+   "nome": "InfoMoney: Tesouro Direto (11/12)",
+   "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-11122026/"
+  },
+  {
+   "nome": "InfoMoney: Renda Fixa Hoje na XP (11/12)",
+   "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-11122026/"
+  },
+  {
+   "nome": "InfoMoney: Renda Fixa Hoje na XP (10/12)",
+   "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-10122026/"
+  },
   {
    "nome": "InvestNews: Tesouro Direto após o Copom (10/12)",
    "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-copom-10122026/"

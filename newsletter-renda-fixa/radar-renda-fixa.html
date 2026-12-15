@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 34,
-  "date": "2026-12-14",
-  "label": "segunda, 14 de dezembro de 2026",
-  "time": "Enviado às 10h · Tesouro e Focus de hoje · XP de 11/12"
+  "n": 35,
+  "date": "2026-12-15",
+  "label": "terça, 15 de dezembro de 2026",
+  "time": "Enviado às 10h · Ata do Copom de hoje · Tesouro de 14/12 · XP de 11/12"
  },
  "macro": {
   "selic": 13.75,
@@ -252,28 +252,28 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "O Focus de hoje elevou o IPCA de 2026 para 5,20%, a 4ª alta seguida; para fechar o ano assim, dezembro teria de subir cerca de 0,70%.",
-  "No 1º pregão após o pacote fiscal, o Tesouro Prefixado 2032 está a 14,32% e o IPCA+ 2032 subiu para 7,54% (14/12).",
-  "Top 3 mantido: Tesouro Prefixado 2032, LCA do Original (93% do CDI) e CDB da Omni (106,5% do CDI). O boletim da XP de hoje não foi encontrado; as ofertas são de 10 e 11/12."
+  "A ata do Copom de hoje diz que a Selic de 13,75% fica alta por mais tempo, com expectativas de inflação desancoradas e riscos com viés de alta. Não há sinal de corte.",
+  "LCI e LCA emitidas a partir de 2027 vão pagar 5% de IR (projeto aprovado em 11/12, aguarda sanção). As compradas até 31/12 ficam isentas até o vencimento.",
+  "Top 3 mantido: Tesouro Prefixado 2032 (14,32%), LCA do Original (93% do CDI) e CDB da Omni (106,5% do CDI). As taxas do Tesouro de hoje ainda não saíram; valem as de 14/12."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 8,
    "cor": "pos",
-   "why": "Selic mantida em 13,75%. CDB da Omni a 106,5% do CDI e LCA do Original a 93% do CDI sem IR (XP, 10 e 11/12)."
+   "why": "Ata de 15/12: Selic de 13,75% por mais tempo. CDB da Omni a 106,5% do CDI e LCA do Original a 93% do CDI sem IR (XP, 10 e 11/12)."
   },
   {
    "nome": "Prefixado",
    "nota": 8,
    "cor": "pre",
-   "why": "Tesouro 2032 a 14,32% (14/12) e CDB prefixado até 14,70% na XP (11/12). Inflação implícita até 2032 de ~6,3% ao ano."
+   "why": "Tesouro 2032 a 14,32% (14/12) e CDB prefixado até 14,70% (XP, 11/12; mercado em 14/12). A ata não sinaliza cortes, o que limita a queda dos prefixados no curto prazo."
   },
   {
    "nome": "IPCA+",
    "nota": 8,
    "cor": "ipca",
-   "why": "Focus eleva o IPCA de 2026 a 5,20% e o Tesouro IPCA+ 2032 sobe a 7,54% (14/12). Juro real alto com inflação em alta favorece quem trava IPCA+."
+   "why": "Focus com IPCA de 2026 a 5,20% e ata vendo riscos de inflação para cima. Tesouro IPCA+ 2032 a 7,54% (14/12): juro real alto e protegido da inflação."
   }
  ],
  "top3": [
@@ -282,9 +282,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "omni-pos"
  ],
  "topWhy": {
-  "td-pre-2032": "14,32% ao ano em 14/12, 1º pregão após o pacote fiscal, com garantia do Tesouro Nacional. Segue acima do CDI. Só para quem leva até 2032.",
-  "original-lca-2030": "LCA do Banco Original a 93% do CDI até jan/2030, sem IR e com FGC (XP, 10/12). Equivale a um CDB de ~112,7% do CDI. Atenção ao IOF anunciado para novas aplicações em LCA.",
-  "omni-pos": "CDB da Omni a 106,5% do CDI até dez/2029 (XP, 11/12). Acompanha a Selic de 13,75%. É uma financeira de menor porte: fique dentro do limite do FGC."
+  "td-pre-2032": "14,32% ao ano (14/12; a taxa de hoje ainda não saiu), com garantia do Tesouro Nacional. Segue acima do CDI. Só para quem leva até 2032.",
+  "original-lca-2030": "LCA do Banco Original a 93% do CDI até jan/2030, sem IR e com FGC (XP, 10/12). Equivale a um CDB de ~112,7% do CDI. Aplicando até 31/12, fica isenta até o vencimento; LCAs emitidas a partir de 2027 pagarão 5% de IR.",
+  "omni-pos": "CDB da Omni a 106,5% do CDI até dez/2029 (XP, 11/12). Com a ata indicando Selic alta por mais tempo, o pós segue forte. É uma financeira de menor porte: fique dentro do limite do FGC."
  },
  "offers": [
   {
@@ -483,8 +483,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "14/12, 1º pregão após o pacote fiscal",
    "data": "2026-12-14",
-   "fonte": "InvestNews",
-   "delta": -0.04
+   "fonte": "InvestNews"
   },
   {
    "id": "xp-ipca",
@@ -538,8 +537,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "14/12; a última taxa encontrada antes era de 10/12",
    "data": "2026-12-14",
-   "fonte": "InvestNews",
-   "delta": 0.07
+   "fonte": "InvestNews"
   },
   {
    "id": "c6-ipca",
@@ -1147,13 +1145,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 14.32,
-    "prev": 14.36,
+    "prev": 14.32,
     "data": "14/12"
    },
    {
     "t": "2037 JS",
     "taxa": 14.44,
-    "prev": 14.48,
+    "prev": 14.44,
     "data": "14/12"
    }
   ],
@@ -1167,7 +1165,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 7.54,
-    "prev": 7.47,
+    "prev": 7.54,
     "data": "14/12"
    },
    {
@@ -1179,7 +1177,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2050",
     "taxa": 7.15,
-    "prev": 7.14,
+    "prev": 7.15,
     "data": "14/12"
    }
   ]
@@ -1422,13 +1420,25 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.54,
    "cdbPreXP": 14.7,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-15",
+   "pre2029": 13.83,
+   "ipca2032": 7.54,
+   "cdbPreXP": 14.7,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
   {
    "nivel": "medio",
-   "titulo": "Ofertas da XP de 10 e 11/12",
-   "texto": "O boletim da XP de 14/12 não foi encontrado. CDBs e LCAs desta edição são de 10 e 11/12: confira no app se seguem disponíveis."
+   "titulo": "Dados de 11 e 14/12",
+   "texto": "Os boletins da XP de 14 e 15/12 não foram encontrados (ofertas de 10 e 11/12) e o Tesouro de hoje ainda não foi publicado às 10h (taxas de 14/12). Confira no app antes de aplicar."
+  },
+  {
+   "nivel": "medio",
+   "titulo": "Ata: juro alto por mais tempo",
+   "texto": "A ata do Copom (15/12) vê expectativas de inflação desancoradas e riscos com viés de alta, e não dá sinal sobre os próximos passos. O Focus projeta Selic de 13% no fim de 2027."
   },
   {
    "nivel": "alto",
@@ -1442,8 +1452,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "alto",
-   "titulo": "IOF sobre LCI e LCA",
-   "texto": "O governo anunciou que vai cobrar IOF, por decreto, sobre novas aplicações em LCI, LCA, CRI, CRA e debêntures incentivadas, com efeito equivalente a cerca de 5% de IR. Quem já tem esses títulos não paga. Alíquota e data ainda não foram divulgadas."
+   "titulo": "IR de 5% em LCI e LCA a partir de 2027",
+   "texto": "O Congresso aprovou em 11/12 o PL 6.155/2026: LCI, LCA, CRI, CRA e LIG emitidas a partir de 1º/01/2027 pagarão 5% de IR para pessoa física. Títulos emitidos e integralizados até 31/12/2026 ficam isentos até o vencimento. LCD e debêntures incentivadas ficam fora. Aguarda sanção (pode haver vetos). A proposta anterior de IOF foi substituída por esse texto."
   },
   {
    "nivel": "alto",
@@ -1469,11 +1479,6 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nivel": "alto",
    "titulo": "Marcação a mercado na prática",
    "texto": "O Prefixado 2029 caiu 0,50 p.p. entre a abertura de 23/11 e a manhã de 24/11. Quem comprou no pico ganhou com a alta do preço; quem espera uma taxa melhor pode ver o prêmio sumir em um dia."
-  },
-  {
-   "nivel": "medio",
-   "titulo": "Proposta de IR sobre LCI e LCA",
-   "texto": "O PL 5.853/2026 propõe 7,5% de IR na fonte sobre LCI, LCA, CRI e CRA. Está no início da tramitação e não é lei: a isenção continua valendo, mas acompanhe."
   },
   {
    "nivel": "alto",
@@ -1523,31 +1528,39 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "info",
    "titulo": "Isenção de LCI e LCA",
-   "texto": "O governo discute acabar com a isenção. Por enquanto ela vale para pessoa física, mas há carência mínima."
+   "texto": "A isenção vale para LCI e LCA emitidas e integralizadas até 31/12/2026, até o vencimento. Corrida de fim de ano pode reduzir as taxas oferecidas: compare antes de travar prazo longo."
   }
  ],
  "changes": [
   {
-   "tag": "Focus",
-   "texto": "IPCA de 2026 de 5,18% para 5,20%, a 4ª alta seguida. Selic de 2027 em 13%."
+   "tag": "Copom",
+   "texto": "Ata de 15/12: restrição maior e por mais tempo; sem sinal de corte. Próxima reunião em 26 e 27/01."
+  },
+  {
+   "tag": "LCI/LCA",
+   "texto": "IR de 5% para emissões a partir de 2027 aprovado em 11/12 (aguarda sanção). Substitui o IOF anunciado. Quem aplicar até 31/12 segue isento."
   },
   {
    "tag": "Tesouro",
-   "texto": "14/12: Prefixado 2032 de 14,36% para 14,32%; 2037 de 14,48% para 14,44%; IPCA+ 2032 de 7,47% (10/12) para 7,54%."
+   "texto": "Taxas de 15/12 ainda não publicadas às 10h; seguem as de 14/12 (Prefixado 2032 a 14,32%, IPCA+ 2032 a 7,54%)."
   },
   {
    "tag": "XP",
-   "texto": "Boletim de 14/12 não encontrado; valem as ofertas de 10 e 11/12."
+   "texto": "Boletins de 14 e 15/12 não encontrados. Em 14/12, o mercado tinha CDB pré até 14,70% e LCA pré até 10,80% (Gazeta Mercantil, sem nome do banco)."
   },
   {
    "tag": "Top 3",
-   "texto": "Sem mudança de produto. O Tesouro 2032 passa a 14,32% (R$ 1.181 por R$ 10 mil em 1 ano)."
+   "texto": "Sem mudança. A LCA do Original ganha um prazo: até 31/12 para garantir a isenção."
   }
  ],
  "agenda": [
   {
-   "data": "15/12",
-   "evento": "Ata do Copom, às 8h"
+   "data": "31/12",
+   "evento": "Último dia para LCI e LCA isentas (emissão e integralização)"
+  },
+  {
+   "data": "04/01",
+   "evento": "Prazo estimado para a sanção do IR em LCI e LCA"
   },
   {
    "data": "12/01",
@@ -1559,10 +1572,34 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Inflação implícita: prefixado ou IPCA+?",
-  "texto": "Divida (1 + taxa do prefixado) por (1 + juro real do IPCA+) do mesmo prazo. Hoje: 1,1432 ÷ 1,0754 − 1 ≈ 6,3% ao ano até 2032. Se você acha que a inflação média até lá vai ficar abaixo disso, o prefixado tende a render mais; se ficar acima, o IPCA+ ganha. O Focus de hoje projeta 5,20% para 2026."
+  "titulo": "Corrida pelas isentas: vale a pena?",
+  "texto": "Com 5% de IR, uma LCA de 93% do CDI renderia líquido 88,35% do CDI, o equivalente a um CDB de ~107% (hoje, isenta, equivale a ~112,7%). Em R$ 10 mil por 1 ano: R$ 1.264 isenta contra ~R$ 1.201 com o novo IR. A vantagem de aplicar até 31/12 é real, mas só compensa se você não precisar do dinheiro até o vencimento: LCA não tem resgate antecipado. E compare: com a procura, bancos podem baixar as taxas."
  },
  "sources": [
+  {
+   "nome": "SpaceMoney: ata do Copom (15/12)",
+   "url": "https://www.spacemoney.com.br/economia/macroeconomia/ata-do-copom-defende-firmeza-reancorar-expectativas"
+  },
+  {
+   "nome": "Times Brasil: Copom reforça restrição, diz ata (15/12)",
+   "url": "https://timesbrasil.com.br/brasil/economia-brasileira/copom-seguira-acompanhando-cenario-para-manter-restricao-adequada-da-selic-diz-ata/"
+  },
+  {
+   "nome": "InfoMoney: fim dos isentos, IR de 5%",
+   "url": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/"
+  },
+  {
+   "nome": "Money Times: LCI e LCA vão pagar 5% de IR a partir de 2027",
+   "url": "https://www.moneytimes.com.br/lci-e-lca-vao-pagar-5-de-ir-a-partir-de-2027-veja-o-que-muda-e-o-que-continua-isento-maz/"
+  },
+  {
+   "nome": "SpaceMoney: IR de 5% vale para emissões a partir de 2027",
+   "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/ir-5-por-cento-lci-lca-emissoes-2027"
+  },
+  {
+   "nome": "Gazeta Mercantil: renda fixa hoje (14/12)",
+   "url": "https://gazetamercantil.com/renda-fixa-hoje-2"
+  },
   {
    "nome": "InvestNews: Tesouro Direto no 1º pregão pós-pacote fiscal (14/12)",
    "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-pacote-fiscal-14122026/"

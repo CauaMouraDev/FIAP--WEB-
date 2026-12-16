@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 35,
-  "date": "2026-12-15",
-  "label": "terça, 15 de dezembro de 2026",
-  "time": "Enviado às 10h · Ata do Copom de hoje · Tesouro de 14/12 · XP de 11/12"
+  "n": 36,
+  "date": "2026-12-16",
+  "label": "quarta, 16 de dezembro de 2026",
+  "time": "Enviado às 10h · Tesouro de 15/12 (pós-ata) · XP de 11/12"
  },
  "macro": {
   "selic": 13.75,
@@ -252,9 +252,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "A ata do Copom de hoje diz que a Selic de 13,75% fica alta por mais tempo, com expectativas de inflação desancoradas e riscos com viés de alta. Não há sinal de corte.",
-  "LCI e LCA emitidas a partir de 2027 vão pagar 5% de IR (projeto aprovado em 11/12, aguarda sanção). As compradas até 31/12 ficam isentas até o vencimento.",
-  "Top 3 mantido: Tesouro Prefixado 2032 (14,32%), LCA do Original (93% do CDI) e CDB da Omni (106,5% do CDI). As taxas do Tesouro de hoje ainda não saíram; valem as de 14/12."
+  "Depois da ata do Copom, o Tesouro IPCA+ 2032 foi a 7,55% e o IPCA+ 2040 a 7,18% (15/12); o Prefixado 2029 ficou em 13,74%.",
+  "Faltam 15 dias para garantir LCI e LCA isentas: o IR de 5% vale para emissões a partir de 2027, e a sanção ainda não foi confirmada.",
+  "Top 3 mantido: Tesouro Prefixado 2032 (14,32%, 14/12), LCA do Original (93% do CDI) e CDB da Omni (106,5% do CDI). A XP não publica boletim encontrado desde 11/12."
  ],
  "gauges": [
   {
@@ -267,13 +267,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nome": "Prefixado",
    "nota": 8,
    "cor": "pre",
-   "why": "Tesouro 2032 a 14,32% (14/12) e CDB prefixado até 14,70% (XP, 11/12; mercado em 14/12). A ata não sinaliza cortes, o que limita a queda dos prefixados no curto prazo."
+   "why": "Tesouro 2032 a 14,32% (14/12; taxa de 15/12 não encontrada) e Prefixado 2029 a 13,74% (15/12). CDB prefixado até 14,70% (XP, 11/12; mercado em 14/12)."
   },
   {
    "nome": "IPCA+",
    "nota": 8,
    "cor": "ipca",
-   "why": "Focus com IPCA de 2026 a 5,20% e ata vendo riscos de inflação para cima. Tesouro IPCA+ 2032 a 7,54% (14/12): juro real alto e protegido da inflação."
+   "why": "Após a ata, o IPCA+ 2032 subiu a 7,55% e o 2040 a 7,18% (15/12). Com o Focus a 5,20% para 2026, juro real alto e protegido da inflação."
   }
  ],
  "top3": [
@@ -282,7 +282,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "omni-pos"
  ],
  "topWhy": {
-  "td-pre-2032": "14,32% ao ano (14/12; a taxa de hoje ainda não saiu), com garantia do Tesouro Nacional. Segue acima do CDI. Só para quem leva até 2032.",
+  "td-pre-2032": "14,32% ao ano (14/12; a taxa de 15/12 não foi encontrada), com garantia do Tesouro Nacional. Segue acima do CDI. Só para quem leva até 2032.",
   "original-lca-2030": "LCA do Banco Original a 93% do CDI até jan/2030, sem IR e com FGC (XP, 10/12). Equivale a um CDB de ~112,7% do CDI. Aplicando até 31/12, fica isenta até o vencimento; LCAs emitidas a partir de 2027 pagarão 5% de IR.",
   "omni-pos": "CDB da Omni a 106,5% do CDI até dez/2029 (XP, 11/12). Com a ata indicando Selic alta por mais tempo, o pós segue forte. É uma financeira de menor porte: fique dentro do limite do FGC."
  },
@@ -456,16 +456,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 13.83,
+   "taxa": 13.74,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "14/12, 1º pregão após o pacote fiscal",
-   "data": "2026-12-14",
-   "fonte": "InvestNews"
+   "nota": "15/12, após a ata do Copom (dado das 10h17)",
+   "data": "2026-12-15",
+   "fonte": "AVNews",
+   "delta": -0.09
   },
   {
    "id": "td-pre-2032",
@@ -481,7 +482,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "14/12, 1º pregão após o pacote fiscal",
+   "nota": "14/12; a taxa de 15/12 não foi encontrada",
    "data": "2026-12-14",
    "fonte": "InvestNews"
   },
@@ -528,16 +529,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "ipca",
-   "taxa": 7.54,
+   "taxa": 7.55,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "14/12; a última taxa encontrada antes era de 10/12",
-   "data": "2026-12-14",
-   "fonte": "InvestNews"
+   "nota": "15/12, após a ata; El Fondo cita 7,53% no dia anterior (InvestNews: 7,54%)",
+   "data": "2026-12-15",
+   "fonte": "AVNews / El Fondo",
+   "delta": 0.01
   },
   {
    "id": "c6-ipca",
@@ -1138,9 +1140,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "pre": [
    {
     "t": "2029",
-    "taxa": 13.83,
+    "taxa": 13.74,
     "prev": 13.83,
-    "data": "14/12"
+    "data": "15/12"
    },
    {
     "t": "2032",
@@ -1164,21 +1166,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 7.54,
+    "taxa": 7.55,
     "prev": 7.54,
-    "data": "14/12"
+    "data": "15/12"
    },
    {
     "t": "2040",
-    "taxa": 7.16,
+    "taxa": 7.18,
     "prev": 7.16,
-    "data": "14/12"
+    "data": "15/12"
    },
    {
     "t": "2050",
-    "taxa": 7.15,
+    "taxa": 7.17,
     "prev": 7.15,
-    "data": "14/12"
+    "data": "15/12"
    }
   ]
  },
@@ -1427,13 +1429,20 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.54,
    "cdbPreXP": 14.7,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-16",
+   "pre2029": 13.74,
+   "ipca2032": 7.55,
+   "cdbPreXP": 14.7,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
   {
    "nivel": "medio",
-   "titulo": "Dados de 11 e 14/12",
-   "texto": "Os boletins da XP de 14 e 15/12 não foram encontrados (ofertas de 10 e 11/12) e o Tesouro de hoje ainda não foi publicado às 10h (taxas de 14/12). Confira no app antes de aplicar."
+   "titulo": "Dados parciais de 15/12",
+   "texto": "Tesouro de 15/12 com dado das 10h17 (AVNews) e fechamento sem o Prefixado 2032 e 2037 (El Fondo); esses seguem com a taxa de 14/12. A XP não tem boletim encontrado desde 11/12. Fontes divergem sobre o IPCA+ 2032 do dia anterior (7,53% ou 7,54%). Confira no app."
   },
   {
    "nivel": "medio",
@@ -1458,7 +1467,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "alto",
    "titulo": "Vai e vem nos prefixados",
-   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12) e depois a 14,41% (10/12), 14,36% (11/12) e 14,32% (14/12). Quem vende antes do vencimento fica exposto a essas oscilações."
+   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12) e 14,32% (14/12). O 2029 foi de 13,83% (14/12) a 13,74% (15/12). Quem vende antes do vencimento fica exposto a essas oscilações."
   },
   {
    "nivel": "medio",
@@ -1533,24 +1542,20 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Copom",
-   "texto": "Ata de 15/12: restrição maior e por mais tempo; sem sinal de corte. Próxima reunião em 26 e 27/01."
+   "tag": "Tesouro",
+   "texto": "15/12, após a ata: Prefixado 2029 de 13,83% para 13,74%; IPCA+ 2032 de 7,54% para 7,55%; 2040 de 7,16% para 7,18%; 2050 de 7,15% para 7,17%."
   },
   {
    "tag": "LCI/LCA",
-   "texto": "IR de 5% para emissões a partir de 2027 aprovado em 11/12 (aguarda sanção). Substitui o IOF anunciado. Quem aplicar até 31/12 segue isento."
-  },
-  {
-   "tag": "Tesouro",
-   "texto": "Taxas de 15/12 ainda não publicadas às 10h; seguem as de 14/12 (Prefixado 2032 a 14,32%, IPCA+ 2032 a 7,54%)."
+   "texto": "Sanção do IR de 5% ainda não confirmada. Faltam 15 dias para a isenção de quem aplicar até 31/12."
   },
   {
    "tag": "XP",
-   "texto": "Boletins de 14 e 15/12 não encontrados. Em 14/12, o mercado tinha CDB pré até 14,70% e LCA pré até 10,80% (Gazeta Mercantil, sem nome do banco)."
+   "texto": "Sem boletim encontrado desde 11/12; ofertas de 10 e 11/12 mantidas com a data original."
   },
   {
    "tag": "Top 3",
-   "texto": "Sem mudança. A LCA do Original ganha um prazo: até 31/12 para garantir a isenção."
+   "texto": "Sem mudança de produto."
   }
  ],
  "agenda": [
@@ -1572,10 +1577,18 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Corrida pelas isentas: vale a pena?",
-  "texto": "Com 5% de IR, uma LCA de 93% do CDI renderia líquido 88,35% do CDI, o equivalente a um CDB de ~107% (hoje, isenta, equivale a ~112,7%). Em R$ 10 mil por 1 ano: R$ 1.264 isenta contra ~R$ 1.201 com o novo IR. A vantagem de aplicar até 31/12 é real, mas só compensa se você não precisar do dinheiro até o vencimento: LCA não tem resgate antecipado. E compare: com a procura, bancos podem baixar as taxas."
+  "titulo": "Escada de vencimentos",
+  "texto": "Em vez de travar todo o valor num único prazo, divida em partes com vencimentos diferentes (por exemplo, 1/3 em 2027, 1/3 em 2028 e 1/3 em 2030). A cada vencimento, parte do dinheiro volta e você reaplica na taxa da época. Isso reduz o risco de ficar sem acesso ao dinheiro e de errar o momento. Útil agora, na corrida por LCI e LCA isentas até 31/12, que não têm resgate antecipado."
  },
  "sources": [
+  {
+   "nome": "AVNews: Tesouro, Prefixado 2029 a 13,74% após ata (15/12)",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/tesouro-direto-prefixado-2029-a-1374-apos-ata"
+  },
+  {
+   "nome": "El Fondo: taxas do Tesouro sobem após ata do Copom (15/12)",
+   "url": "https://el-fondo.com/pt/news/taxas-do-tesouro-direto-sobem-apos-ata-do-copom"
+  },
   {
    "nome": "SpaceMoney: ata do Copom (15/12)",
    "url": "https://www.spacemoney.com.br/economia/macroeconomia/ata-do-copom-defende-firmeza-reancorar-expectativas"

@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 37,
-  "date": "2026-12-17",
-  "label": "quinta, 17 de dezembro de 2026",
-  "time": "Enviado às 10h · XP e Tesouro de 16/12"
+  "n": 38,
+  "date": "2026-12-18",
+  "label": "sexta, 18 de dezembro de 2026",
+  "time": "Enviado às 10h · Tesouro de 17/12 · XP de 16/12"
  },
  "macro": {
   "selic": 13.75,
@@ -252,28 +252,28 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "A Lei 15.588 foi sancionada em 16/12, sem vetos: LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027 pagam 5% de IR. As aplicadas até 31/12 seguem isentas até o vencimento.",
-  "A XP voltou a ter boletim (16/12): LCA do Banco Original a 12,18% prefixado até dez/2029, igual a um CDB de ~14,76%, e LCA do Banco Pine a 90% do CDI. Ambas entram no Top 3.",
-  "No Tesouro (16/12), o Prefixado 2032 ficou entre 14,13% e 14,17% e o IPCA+ 2032 entre 7,51% e 7,56%, conforme a fonte e o horário."
+  "O BC divulgou o Relatório de Política Monetária (17/12): IPCA projetado em 5,5% em 2026 e 5,1% em 2027, com volta à meta só em 2028. Sinal de Selic alta por mais tempo.",
+  "No Tesouro (17/12), as taxas caíram: Prefixado 2032 a 14,09%, Prefixado 2029 a 13,66% e IPCA+ 2032 a 7,50%.",
+  "A Lei 15.588 saiu no Diário Oficial em 16/12. Faltam 13 dias: a LCI ou LCA precisa ser emitida e integralizada até 31/12, e cada plataforma tem prazo próprio de liquidação. Sem boletim novo da XP; o Top 3 mantém as LCAs de 16/12."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 8,
    "cor": "pos",
-   "why": "Selic de 13,75% por mais tempo (ata). LCA do Pine a 90% do CDI sem IR (= CDB de ~109%) e CDB pós até 105% do CDI na XP (16/12)."
+   "why": "RPM (17/12) com inflação maior reforça Selic de 13,75% por mais tempo. LCA do Pine a 90% do CDI sem IR (= CDB de ~109%) e CDB pós até 105% do CDI na XP (16/12)."
   },
   {
    "nome": "Prefixado",
    "nota": 8,
    "cor": "pre",
-   "why": "LCA do Original a 12,18% isenta (= CDB de ~14,76%), CDB pré até 14,65% e CloudWalk a 14,29% (XP, 16/12). Tesouro 2032 entre 14,13% e 14,17%."
+   "why": "LCA do Original a 12,18% isenta (= CDB de ~14,76%) e CDB pré até 14,65% (XP, 16/12). Tesouro 2032 caiu a 14,09% (17/12): o prefixado ficou um pouco menos atraente."
   },
   {
    "nome": "IPCA+",
    "nota": 8,
    "cor": "ipca",
-   "why": "Tesouro IPCA+ 2032 entre 7,51% e 7,56% e CDB IPCA+ até 8,14% na XP (16/12). Focus com IPCA de 2026 a 5,20%."
+   "why": "Tesouro IPCA+ 2032 a 7,50% e IPCA+ 2040 a 7,08% (17/12), ainda acima de 7% de juro real. CDB IPCA+ até 8,14% na XP (16/12). BC projeta IPCA de 5,1% em 2027."
   }
  ],
  "top3": [
@@ -282,9 +282,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "td-pre-2032"
  ],
  "topWhy": {
-  "original-lca-pre-2029": "LCA do Banco Original a 12,18% ao ano prefixado até dez/2029, sem IR e com FGC (XP, 16/12). Equivale a um CDB de ~14,76%, acima do Tesouro 2032. Aplicando até 31/12, fica isenta até o vencimento. Sem resgate antecipado.",
-  "pine-lca-2029": "LCA do Banco Pine a 90% do CDI até dez/2029, sem IR (XP, 16/12). Equivale a um CDB de ~109% do CDI e acompanha a Selic. Banco médio: fique dentro do limite do FGC.",
-  "td-pre-2032": "Tesouro Prefixado 2032 entre 14,13% e 14,17% em 16/12, com garantia do Tesouro Nacional e resgate diário a preço de mercado. Segue acima do CDI."
+  "original-lca-pre-2029": "LCA do Banco Original a 12,18% ao ano prefixado até dez/2029, sem IR e com FGC (XP, 16/12; sem boletim novo em 17/12). Equivale a um CDB de ~14,76%, acima do Tesouro 2032 (14,09%). Aplicando e liquidando até 31/12, fica isenta até o vencimento.",
+  "pine-lca-2029": "LCA do Banco Pine a 90% do CDI até dez/2029, sem IR (XP, 16/12). Equivale a um CDB de ~109% do CDI e acompanha a Selic, que o BC indica alta por mais tempo. Banco médio: fique dentro do limite do FGC.",
+  "td-pre-2032": "Tesouro Prefixado 2032 a 14,09% em 17/12 (era 14,13–14,17% em 16/12), com garantia do Tesouro Nacional e resgate diário a preço de mercado. Segue acima do CDI de 13,65%."
  },
  "offers": [
   {
@@ -456,16 +456,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 13.74,
+   "taxa": 13.66,
    "prazo": "2029",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "15/12, após a ata do Copom (dado das 10h17)",
-   "data": "2026-12-15",
-   "fonte": "AVNews"
+   "nota": "17/12 (Acionista)",
+   "data": "2026-12-17",
+   "fonte": "Acionista",
+   "delta": -0.08
   },
   {
    "id": "td-pre-2032",
@@ -474,17 +475,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.17,
+   "taxa": 14.09,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "16/12: 14,17% (InvestNews) a 14,13% (InfoMoney, 11h59)",
-   "data": "2026-12-16",
-   "fonte": "InvestNews / InfoMoney",
-   "delta": -0.15
+   "nota": "17/12: 14,09%, ante 14,13% em 16/12 (Acionista)",
+   "data": "2026-12-17",
+   "fonte": "Acionista",
+   "delta": -0.08
   },
   {
    "id": "xp-ipca",
@@ -502,8 +503,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Teto informado; banco não informado",
    "data": "2026-12-16",
-   "fonte": "InfoMoney",
-   "delta": 0.14
+   "fonte": "InfoMoney"
   },
   {
    "id": "genial-ipca",
@@ -530,17 +530,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "ipca",
-   "taxa": 7.56,
+   "taxa": 7.5,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "16/12: abriu a 7,56% e foi a 7,51% (InfoMoney); InvestNews: 7,56%",
-   "data": "2026-12-16",
-   "fonte": "InvestNews / InfoMoney",
-   "delta": 0.01
+   "nota": "17/12: de 7,51% para 7,50% (InfoMoney)",
+   "data": "2026-12-17",
+   "fonte": "InfoMoney",
+   "delta": -0.06
   },
   {
    "id": "c6-ipca",
@@ -630,8 +630,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "12 meses; equivale a CDB de ~12,8%",
    "data": "2026-12-16",
-   "fonte": "InfoMoney",
-   "delta": -0.32
+   "fonte": "InfoMoney"
   },
   {
    "id": "btg-lca-ipca",
@@ -667,8 +666,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "Teto informado; banco não informado",
    "data": "2026-12-16",
-   "fonte": "InfoMoney",
-   "delta": -0.05
+   "fonte": "InfoMoney"
   },
   {
    "id": "bancoxp-pre-2030",
@@ -776,8 +774,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "12 meses; equivale a CDB de ~13,3%",
    "data": "2026-12-16",
-   "fonte": "InfoMoney",
-   "delta": 0.44
+   "fonte": "InfoMoney"
   },
   {
    "id": "original-cdb-2031",
@@ -1234,15 +1231,15 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "pre": [
    {
     "t": "2029",
-    "taxa": 13.74,
+    "taxa": 13.66,
     "prev": 13.74,
-    "data": "15/12"
+    "data": "17/12"
    },
    {
     "t": "2032",
-    "taxa": 14.17,
-    "prev": 14.32,
-    "data": "16/12"
+    "taxa": 14.09,
+    "prev": 14.17,
+    "data": "17/12"
    },
    {
     "t": "2037 JS",
@@ -1260,21 +1257,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 7.56,
-    "prev": 7.55,
-    "data": "16/12"
+    "taxa": 7.5,
+    "prev": 7.56,
+    "data": "17/12"
    },
    {
     "t": "2040",
-    "taxa": 7.18,
+    "taxa": 7.08,
     "prev": 7.18,
-    "data": "15/12"
+    "data": "17/12"
    },
    {
     "t": "2050",
-    "taxa": 7.17,
+    "taxa": 7.09,
     "prev": 7.17,
-    "data": "15/12"
+    "data": "17/12"
    }
   ]
  },
@@ -1537,18 +1534,25 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.56,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-18",
+   "pre2029": 13.66,
+   "ipca2032": 7.5,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
   {
    "nivel": "medio",
-   "titulo": "Fontes divergem no Tesouro de 16/12",
-   "texto": "Prefixado 2032 entre 14,13% (InfoMoney, 11h59) e 14,17% (InvestNews); IPCA+ 2032 entre 7,51% e 7,56%. A InvestNews diz que as taxas subiram, mas o Meus Dividendos indica 14,20% no 2032 em 15/12. Prefixado 2029, 2037, IPCA+ 2040, 2050 e Renda+ sem dado de 16/12. Confira no app."
+   "titulo": "Isenção exige liquidar até 31/12",
+   "texto": "A LCI ou LCA só fica isenta se for emitida e integralizada (dinheiro pago) até 31/12/2026. Bancos e corretoras costumam ter prazo próprio de liquidação no fim do ano: não deixe para o último dia. Atenção também à renovação automática: reaplicar em 2027 gera título novo, com IR de 5%."
   },
   {
    "nivel": "medio",
-   "titulo": "Ata: juro alto por mais tempo",
-   "texto": "A ata do Copom (15/12) vê expectativas de inflação desancoradas e riscos com viés de alta, e não dá sinal sobre os próximos passos. O Focus projeta Selic de 13% no fim de 2027."
+   "titulo": "BC: inflação maior, juro alto por mais tempo",
+   "texto": "Relatório de Política Monetária (17/12): IPCA de 5,5% em 2026 e 5,1% em 2027; volta ao intervalo da meta só no 1º tri de 2028. A chance de estourar o teto no horizonte relevante subiu de 6% para 26%. PIB de 2027 cortado para 0,7%."
   },
   {
    "nivel": "alto",
@@ -1563,12 +1567,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "alto",
    "titulo": "Lei 15.588: IR de 5% em LCI e LCA a partir de 2027",
-   "texto": "Sancionada em 16/12, sem vetos, pelo presidente em exercício. LCI, LCA, CRI, CRA e LIG emitidas a partir de 1º/01/2027 pagam 5% de IR para pessoa física; FII e Fiagro também. Emitidas e integralizadas até 31/12/2026 ficam isentas até o vencimento. LCD e debêntures incentivadas ficam fora. Confira a publicação no Diário Oficial."
+   "texto": "Publicada no Diário Oficial em 16/12, sem vetos. LCI, LCA, CRI, CRA e LIG emitidas a partir de 1º/01/2027 pagam 5% de IR para pessoa física; FII e Fiagro também. Emitidas e integralizadas até 31/12/2026 ficam isentas até o vencimento, mesmo se vendidas no secundário. A lei não trata de renovação automática nem de reabertura de emissões."
   },
   {
    "nivel": "alto",
    "titulo": "Vai e vem nos prefixados",
-   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12), 14,32% (14/12) e 14,13–14,17% (16/12). Quem vende antes do vencimento fica exposto a essas oscilações."
+   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12), 14,32% (14/12), 14,13–14,17% (16/12) e 14,09% (17/12). Quem vende antes do vencimento fica exposto a essas oscilações."
   },
   {
    "nivel": "medio",
@@ -1643,20 +1647,20 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Lei",
-   "texto": "Lei 15.588 sancionada em 16/12, sem vetos: IR de 5% em LCI e LCA emitidas a partir de 2027."
-  },
-  {
-   "tag": "XP",
-   "texto": "Boletim de 16/12: CDB pré até 14,65% (era 14,70%), IPCA+ até 8,14% (era 8,00%), LCA pré 10,58% (era 10,90%), LCI pré 10,94% (era 10,50%). Novas: LCA Original 12,18% pré, LCA Pine 90% do CDI, CDB CloudWalk 14,29%."
+   "tag": "BC",
+   "texto": "RPM de 17/12: IPCA projetado em 5,5% (2026) e 5,1% (2027); meta só em 2028. PIB de 2027 cortado de 1,4% para 0,7%."
   },
   {
    "tag": "Tesouro",
-   "texto": "16/12: Prefixado 2032 de 14,32% (14/12) para 14,13–14,17%; IPCA+ 2032 de 7,55% para 7,51–7,56%."
+   "texto": "17/12: Prefixado 2032 de 14,17% para 14,09%; Prefixado 2029 de 13,74% para 13,66%; IPCA+ 2032 de 7,56% para 7,50%; IPCA+ 2040 a 7,08% e 2050 a 7,09%."
+  },
+  {
+   "tag": "XP",
+   "texto": "Sem boletim de 17/12 encontrado: ofertas mantêm a data de 16/12."
   },
   {
    "tag": "Top 3",
-   "texto": "Entram a LCA do Original prefixada (12,18%) e a LCA do Pine (90% do CDI), ofertas de hoje com banco identificado. Saem a LCA do Original pós (10/12) e o CDB da Omni (11/12), que seguem na lista."
+   "texto": "Mantido. O Tesouro Prefixado 2032 passa a 14,09% (17/12)."
   }
  ],
  "agenda": [
@@ -1674,10 +1678,38 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Prefixado isento: como comparar",
-  "texto": "Divida a taxa do isento por (1 − IR) para achar o CDB equivalente. Com IR de 17,5% (1 a 2 anos): 12,18% ÷ 0,825 ≈ 14,76%. Isso supera o CDB prefixado de 14,65% e o Tesouro 2032 a ~14,17%. Em prazos acima de 2 anos o IR do CDB cai para 15%, e o equivalente fica em 12,18% ÷ 0,85 ≈ 14,33%: a vantagem diminui, mas continua."
+  "titulo": "Renovação automática e o fim da isenção",
+  "texto": "Se a sua LCI ou LCA tem reaplicação automática, ao vencer em 2027 o dinheiro vira um título novo, e título emitido a partir de 2027 paga 5% de IR. Confira no app se a renovação está ligada e decida antes do vencimento. Para aplicar agora com isenção, veja o horário-limite de liquidação da sua plataforma: o título precisa ser emitido e pago até 31/12."
  },
  "sources": [
+  {
+   "nome": "InfoMoney: Tesouro IPCA+ recua com projeções do BC (17/12)",
+   "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-17122026/"
+  },
+  {
+   "nome": "Acionista: Tesouro Direto hoje, juros reais acima de 7% (17/12)",
+   "url": "https://acionista.com.br/tesouro-direto-hoje-juros-reais-acima-de-7-resistem-as-mudancas-nas-expectativas/"
+  },
+  {
+   "nome": "Agência Brasil: BC reduz previsão do PIB de 2027 (RPM 17/12)",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+  },
+  {
+   "nome": "Economic News Brasil: Relatório de Política Monetária (17/12)",
+   "url": "https://economicnewsbrasil.com.br/2026/12/17/relatorio-de-politica-monetaria-dezembro-2026/"
+  },
+  {
+   "nome": "Rota da Jurisprudência: Lei 15.588 publicada no DOU",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/sancionada-sem-vetos-lei-no-15-588-2026-institui-a-cide-digital-eleva-a-csll-dos-bancos-e-tributa-investimentos/"
+  },
+  {
+   "nome": "Seu Dinheiro: IR em LCI e LCA e a renovação automática",
+   "url": "https://seudinheiro.com/2026/renda-fixa/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-automatica-no-banco-pode-cair-na-regra-sem-perceber-rmjk"
+  },
+  {
+   "nome": "Exame: LCI e LCA isentas até o fim do ano",
+   "url": "https://exame.com/invest/mercados/lci-e-lca-isentas-ate-o-fim-do-ano-gestores-alertam-para-nao-comprar-so-pelo-ir/"
+  },
   {
    "nome": "InfoMoney: Renda Fixa Hoje na XP (16/12)",
    "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-16122026/"

@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 38,
-  "date": "2026-12-18",
-  "label": "sexta, 18 de dezembro de 2026",
-  "time": "Enviado às 10h · Tesouro de 17/12 · XP de 16/12"
+  "n": 39,
+  "date": "2026-12-19",
+  "label": "sábado, 19 de dezembro de 2026",
+  "time": "Enviado às 10h · Tesouro de 18/12 · XP de 16/12"
  },
  "macro": {
   "selic": 13.75,
@@ -252,9 +252,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "O BC divulgou o Relatório de Política Monetária (17/12): IPCA projetado em 5,5% em 2026 e 5,1% em 2027, com volta à meta só em 2028. Sinal de Selic alta por mais tempo.",
-  "No Tesouro (17/12), as taxas caíram: Prefixado 2032 a 14,09%, Prefixado 2029 a 13,66% e IPCA+ 2032 a 7,50%.",
-  "A Lei 15.588 saiu no Diário Oficial em 16/12. Faltam 13 dias: a LCI ou LCA precisa ser emitida e integralizada até 31/12, e cada plataforma tem prazo próprio de liquidação. Sem boletim novo da XP; o Top 3 mantém as LCAs de 16/12."
+  "No Tesouro (18/12), o Prefixado 2032 ficou em 14,01% e o IPCA+ 2032 em 7,47%; os IPCA+ longos subiram de leve (2040 a 7,09%, 2050 a 7,11%). Dado de uma única fonte.",
+  "Sem boletim novo da XP desde 16/12: o Top 3 mantém as LCAs do Banco Original (12,18% pré) e do Banco Pine (90% do CDI), isentas se liquidadas até 31/12.",
+  "Faltam 12 dias para LCI e LCA isentas. Com o BC indicando Selic alta por mais tempo, o pós-fixado segue forte."
  ],
  "gauges": [
   {
@@ -267,13 +267,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nome": "Prefixado",
    "nota": 8,
    "cor": "pre",
-   "why": "LCA do Original a 12,18% isenta (= CDB de ~14,76%) e CDB pré até 14,65% (XP, 16/12). Tesouro 2032 caiu a 14,09% (17/12): o prefixado ficou um pouco menos atraente."
+   "why": "LCA do Original a 12,18% isenta (= CDB de ~14,76%) e CDB pré até 14,65% (XP, 16/12). Tesouro 2032 a ~14,01% (18/12), em queda pelo terceiro dia."
   },
   {
    "nome": "IPCA+",
    "nota": 8,
    "cor": "ipca",
-   "why": "Tesouro IPCA+ 2032 a 7,50% e IPCA+ 2040 a 7,08% (17/12), ainda acima de 7% de juro real. CDB IPCA+ até 8,14% na XP (16/12). BC projeta IPCA de 5,1% em 2027."
+   "why": "Tesouro IPCA+ 2032 a 7,47%, 2040 a 7,09% e 2050 a 7,11% (18/12), ainda acima de 7% de juro real. CDB IPCA+ até 8,14% na XP (16/12). BC projeta IPCA de 5,1% em 2027."
   }
  ],
  "top3": [
@@ -282,9 +282,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "td-pre-2032"
  ],
  "topWhy": {
-  "original-lca-pre-2029": "LCA do Banco Original a 12,18% ao ano prefixado até dez/2029, sem IR e com FGC (XP, 16/12; sem boletim novo em 17/12). Equivale a um CDB de ~14,76%, acima do Tesouro 2032 (14,09%). Aplicando e liquidando até 31/12, fica isenta até o vencimento.",
+  "original-lca-pre-2029": "LCA do Banco Original a 12,18% ao ano prefixado até dez/2029, sem IR e com FGC (XP, 16/12; sem boletim novo em 17 e 18/12). Equivale a um CDB de ~14,76%, acima do Tesouro 2032 (~14,01%). Aplicando e liquidando até 31/12, fica isenta até o vencimento.",
   "pine-lca-2029": "LCA do Banco Pine a 90% do CDI até dez/2029, sem IR (XP, 16/12). Equivale a um CDB de ~109% do CDI e acompanha a Selic, que o BC indica alta por mais tempo. Banco médio: fique dentro do limite do FGC.",
-  "td-pre-2032": "Tesouro Prefixado 2032 a 14,09% em 17/12 (era 14,13–14,17% em 16/12), com garantia do Tesouro Nacional e resgate diário a preço de mercado. Segue acima do CDI de 13,65%."
+  "td-pre-2032": "Tesouro Prefixado 2032 a ~14,01% em 18/12 (Folha Vitória), com garantia do Tesouro Nacional e resgate diário a preço de mercado. Segue acima do CDI de 13,65%."
  },
  "offers": [
   {
@@ -465,8 +465,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "17/12 (Acionista)",
    "data": "2026-12-17",
-   "fonte": "Acionista",
-   "delta": -0.08
+   "fonte": "Acionista"
   },
   {
    "id": "td-pre-2032",
@@ -475,16 +474,16 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 14.09,
+   "taxa": 14.01,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "17/12: 14,09%, ante 14,13% em 16/12 (Acionista)",
-   "data": "2026-12-17",
-   "fonte": "Acionista",
+   "nota": "18/12: 14,01% (Folha Vitória, fonte única). Em 17/12, fontes divergem: 14,00% a 14,09%",
+   "data": "2026-12-18",
+   "fonte": "Folha Vitória",
    "delta": -0.08
   },
   {
@@ -530,17 +529,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "ipca",
-   "taxa": 7.5,
+   "taxa": 7.47,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "17/12: de 7,51% para 7,50% (InfoMoney)",
-   "data": "2026-12-17",
-   "fonte": "InfoMoney",
-   "delta": -0.06
+   "nota": "18/12: 7,47% (Folha Vitória, fonte única). Em 17/12: 7,48% a 7,50%",
+   "data": "2026-12-18",
+   "fonte": "Folha Vitória",
+   "delta": -0.03
   },
   {
    "id": "c6-ipca",
@@ -1232,14 +1231,14 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2029",
     "taxa": 13.66,
-    "prev": 13.74,
+    "prev": 13.66,
     "data": "17/12"
    },
    {
     "t": "2032",
-    "taxa": 14.09,
-    "prev": 14.17,
-    "data": "17/12"
+    "taxa": 14.01,
+    "prev": 14.09,
+    "data": "18/12"
    },
    {
     "t": "2037 JS",
@@ -1257,21 +1256,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 7.5,
-    "prev": 7.56,
-    "data": "17/12"
+    "taxa": 7.47,
+    "prev": 7.5,
+    "data": "18/12"
    },
    {
     "t": "2040",
-    "taxa": 7.08,
-    "prev": 7.18,
-    "data": "17/12"
+    "taxa": 7.09,
+    "prev": 7.08,
+    "data": "18/12"
    },
    {
     "t": "2050",
-    "taxa": 7.09,
-    "prev": 7.17,
-    "data": "17/12"
+    "taxa": 7.11,
+    "prev": 7.09,
+    "data": "18/12"
    }
   ]
  },
@@ -1541,9 +1540,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.5,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-19",
+   "pre2029": 13.66,
+   "ipca2032": 7.47,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
+  {
+   "nivel": "medio",
+   "titulo": "Tesouro de 18/12 com fonte única",
+   "texto": "As taxas de 18/12 vêm só da Folha Vitória (Prefixado 2032 a 14,01%, IPCA+ 2032 a 7,47%). Para 17/12, as fontes divergem: Prefixado 2032 entre 14,00% e 14,09% e IPCA+ 2032 entre 7,48% e 7,50%. Prefixado 2029 sem dado de 18/12. Confira no app antes de investir."
+  },
   {
    "nivel": "medio",
    "titulo": "Isenção exige liquidar até 31/12",
@@ -1572,7 +1583,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "alto",
    "titulo": "Vai e vem nos prefixados",
-   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12), 14,32% (14/12), 14,13–14,17% (16/12) e 14,09% (17/12). Quem vende antes do vencimento fica exposto a essas oscilações."
+   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12), 14,32% (14/12), 14,13–14,17% (16/12), 14,00–14,09% (17/12) e 14,01% (18/12). Quem vende antes do vencimento fica exposto a essas oscilações."
   },
   {
    "nivel": "medio",
@@ -1647,20 +1658,20 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "BC",
-   "texto": "RPM de 17/12: IPCA projetado em 5,5% (2026) e 5,1% (2027); meta só em 2028. PIB de 2027 cortado de 1,4% para 0,7%."
+   "tag": "Tesouro",
+   "texto": "18/12: Prefixado 2032 a 14,01% (era 14,09%); IPCA+ 2032 a 7,47% (era 7,50%); IPCA+ 2040 a 7,09% e 2050 a 7,11%, em leve alta."
   },
   {
-   "tag": "Tesouro",
-   "texto": "17/12: Prefixado 2032 de 14,17% para 14,09%; Prefixado 2029 de 13,74% para 13,66%; IPCA+ 2032 de 7,56% para 7,50%; IPCA+ 2040 a 7,08% e 2050 a 7,09%."
+   "tag": "Fontes",
+   "texto": "17/12 revisado: Prefixado 2032 entre 14,00% e 14,09% conforme a fonte. Dado de 18/12 de fonte única."
   },
   {
    "tag": "XP",
-   "texto": "Sem boletim de 17/12 encontrado: ofertas mantêm a data de 16/12."
+   "texto": "Sem boletim de 17/12 nem de 18/12 encontrado: ofertas mantêm a data de 16/12."
   },
   {
    "tag": "Top 3",
-   "texto": "Mantido. O Tesouro Prefixado 2032 passa a 14,09% (17/12)."
+   "texto": "Mantido. O Tesouro Prefixado 2032 passa a ~14,01% (18/12)."
   }
  ],
  "agenda": [
@@ -1678,10 +1689,14 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Renovação automática e o fim da isenção",
-  "texto": "Se a sua LCI ou LCA tem reaplicação automática, ao vencer em 2027 o dinheiro vira um título novo, e título emitido a partir de 2027 paga 5% de IR. Confira no app se a renovação está ligada e decida antes do vencimento. Para aplicar agora com isenção, veja o horário-limite de liquidação da sua plataforma: o título precisa ser emitido e pago até 31/12."
+  "titulo": "Tabela regressiva do IR: quando resgatar",
+  "texto": "CDB, Tesouro e debêntures comuns pagam IR pela tabela regressiva: 22,5% até 180 dias, 20% de 181 a 360, 17,5% de 361 a 720 e 15% acima de 720 dias. Resgatar com 359 dias custa 2,5 pontos a mais de IR do que esperar até 361. Antes de vender, veja em que faixa você está."
  },
  "sources": [
+  {
+   "nome": "Folha Vitória: Tesouro Direto hoje, 14% até 2032 e 7,47% acima da inflação (18/12)",
+   "url": "https://www.folhavitoria.com.br/economia/tesouro-direto-hoje-oferece-juros-de-14-ao-ano-ate-2032-e-ate-747-acima-da-inflacao/"
+  },
   {
    "nome": "InfoMoney: Tesouro IPCA+ recua com projeções do BC (17/12)",
    "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-17122026/"

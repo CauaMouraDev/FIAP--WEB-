@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 39,
-  "date": "2026-12-19",
-  "label": "sábado, 19 de dezembro de 2026",
-  "time": "Enviado às 10h · Tesouro de 18/12 · XP de 16/12"
+  "n": 40,
+  "date": "2026-12-20",
+  "label": "domingo, 20 de dezembro de 2026",
+  "time": "Enviado às 10h · fim de semana: Tesouro de 18/12 · XP de 16/12"
  },
  "macro": {
   "selic": 13.75,
@@ -252,9 +252,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15Nov": 0.22
  },
  "tldr": [
-  "No Tesouro (18/12), o Prefixado 2032 ficou em 14,01% e o IPCA+ 2032 em 7,47%; os IPCA+ longos subiram de leve (2040 a 7,09%, 2050 a 7,11%). Dado de uma única fonte.",
-  "Sem boletim novo da XP desde 16/12: o Top 3 mantém as LCAs do Banco Original (12,18% pré) e do Banco Pine (90% do CDI), isentas se liquidadas até 31/12.",
-  "Faltam 12 dias para LCI e LCA isentas. Com o BC indicando Selic alta por mais tempo, o pós-fixado segue forte."
+  "Domingo, sem pregão: valem as taxas de sexta (18/12), com Prefixado 2032 a ~14,01% e IPCA+ 2032 a 7,47%.",
+  "Bancos já reduzem as taxas de LCI e LCA novas antes do IR de 5% (SpaceMoney): uma LCI recém-emitida caiu para 85,5% do CDI, contra 90% antes. Isso valoriza as ofertas ainda abertas, como a LCA do Pine a 90% do CDI.",
+  "Faltam 11 dias para LCI e LCA isentas. Na semana: Focus na segunda (21/12) e IPCA-15 de dezembro."
  ],
  "gauges": [
   {
@@ -483,8 +483,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "18/12: 14,01% (Folha Vitória, fonte única). Em 17/12, fontes divergem: 14,00% a 14,09%",
    "data": "2026-12-18",
-   "fonte": "Folha Vitória",
-   "delta": -0.08
+   "fonte": "Folha Vitória"
   },
   {
    "id": "xp-ipca",
@@ -538,8 +537,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "18/12: 7,47% (Folha Vitória, fonte única). Em 17/12: 7,48% a 7,50%",
    "data": "2026-12-18",
-   "fonte": "Folha Vitória",
-   "delta": -0.03
+   "fonte": "Folha Vitória"
   },
   {
    "id": "c6-ipca",
@@ -1237,7 +1235,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 14.01,
-    "prev": 14.09,
+    "prev": 14.01,
     "data": "18/12"
    },
    {
@@ -1257,19 +1255,19 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 7.47,
-    "prev": 7.5,
+    "prev": 7.47,
     "data": "18/12"
    },
    {
     "t": "2040",
     "taxa": 7.09,
-    "prev": 7.08,
+    "prev": 7.09,
     "data": "18/12"
    },
    {
     "t": "2050",
     "taxa": 7.11,
-    "prev": 7.09,
+    "prev": 7.11,
     "data": "18/12"
    }
   ]
@@ -1547,13 +1545,25 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.47,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-20",
+   "pre2029": 13.66,
+   "ipca2032": 7.47,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
   {
    "nivel": "medio",
+   "titulo": "Bancos cortam taxas de LCI e LCA novas",
+   "texto": "Segundo a SpaceMoney, uma LCI recém-emitida passou a pagar 85,5% do CDI, contra 90% de um papel parecido antes da nova regra. A InvestNews fala em cortes de até 5 pontos. Ofertas antigas ainda abertas podem acabar rápido; não há fonte independente para os números."
+  },
+  {
+   "nivel": "baixo",
    "titulo": "Tesouro de 18/12 com fonte única",
-   "texto": "As taxas de 18/12 vêm só da Folha Vitória (Prefixado 2032 a 14,01%, IPCA+ 2032 a 7,47%). Para 17/12, as fontes divergem: Prefixado 2032 entre 14,00% e 14,09% e IPCA+ 2032 entre 7,48% e 7,50%. Prefixado 2029 sem dado de 18/12. Confira no app antes de investir."
+   "texto": "Taxas de sexta só da Folha Vitória (Prefixado 2032 a 14,01%, IPCA+ 2032 a 7,47%). Prefixado 2029 sem dado de 18/12. Confira no app na segunda."
   },
   {
    "nivel": "medio",
@@ -1658,23 +1668,27 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Tesouro",
-   "texto": "18/12: Prefixado 2032 a 14,01% (era 14,09%); IPCA+ 2032 a 7,47% (era 7,50%); IPCA+ 2040 a 7,09% e 2050 a 7,11%, em leve alta."
+   "tag": "Fim de semana",
+   "texto": "Sem pregão: taxas do Tesouro de 18/12 e ofertas da XP de 16/12 mantidas, sem variação."
   },
   {
-   "tag": "Fontes",
-   "texto": "17/12 revisado: Prefixado 2032 entre 14,00% e 14,09% conforme a fonte. Dado de 18/12 de fonte única."
-  },
-  {
-   "tag": "XP",
-   "texto": "Sem boletim de 17/12 nem de 18/12 encontrado: ofertas mantêm a data de 16/12."
+   "tag": "LCI/LCA",
+   "texto": "Bancos começam a cortar taxas de LCI e LCA novas antes do IR de 5% (SpaceMoney)."
   },
   {
    "tag": "Top 3",
-   "texto": "Mantido. O Tesouro Prefixado 2032 passa a ~14,01% (18/12)."
+   "texto": "Mantido."
   }
  ],
  "agenda": [
+  {
+   "data": "21/12",
+   "evento": "Boletim Focus"
+  },
+  {
+   "data": "semana",
+   "evento": "IPCA-15 de dezembro (data não confirmada)"
+  },
   {
    "data": "31/12",
    "evento": "Último dia para LCI e LCA isentas (emissão e integralização)"
@@ -1689,10 +1703,18 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Tabela regressiva do IR: quando resgatar",
-  "texto": "CDB, Tesouro e debêntures comuns pagam IR pela tabela regressiva: 22,5% até 180 dias, 20% de 181 a 360, 17,5% de 361 a 720 e 15% acima de 720 dias. Resgatar com 359 dias custa 2,5 pontos a mais de IR do que esperar até 361. Antes de vender, veja em que faixa você está."
+  "titulo": "Pré ou pós? O ponto de equilíbrio",
+  "texto": "Com CDI de 13,65%, 90% do CDI equivalem a ~12,19% ao ano, quase igual à LCA prefixada de 12,18%. Se o CDI médio até 2029 ficar abaixo de 13,65% (o Focus projeta Selic de 13% em 2027), a prefixada rende mais; se o juro subir, a pós ganha. Compare sempre pela taxa anual equivalente."
  },
  "sources": [
+  {
+   "nome": "SpaceMoney: bancos reduzem taxas de LCIs e LCAs antes de nova regra",
+   "url": "https://www.spacemoney.com.br/investimentos/lci-lca-rentabilidade-2027/"
+  },
+  {
+   "nome": "Symplexia Labs: agenda de mercados, IPCA-15 e PIB dos EUA (20/12)",
+   "url": "https://news.symplexia.com/pt-br/2026/12/noticias/destaques/agenda-de-mercados-ipca-15-e-pib-dos-eua-sao-destaque/"
+  },
   {
    "nome": "Folha Vitória: Tesouro Direto hoje, 14% até 2032 e 7,47% acima da inflação (18/12)",
    "url": "https://www.folhavitoria.com.br/economia/tesouro-direto-hoje-oferece-juros-de-14-ao-ano-ate-2032-e-ate-747-acima-da-inflacao/"

@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 42,
-  "date": "2026-12-22",
-  "label": "terça-feira, 22 de dezembro de 2026",
-  "time": "Enviado às 10h · Tesouro de 21/12 (10h50) · XP de 16/12"
+  "n": 43,
+  "date": "2026-12-23",
+  "label": "quarta-feira, 23 de dezembro de 2026",
+  "time": "Enviado às 10h · IPCA-15 de 23/12 · Tesouro de 21/12 · XP de 16/12"
  },
  "macro": {
   "selic": 13.75,
@@ -249,19 +249,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "focusIpca2027": 5.38,
   "copomDate": "2027-01-27",
   "copomLabel": "26 e 27/01",
-  "ipca15Nov": 0.22
+  "ipca15Nov": 0.22,
+  "ipca15Dez": 0.67,
+  "ipca15_12m": 5.08
  },
  "tldr": [
-  "Tesouro de segunda (21/12, 10h50): Prefixado 2032 a 13,98%, 2029 a 13,59% e IPCA+ 2040 a 7,20%. As taxas subiram ante o fechamento de sexta, depois que o Focus elevou o IPCA de 2027.",
-  "Top 3 mantido: LCA do Original a 12,18% pré sem IR (= CDB de ~14,76%), LCA do Pine a 90% do CDI e Tesouro Prefixado 2032 (~13,98%).",
-  "Amanhã (23/12) sai o IPCA-15 de dezembro. Faltam 9 dias para LCI e LCA isentas."
+  "IPCA-15 de dezembro subiu 0,67% (de 0,22% em novembro), em linha com o mercado, e acumula 5,08% em 12 meses, acima do teto da meta de 4,5%.",
+  "Inflação alta reforça Selic de 13,75% por mais tempo e valoriza o juro real travado: Tesouro IPCA+ 2032 a 7,47% e 2040 a 7,20% (21/12). Top 3 mantido.",
+  "Faltam 8 dias para LCI e LCA isentas. Cada plataforma tem prazo próprio de liquidação no fim do ano: não deixe para 30 ou 31/12."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 8,
    "cor": "pos",
-   "why": "Selic de 13,75% até ao menos o Copom de 27/01. O Focus (21/12) cortou a Selic esperada para o fim de 2027 de 13% para 12,75%. LCA do Pine a 90% do CDI sem IR (= CDB de ~109%) e CDB pós até 105% do CDI na XP (16/12)."
+   "why": "IPCA-15 de 0,67% em dezembro (5,08% em 12 meses) reforça Selic de 13,75% por mais tempo. LCA do Pine a 90% do CDI sem IR (= CDB de ~109%) e CDB pós até 105% do CDI na XP (16/12)."
   },
   {
    "nome": "Prefixado",
@@ -273,7 +275,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nome": "IPCA+",
    "nota": 8,
    "cor": "ipca",
-   "why": "Focus de 21/12 eleva o IPCA 2027 para 5,38%, e os IPCA+ longos sobem: 2040 a 7,20% e 2050 a 7,18% (21/12); 2032 a 7,47%. CDB IPCA+ até 8,14% na XP (16/12)."
+   "why": "Com o IPCA-15 a 5,08% em 12 meses, travar juro real ganha valor: Tesouro IPCA+ 2032 a 7,47%, 2040 a 7,20% e 2050 a 7,18% (21/12). CDB IPCA+ até 8,14% na XP (16/12)."
   }
  ],
  "top3": [
@@ -465,8 +467,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "21/12, 10h50 (InfoMoney); fechamento de sexta: 13,50%",
    "data": "2026-12-21",
-   "fonte": "InfoMoney",
-   "delta": -0.07
+   "fonte": "InfoMoney"
   },
   {
    "id": "td-pre-2032",
@@ -484,8 +485,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "21/12, 10h50 (InfoMoney/InvestNews), em alta ante sexta. Em 18/12 a Folha Vitória deu 14,01%: fontes divergem",
    "data": "2026-12-21",
-   "fonte": "InfoMoney/InvestNews",
-   "delta": -0.03
+   "fonte": "InfoMoney/InvestNews"
   },
   {
    "id": "xp-ipca",
@@ -1231,19 +1231,19 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2029",
     "taxa": 13.59,
-    "prev": 13.66,
+    "prev": 13.59,
     "data": "21/12"
    },
    {
     "t": "2032",
     "taxa": 13.98,
-    "prev": 14.01,
+    "prev": 13.98,
     "data": "21/12"
    },
    {
     "t": "2037 JS",
     "taxa": 14.1,
-    "prev": 14.44,
+    "prev": 14.1,
     "data": "21/12"
    }
   ],
@@ -1263,13 +1263,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2040",
     "taxa": 7.2,
-    "prev": 7.09,
+    "prev": 7.2,
     "data": "21/12"
    },
    {
     "t": "2050",
     "taxa": 7.18,
-    "prev": 7.11,
+    "prev": 7.18,
     "data": "21/12"
    }
   ]
@@ -1568,9 +1568,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.47,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-23",
+   "pre2029": 13.59,
+   "ipca2032": 7.47,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
+  {
+   "nivel": "medio",
+   "titulo": "IPCA-15 de 0,67% em dezembro",
+   "texto": "A prévia da inflação subiu 0,67% (de 0,22% em novembro), em linha com o mercado, e acumula 5,08% em 12 meses, acima do teto de 4,5%. Pressionaram passagens aéreas, tomate, carnes e energia. Juro alto por mais tempo: bom para pós e IPCA+, ruim para quem vende prefixado antes do vencimento."
+  },
   {
    "nivel": "medio",
    "titulo": "Focus: inflação de 2027 sobe, Selic de 2027 cai",
@@ -1583,8 +1595,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "baixo",
-   "titulo": "Fontes divergem sobre o Tesouro de sexta",
-   "texto": "A Folha Vitória deu o Prefixado 2032 a 14,01% em 18/12; pelas tabelas de 21/12 (InfoMoney/InvestNews), o fechamento de sexta foi menor e as taxas subiram na segunda, para 13,98%. Taxas de hoje (22/12): não encontradas às 10h. Confira no app."
+   "titulo": "Tesouro sem dado novo",
+   "texto": "Não encontramos taxas de 22 e 23/12: valem as de 21/12 (10h50, InfoMoney/InvestNews). Para 18/12, as fontes divergem: Prefixado 2032 entre 13,87% e 14,01%. Confira no app antes de aplicar."
   },
   {
    "nivel": "medio",
@@ -1614,7 +1626,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "alto",
    "titulo": "Vai e vem nos prefixados",
-   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12), 14,32% (14/12), 14,13–14,17% (16/12), 14,00–14,09% (17/12), 14,01% (18/12) e 13,98% (21/12). Quem vende antes do vencimento fica exposto a essas oscilações."
+   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12), 14,32% (14/12), 14,13–14,17% (16/12), 14,00–14,09% (17/12), 13,87–14,01% (18/12) e 13,98% (21/12). Quem vende antes do vencimento fica exposto a essas oscilações."
   },
   {
    "nivel": "medio",
@@ -1689,12 +1701,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Tesouro",
-   "texto": "Taxas de 21/12 (10h50): Pré 2029 a 13,59% (▼0,07 ante 17/12), Pré 2032 a 13,98% (▼0,03), IPCA+ 2040 a 7,20% (▲0,11) e 2050 a 7,18% (▲0,07). Ante o fechamento de sexta, todas subiram."
+   "tag": "IPCA-15",
+   "texto": "0,67% em dezembro (de 0,22% em novembro); 5,08% em 12 meses, em linha com o esperado."
   },
   {
-   "tag": "IPCA-15",
-   "texto": "Sai amanhã (23/12). Projeção de mercado não encontrada."
+   "tag": "Tesouro",
+   "texto": "Sem taxas de 22 e 23/12: mantidos os valores de 21/12, sem variação."
   },
   {
    "tag": "Top 3",
@@ -1702,10 +1714,6 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "agenda": [
-  {
-   "data": "23/12",
-   "evento": "IPCA-15 de dezembro (IBGE)"
-  },
   {
    "data": "31/12",
    "evento": "Último dia para LCI e LCA isentas (emissão e integralização)"
@@ -1720,10 +1728,26 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "A taxa de custódia do Tesouro",
-  "texto": "A B3 cobra 0,20% ao ano sobre o valor no Tesouro Direto (o Tesouro Selic é isento até R$ 10 mil). Num prefixado de 13,98%, isso tira ~0,2 ponto: cerca de R$ 20 por ano a cada R$ 10 mil. CDB, LCI e LCA não têm essa taxa, então compare já descontando a custódia."
+  "titulo": "Juro real: quanto sobra acima da inflação",
+  "texto": "Divida (1 + taxa) por (1 + inflação). Com CDI de 13,65% e IPCA-15 de 5,08% em 12 meses: 1,1365 ÷ 1,0508 = ~8,2% de juro real bruto. Depois do IR de 17,5% (11,26% líquido): 1,1126 ÷ 1,0508 = ~5,9%. No Tesouro IPCA+ 2032, o juro real de 7,47% fica contratado até o vencimento (antes do IR)."
  },
  "sources": [
+  {
+   "nome": "InfoMoney: IPCA-15 sobe 0,67% em dezembro e avança 5,08% (23/12)",
+   "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/"
+  },
+  {
+   "nome": "Money Times: IPCA-15 sobe 0,67% em dezembro (23/12)",
+   "url": "https://www.moneytimes.com.br/ipca-15-sobe-067-em-dezembro-ante-alta-de-022-em-novembro-lmrs/"
+  },
+  {
+   "nome": "Jovem Pan: IPCA-15 em linha com a mediana (23/12)",
+   "url": "https://jovempan.com.br/economia/ipca-15-registra-alta-de-067-em-dezembro-afirma-ibge/"
+  },
+  {
+   "nome": "Seu Crédito Digital: Tesouro 21/12 e divergência de 18/12",
+   "url": "https://seucreditodigital.com.br/tesouro-direto-taxas-sobem-focus-reforma/"
+  },
   {
    "nome": "InvestNews: Tesouro Direto, taxas de prefixados e IPCA+ sobem (21/12)",
    "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-alta-prefixados-ipca-21122026/"

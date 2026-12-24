@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 43,
-  "date": "2026-12-23",
-  "label": "quarta-feira, 23 de dezembro de 2026",
-  "time": "Enviado às 10h · IPCA-15 de 23/12 · Tesouro de 21/12 · XP de 16/12"
+  "n": 44,
+  "date": "2026-12-24",
+  "label": "quinta-feira, 24 de dezembro de 2026",
+  "time": "Enviado às 10h · véspera de Natal, sem pregão · Tesouro de 21/12 · XP de 16/12"
  },
  "macro": {
   "selic": 13.75,
@@ -254,9 +254,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15_12m": 5.08
  },
  "tldr": [
-  "IPCA-15 de dezembro subiu 0,67% (de 0,22% em novembro), em linha com o mercado, e acumula 5,08% em 12 meses, acima do teto da meta de 4,5%.",
-  "Inflação alta reforça Selic de 13,75% por mais tempo e valoriza o juro real travado: Tesouro IPCA+ 2032 a 7,47% e 2040 a 7,20% (21/12). Top 3 mantido.",
-  "Faltam 8 dias para LCI e LCA isentas. Cada plataforma tem prazo próprio de liquidação no fim do ano: não deixe para 30 ou 31/12."
+  "Véspera de Natal sem pregão: a B3 e o Tesouro Direto não operam hoje (24/12) nem em 31/12; o Balcão B3 fica aberto até 13h nesses dias. A B3 volta na segunda, 28/12.",
+  "Com o IPCA-15 a 5,08% em 12 meses (23/12), a Selic de 13,75% fica alta por mais tempo e o juro real travado ganha valor: Tesouro IPCA+ 2032 a 7,47% (21/12). Top 3 mantido.",
+  "Restam 3 dias úteis cheios (28, 29 e 30/12) para LCI e LCA isentas: o título precisa ser emitido e pago até 31/12. Confira o prazo da sua plataforma."
  ],
  "gauges": [
   {
@@ -1575,9 +1575,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.47,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-24",
+   "pre2029": 13.59,
+   "ipca2032": 7.47,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
+  {
+   "nivel": "medio",
+   "titulo": "Sem pregão em 24 e 31/12",
+   "texto": "A B3 não tem sessão de negociação em 24, 25 e 31/12 e 1º/01, e o Tesouro Direto não opera nesses dias. Em 24 e 31/12, o Balcão B3 fica aberto até 13h e o registro de títulos do agronegócio vai até 12h. A B3 funciona normalmente de 28 a 30/12. Agências bancárias têm horário reduzido: confirme com o seu banco."
+  },
   {
    "nivel": "medio",
    "titulo": "IPCA-15 de 0,67% em dezembro",
@@ -1596,12 +1608,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "baixo",
    "titulo": "Tesouro sem dado novo",
-   "texto": "Não encontramos taxas de 22 e 23/12: valem as de 21/12 (10h50, InfoMoney/InvestNews). Para 18/12, as fontes divergem: Prefixado 2032 entre 13,87% e 14,01%. Confira no app antes de aplicar."
+   "texto": "Não encontramos taxas de 22 e 23/12, e o Tesouro Direto não opera hoje (24/12): valem as de 21/12 (10h50, InfoMoney/InvestNews). Para 18/12, as fontes divergem: Prefixado 2032 entre 13,87% e 14,01%. Confira no app antes de aplicar."
   },
   {
    "nivel": "medio",
    "titulo": "Isenção exige liquidar até 31/12",
-   "texto": "A LCI ou LCA só fica isenta se for emitida e integralizada (dinheiro pago) até 31/12/2026. Bancos e corretoras costumam ter prazo próprio de liquidação no fim do ano: não deixe para o último dia. Atenção também à renovação automática: reaplicar em 2027 gera título novo, com IR de 5%."
+   "texto": "A LCI ou LCA só fica isenta se for emitida e integralizada (dinheiro pago) até 31/12/2026. Bancos e corretoras costumam ter prazo próprio de liquidação no fim do ano: não deixe para o último dia. Atenção também à renovação automática: reaplicar em 2027 gera título novo, com IR de 5%. Em 31/12 não há pregão e o Balcão B3 fecha às 13h: os dias seguros são 28, 29 e 30/12."
   },
   {
    "nivel": "medio",
@@ -1701,12 +1713,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "IPCA-15",
-   "texto": "0,67% em dezembro (de 0,22% em novembro); 5,08% em 12 meses, em linha com o esperado."
+   "tag": "Calendário",
+   "texto": "B3 e Tesouro Direto sem negociação em 24 e 31/12; Balcão B3 até 13h nesses dias. Para LCI e LCA isentas, restam 28, 29 e 30/12."
   },
   {
    "tag": "Tesouro",
-   "texto": "Sem taxas de 22 e 23/12: mantidos os valores de 21/12, sem variação."
+   "texto": "Sem taxas novas desde 21/12: valores mantidos, sem variação."
   },
   {
    "tag": "Top 3",
@@ -1715,8 +1727,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "agenda": [
   {
+   "data": "28–30/12",
+   "evento": "Últimos dias úteis cheios para liquidar LCI e LCA isentas"
+  },
+  {
    "data": "31/12",
-   "evento": "Último dia para LCI e LCA isentas (emissão e integralização)"
+   "evento": "Prazo final da isenção · sem pregão; Balcão B3 até 13h"
   },
   {
    "data": "12/01",
@@ -1728,10 +1744,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Juro real: quanto sobra acima da inflação",
-  "texto": "Divida (1 + taxa) por (1 + inflação). Com CDI de 13,65% e IPCA-15 de 5,08% em 12 meses: 1,1365 ÷ 1,0508 = ~8,2% de juro real bruto. Depois do IR de 17,5% (11,26% líquido): 1,1126 ÷ 1,0508 = ~5,9%. No Tesouro IPCA+ 2032, o juro real de 7,47% fica contratado até o vencimento (antes do IR)."
+  "titulo": "LCA nova com IR de 5%: quanto precisa pagar",
+  "texto": "A partir de 2027, LCI e LCA novas pagam IR de 5% sobre o ganho. Para empatar com uma isenta, divida a taxa por 0,95: uma LCA isenta de 88% do CDI equivale a uma nova de ~92,6% do CDI (88 ÷ 0,95, exemplo do Seu Dinheiro). A LCA do Pine a 90% do CDI equivaleria a ~94,7%. Se a letra de 2027 não pagar isso, a isenta de 2026 sai na frente."
  },
  "sources": [
+  {
+   "nome": "IstoÉ Dinheiro: B3 sem pregão em 24, 25 e 31/12 e 1º/01 (02/12)",
+   "url": "https://istoedinheiro.com.br/b3-natal-ano-novo-2026-2027-calendario-pregao"
+  },
+  {
+   "nome": "B3: Ofício 025/2026-VPE, horário do Balcão B3 em 24 e 31/12",
+   "url": "https://www.b3.com.br/data/files/77/34/5C/7E/CCAE1A108E6A2C1AAC094EA8/OC%20025-2026-VPE%20HORARIO%20DE%20FUNCIONAMENTO%20DO%20BALCAO%20B3%20NOS%20DIAS%2024122026%20E%2031122026_PT.pdf"
+  },
+  {
+   "nome": "Seu Dinheiro: vale correr para garantir LCI e LCA isentas até 31/12?",
+   "url": "https://seudinheiro.com/2026/renda-fixa/vale-correr-para-garantir-lci-lca-cri-e-cra-isentas-ate-31-de-dezembro-especialistas-comentam-e-fazem-as-contas-rmjk"
+  },
   {
    "nome": "InfoMoney: IPCA-15 sobe 0,67% em dezembro e avança 5,08% (23/12)",
    "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/"

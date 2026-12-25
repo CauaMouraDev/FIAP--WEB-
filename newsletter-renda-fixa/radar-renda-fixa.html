@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 44,
-  "date": "2026-12-24",
-  "label": "quinta-feira, 24 de dezembro de 2026",
-  "time": "Enviado às 10h · véspera de Natal, sem pregão · Tesouro de 21/12 · XP de 16/12"
+  "n": 45,
+  "date": "2026-12-25",
+  "label": "sexta-feira, 25 de dezembro de 2026",
+  "time": "Enviado às 10h · Natal, sem mercado · Tesouro de 21/12 · XP de 16/12"
  },
  "macro": {
   "selic": 13.75,
@@ -254,7 +254,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15_12m": 5.08
  },
  "tldr": [
-  "Véspera de Natal sem pregão: a B3 e o Tesouro Direto não operam hoje (24/12) nem em 31/12; o Balcão B3 fica aberto até 13h nesses dias. A B3 volta na segunda, 28/12.",
+  "Natal, sem mercado: B3, Tesouro Direto e bancos não operam hoje (25/12). A B3 volta na segunda, 28/12, e fecha de novo em 31/12 e 1º/01.",
   "Com o IPCA-15 a 5,08% em 12 meses (23/12), a Selic de 13,75% fica alta por mais tempo e o juro real travado ganha valor: Tesouro IPCA+ 2032 a 7,47% (21/12). Top 3 mantido.",
   "Restam 3 dias úteis cheios (28, 29 e 30/12) para LCI e LCA isentas: o título precisa ser emitido e pago até 31/12. Confira o prazo da sua plataforma."
  ],
@@ -1582,6 +1582,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.47,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-25",
+   "pre2029": 13.59,
+   "ipca2032": 7.47,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
@@ -1608,7 +1615,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "baixo",
    "titulo": "Tesouro sem dado novo",
-   "texto": "Não encontramos taxas de 22 e 23/12, e o Tesouro Direto não opera hoje (24/12): valem as de 21/12 (10h50, InfoMoney/InvestNews). Para 18/12, as fontes divergem: Prefixado 2032 entre 13,87% e 14,01%. Confira no app antes de aplicar."
+   "texto": "Não encontramos taxas de 22 e 23/12, e o Tesouro Direto não opera em 24 e 25/12: valem as de 21/12 (10h50, InfoMoney/InvestNews). Para 18/12, as fontes divergem: Prefixado 2032 entre 13,87% e 14,01%. Confira no app antes de aplicar."
   },
   {
    "nivel": "medio",
@@ -1714,7 +1721,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  "changes": [
   {
    "tag": "Calendário",
-   "texto": "B3 e Tesouro Direto sem negociação em 24 e 31/12; Balcão B3 até 13h nesses dias. Para LCI e LCA isentas, restam 28, 29 e 30/12."
+   "texto": "Natal: sem negociação hoje; a B3 volta na segunda, 28/12."
   },
   {
    "tag": "Tesouro",
@@ -1744,10 +1751,14 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "LCA nova com IR de 5%: quanto precisa pagar",
-  "texto": "A partir de 2027, LCI e LCA novas pagam IR de 5% sobre o ganho. Para empatar com uma isenta, divida a taxa por 0,95: uma LCA isenta de 88% do CDI equivale a uma nova de ~92,6% do CDI (88 ÷ 0,95, exemplo do Seu Dinheiro). A LCA do Pine a 90% do CDI equivaleria a ~94,7%. Se a letra de 2027 não pagar isso, a isenta de 2026 sai na frente."
+  "titulo": "Carência: o dinheiro espera o vencimento",
+  "texto": "LCI e LCA costumam não ter resgate antes do vencimento: na LCA do Pine ou do Original, o dinheiro fica preso até dez/2029. Se precisar antes, só vendendo no mercado secundário, em geral com deságio. Regra prática: em título travado, só o que você não vai usar até o vencimento; a reserva de emergência fica em liquidez diária, como o Cofrinho do Mercado Pago ou o Tesouro Selic."
  },
  "sources": [
+  {
+   "nome": "BP Money: isento não é sinônimo de melhor (corrida por LCI e LCA até 31/12)",
+   "url": "https://bpmoney.com.br/bpm-escuta/isento-nao-e-sinonimo-de-melhor-a-corrida-por-lci-e-lca-ate-31-12/"
+  },
   {
    "nome": "IstoÉ Dinheiro: B3 sem pregão em 24, 25 e 31/12 e 1º/01 (02/12)",
    "url": "https://istoedinheiro.com.br/b3-natal-ano-novo-2026-2027-calendario-pregao"

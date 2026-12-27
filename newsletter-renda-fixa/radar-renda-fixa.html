@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 46,
-  "date": "2026-12-26",
-  "label": "sábado, 26 de dezembro de 2026",
-  "time": "Enviado às 10h · fim de semana · Tesouro de 21 e 23/12 · XP de 16/12"
+  "n": 47,
+  "date": "2026-12-27",
+  "label": "domingo, 27 de dezembro de 2026",
+  "time": "Enviado às 10h · mercado reabre amanhã · Tesouro de 21 e 23/12 · XP de 16/12"
  },
  "macro": {
   "selic": 13.75,
@@ -254,7 +254,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca15_12m": 5.08
  },
  "tldr": [
-  "Fim de semana de Natal: o mercado só reabre na segunda, 28/12. O único dado novo é o Tesouro IPCA+ 2032 a 7,38% em 23/12 (Investidor10, sem horário), ante 7,47% em 21/12.",
+  "Mercado reabre amanhã (28/12) e começa a última semana para LCI e LCA isentas. As ofertas isentas estão minguando: de 18 ofertas primárias entre 4 e 18/12, 9 tiveram taxa menor, 6 mantiveram e 3 subiram (SpaceMoney).",
   "Com o IPCA-15 a 5,08% em 12 meses (23/12), a Selic de 13,75% fica alta por mais tempo e o juro real travado ganha valor. Top 3 mantido.",
   "Restam 3 dias úteis cheios (28, 29 e 30/12) para LCI e LCA isentas: o título precisa ser emitido e pago até 31/12. Confira o prazo da sua plataforma."
  ],
@@ -539,8 +539,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "23/12, horário não informado (Investidor10)",
    "data": "2026-12-23",
-   "fonte": "Investidor10",
-   "delta": -0.09
+   "fonte": "Investidor10"
   },
   {
    "id": "c6-ipca",
@@ -1258,7 +1257,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 7.38,
-    "prev": 7.47,
+    "prev": 7.38,
     "data": "23/12"
    },
    {
@@ -1597,6 +1596,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.38,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-27",
+   "pre2029": 13.59,
+   "ipca2032": 7.38,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
@@ -1618,7 +1624,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "medio",
    "titulo": "Bancos cortam taxas de LCI e LCA novas",
-   "texto": "Segundo a SpaceMoney, uma LCI recém-emitida passou a pagar 85,5% do CDI, contra 90% de um papel parecido antes da nova regra. A InvestNews fala em cortes de até 5 pontos. Ofertas antigas ainda abertas podem acabar rápido; não há fonte independente para os números."
+   "texto": "Segundo a SpaceMoney, uma LCI recém-emitida passou a pagar 85,5% do CDI, contra 90% de um papel parecido antes da nova regra. A InvestNews fala em cortes de até 5 pontos. Ofertas antigas ainda abertas podem acabar rápido; não há fonte independente para os números. Num levantamento de 18 ofertas primárias entre 4 e 18/12, 9 caíram, 6 mantiveram e 3 subiram (SpaceMoney); o Seu Dinheiro relata que LCIs e LCAs de 95% a 100% do CDI estão sumindo das prateleiras."
   },
   {
    "nivel": "baixo",
@@ -1728,12 +1734,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Tesouro",
-   "texto": "IPCA+ 2032 a 7,38% em 23/12 (de 7,47% em 21/12); demais títulos sem dado novo."
+   "tag": "Mercado",
+   "texto": "Reabre amanhã (28/12): primeiro dos três dias úteis que restam para LCI e LCA isentas."
   },
   {
-   "tag": "Calendário",
-   "texto": "Mercado reabre na segunda, 28/12."
+   "tag": "LCI/LCA",
+   "texto": "De 18 ofertas primárias entre 4 e 18/12, 9 caíram, 6 mantiveram e 3 subiram (SpaceMoney)."
   },
   {
    "tag": "Top 3",
@@ -1759,10 +1765,14 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Fim de semana rende? O CDI corre em dia útil",
-  "texto": "CDB, LCA e Tesouro contam o rendimento em dias úteis: 252 no ano. Sábado, domingo e feriados como 25/12 e 1º/01 não somam juro, e o ganho aparece no dia útil seguinte. Por isso o simulador usa 252 dias úteis. Já a poupança rende por aniversário mensal: quem tira antes da data perde o mês."
+  "titulo": "Escada de vencimentos",
+  "texto": "Em vez de pôr tudo num só prazo, divida em vencimentos diferentes: por exemplo, 1/3 com liquidez diária, 1/3 até 2027–2028 e 1/3 até 2029. Assim sempre há dinheiro vencendo para reaplicar na taxa da época, e você não fica preso a um único cenário de juros. A LCA travada até dez/2029 pode ser só um dos degraus."
  },
  "sources": [
+  {
+   "nome": "Seu Dinheiro: cadê as LCIs e LCAs que pagavam de 95% a 100% do CDI?",
+   "url": "https://seudinheiro.com/2026/renda-fixa/cade-as-lcis-e-lcas-que-pagavam-de-95-a-100-do-cdi-titulos-isentos-estao-sumindo-das-prateleiras-e-oferecendo-taxas-menores-mlim/"
+  },
   {
    "nome": "Investidor10: Tesouro IPCA+ 2032 a IPCA + 7,38% no pregão de 23/12",
    "url": "https://investidor10.com.br/noticias/tesouro-direto-recebe-o-papai-noel-com-taxas-elevadas-e-risco-de-piora-pelos-eua-124652/"

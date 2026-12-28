@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 47,
-  "date": "2026-12-27",
-  "label": "domingo, 27 de dezembro de 2026",
-  "time": "Enviado às 10h · mercado reabre amanhã · Tesouro de 21 e 23/12 · XP de 16/12"
+  "n": 48,
+  "date": "2026-12-28",
+  "label": "segunda-feira, 28 de dezembro de 2026",
+  "time": "Enviado às 10h · Focus de 28/12 · Tesouro de 21 e 23/12 · XP de 16/12"
  },
  "macro": {
   "selic": 13.75,
@@ -245,18 +245,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "ipca12mPrev": 4.63,
   "focusSelic2026": 13.75,
   "focusSelic2027": 12.75,
-  "focusIpca2026": 5.2,
+  "focusIpca2026": 5.21,
   "focusIpca2027": 5.38,
   "copomDate": "2027-01-27",
   "copomLabel": "26 e 27/01",
   "ipca15Nov": 0.22,
   "ipca15Dez": 0.67,
-  "ipca15_12m": 5.08
+  "ipca15_12m": 5.08,
+  "focusIpca2028": 4.1,
+  "focusSelic2028": 11.0,
+  "focusSelic2029": 10.5
  },
  "tldr": [
-  "Mercado reabre amanhã (28/12) e começa a última semana para LCI e LCA isentas. As ofertas isentas estão minguando: de 18 ofertas primárias entre 4 e 18/12, 9 tiveram taxa menor, 6 mantiveram e 3 subiram (SpaceMoney).",
+  "Último Focus de 2026 (28/12): IPCA de 2026 sobe de 5,20% para 5,21% e o de 2028 de 4,07% para 4,10%; 2027 fica em 5,38%. Selic esperada: 12,75% no fim de 2027, 11% em 2028 e 10,50% em 2029.",
   "Com o IPCA-15 a 5,08% em 12 meses (23/12), a Selic de 13,75% fica alta por mais tempo e o juro real travado ganha valor. Top 3 mantido.",
-  "Restam 3 dias úteis cheios (28, 29 e 30/12) para LCI e LCA isentas: o título precisa ser emitido e pago até 31/12. Confira o prazo da sua plataforma."
+  "Hoje começa a reta final para LCI e LCA isentas (28, 29 e 30/12): o título precisa ser emitido e pago até 31/12. Confira o prazo da sua plataforma."
  ],
  "gauges": [
   {
@@ -1603,6 +1606,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.38,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-28",
+   "pre2029": 13.59,
+   "ipca2032": 7.38,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
@@ -1618,8 +1628,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "medio",
-   "titulo": "Focus: inflação de 2027 sobe, Selic de 2027 cai",
-   "texto": "Boletim Focus de 21/12: IPCA 2027 de 5,32% para 5,38% e Selic do fim de 2027 de 13% para 12,75%; IPCA 2026 estável em 5,20%. Juro menor à frente reduz o ganho futuro do pós-fixado."
+   "titulo": "Focus: inflação esperada segue subindo",
+   "texto": "Boletim Focus de 28/12, o último de 2026: IPCA 2026 de 5,20% para 5,21%, 2027 estável em 5,38% e 2028 de 4,07% para 4,10%. Selic esperada de 12,75% (fim de 2027), 11% (2028) e 10,50% (2029). Juro menor à frente favorece travar taxa agora; inflação esperada em alta favorece IPCA+."
   },
   {
    "nivel": "medio",
@@ -1629,7 +1639,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "baixo",
    "titulo": "Tesouro com dado parcial",
-   "texto": "De 23/12, só encontramos o IPCA+ 2032 a 7,38% (Investidor10, sem horário); os demais títulos valem de 21/12 (10h50, InfoMoney/InvestNews). Para 18/12, as fontes divergem: Prefixado 2032 entre 13,87% e 14,01%. O Tesouro Direto volta a operar em 28/12: confira no app antes de aplicar."
+   "texto": "De 23/12, só encontramos o IPCA+ 2032 a 7,38% (Investidor10, sem horário); os demais títulos valem de 21/12 (10h50, InfoMoney/InvestNews). Para 18/12, as fontes divergem: Prefixado 2032 entre 13,87% e 14,01%. Taxas de hoje (28/12) não encontradas às 10h: confira no app antes de aplicar."
   },
   {
    "nivel": "medio",
@@ -1734,12 +1744,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Mercado",
-   "texto": "Reabre amanhã (28/12): primeiro dos três dias úteis que restam para LCI e LCA isentas."
+   "tag": "Focus",
+   "texto": "IPCA 2026 a 5,21% (de 5,20%) e 2028 a 4,10% (de 4,07%); Selic 2027 mantida em 12,75%."
   },
   {
-   "tag": "LCI/LCA",
-   "texto": "De 18 ofertas primárias entre 4 e 18/12, 9 caíram, 6 mantiveram e 3 subiram (SpaceMoney)."
+   "tag": "Mercado",
+   "texto": "B3 e Tesouro Direto reabertos; taxas de hoje não encontradas às 10h."
   },
   {
    "tag": "Top 3",
@@ -1765,10 +1775,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Escada de vencimentos",
-  "texto": "Em vez de pôr tudo num só prazo, divida em vencimentos diferentes: por exemplo, 1/3 com liquidez diária, 1/3 até 2027–2028 e 1/3 até 2029. Assim sempre há dinheiro vencendo para reaplicar na taxa da época, e você não fica preso a um único cenário de juros. A LCA travada até dez/2029 pode ser só um dos degraus."
+  "titulo": "Como ler o Boletim Focus",
+  "texto": "Toda segunda, o Banco Central publica a mediana das projeções de cerca de 100 instituições para IPCA, Selic, PIB e dólar. Não é previsão oficial, mas mexe com os juros futuros e com as taxas do Tesouro. Inflação esperada em alta tende a favorecer o IPCA+; Selic esperada em queda favorece travar taxa em prefixado ou IPCA+."
  },
  "sources": [
+  {
+   "nome": "XP: Boletim Focus de 28/12 (IPCA 2028 sobe de novo)",
+   "url": "https://conteudos.xpi.com.br/economia/boletim-focus-expectativas-para-o-ipca-de-2028-sobem-mais-uma-vez-28-12-2026/"
+  },
+  {
+   "nome": "Sago Investimentos: último Focus de 2026, IPCA a 5,21%",
+   "url": "https://www.sagoinvestimentos.com.br/post/ultimo-focus-2026-ipca-521-projecao-2028-410"
+  },
+  {
+   "nome": "Melhor Investimento: último Focus de 2026",
+   "url": "https://melhorinvestimento.net/noticias/boletim-focus-ultimo-2026-ipca-521"
+  },
   {
    "nome": "Seu Dinheiro: cadê as LCIs e LCAs que pagavam de 95% a 100% do CDI?",
    "url": "https://seudinheiro.com/2026/renda-fixa/cade-as-lcis-e-lcas-que-pagavam-de-95-a-100-do-cdi-titulos-isentos-estao-sumindo-das-prateleiras-e-oferecendo-taxas-menores-mlim/"

@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 48,
-  "date": "2026-12-28",
-  "label": "segunda-feira, 28 de dezembro de 2026",
-  "time": "Enviado às 10h · Focus de 28/12 · Tesouro de 21 e 23/12 · XP de 16/12"
+  "n": 49,
+  "date": "2026-12-29",
+  "label": "terça-feira, 29 de dezembro de 2026",
+  "time": "Enviado às 10h · Tesouro de 21 e 23/12 · XP de 16/12 · Daycoval de 24/12"
  },
  "macro": {
   "selic": 13.75,
@@ -257,9 +257,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "focusSelic2029": 10.5
  },
  "tldr": [
-  "Último Focus de 2026 (28/12): IPCA de 2026 sobe de 5,20% para 5,21% e o de 2028 de 4,07% para 4,10%; 2027 fica em 5,38%. Selic esperada: 12,75% no fim de 2027, 11% em 2028 e 10,50% em 2029.",
-  "Com o IPCA-15 a 5,08% em 12 meses (23/12), a Selic de 13,75% fica alta por mais tempo e o juro real travado ganha valor. Top 3 mantido.",
-  "Hoje começa a reta final para LCI e LCA isentas (28, 29 e 30/12): o título precisa ser emitido e pago até 31/12. Confira o prazo da sua plataforma."
+  "Novo dado do Tesouro: o Prefixado 2032 caiu para 13,79% em 23/12 (Meus Dividendos), de 13,98% em 21/12; o IPCA+ 2032 ficou entre 7,38% e 7,39%. As taxas de 28/12 não foram encontradas.",
+  "No radar, uma LCA e uma LCI do Banco Daycoval a 12,5% ao ano prefixado, de 3 a 4 anos (Meelion, 24/12), equivalente a um CDB de ~15,15%; confirme no app. Top 3 mantido.",
+  "Restam hoje e amanhã (29 e 30/12) como dias seguros para LCI e LCA isentas: o título precisa ser emitido e pago até 31/12, quando só há balcão até 13h."
  ],
  "gauges": [
   {
@@ -272,7 +272,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "nome": "Prefixado",
    "nota": 8,
    "cor": "pre",
-   "why": "Focus vê juro menor em 2027, o que favorece travar taxa. LCA do Original a 12,18% isenta (= CDB de ~14,76%) e CDB pré até 14,65% (XP, 16/12). Tesouro 2032 a ~13,98% (21/12)."
+   "why": "Focus vê juro menor em 2027, o que favorece travar taxa. LCA do Original a 12,18% isenta (= CDB de ~14,76%) e CDB pré até 14,65% (XP, 16/12). Tesouro 2032 a 13,79% (23/12). LCA do Daycoval a 12,5% isenta (Meelion, 24/12)."
   },
   {
    "nome": "IPCA+",
@@ -287,9 +287,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "td-pre-2032"
  ],
  "topWhy": {
-  "original-lca-pre-2029": "LCA do Banco Original a 12,18% ao ano prefixado até dez/2029, sem IR e com FGC (XP, 16/12; sem boletim novo desde então). Equivale a um CDB de ~14,76%, acima do Tesouro 2032 (~13,98%). Aplicando e liquidando até 31/12, fica isenta até o vencimento. Com o Focus esperando Selic de 12,75% no fim de 2027, travar taxa ganha peso.",
+  "original-lca-pre-2029": "LCA do Banco Original a 12,18% ao ano prefixado até dez/2029, sem IR e com FGC (XP, 16/12; sem boletim novo desde então). Equivale a um CDB de ~14,76%, acima do Tesouro 2032 (13,79% em 23/12). Aplicando e liquidando até 31/12, fica isenta até o vencimento. Com o Focus esperando Selic de 12,75% no fim de 2027, travar taxa ganha peso.",
   "pine-lca-2029": "LCA do Banco Pine a 90% do CDI até dez/2029, sem IR (XP, 16/12). Equivale a um CDB de ~109% do CDI e acompanha a Selic, que o BC indica alta por mais tempo. Banco médio: fique dentro do limite do FGC.",
-  "td-pre-2032": "Tesouro Prefixado 2032 a ~13,98% em 21/12 (InfoMoney/InvestNews, 10h50), com garantia do Tesouro Nacional e resgate diário a preço de mercado. Segue acima do CDI de 13,65%."
+  "td-pre-2032": "Tesouro Prefixado 2032 a 13,79% em 23/12 (Meus Dividendos), abaixo dos 13,98% de 21/12, com garantia do Tesouro Nacional e resgate diário a preço de mercado. Segue acima do CDI de 13,65%."
  },
  "offers": [
   {
@@ -479,16 +479,17 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "onde": "Tesouro Direto (qualquer corretora)",
    "cat": "tesouro",
    "idx": "pre",
-   "taxa": 13.98,
+   "taxa": 13.79,
    "prazo": "2032",
    "liq": true,
    "garantia": "Tesouro",
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "21/12, 10h50 (InfoMoney/InvestNews), em alta ante sexta. Em 18/12 a Folha Vitória deu 14,01%: fontes divergem",
-   "data": "2026-12-21",
-   "fonte": "InfoMoney/InvestNews"
+   "nota": "23/12 (Meus Dividendos, página atualizada em 28/12). Em 21/12 estava a 13,98% (InfoMoney/InvestNews)",
+   "data": "2026-12-23",
+   "fonte": "Meus Dividendos",
+   "delta": -0.19
   },
   {
    "id": "xp-ipca",
@@ -540,7 +541,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": false,
    "promo": false,
    "risco": "baixo",
-   "nota": "23/12, horário não informado (Investidor10)",
+   "nota": "23/12: 7,38% (Investidor10) a 7,39% (Meus Dividendos); fontes divergem por pouco",
    "data": "2026-12-23",
    "fonte": "Investidor10"
   },
@@ -1227,6 +1228,24 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": false,
    "risco": "baixo",
    "nota": "Teto informado; banco não informado"
+  },
+  {
+   "id": "daycoval-lca-pre",
+   "nome": "LCA prefixada 3 a 4 anos",
+   "emissor": "Banco Daycoval",
+   "onde": "não informado pela fonte (confira no app Daycoval)",
+   "cat": "isento",
+   "idx": "pre",
+   "taxa": 12.5,
+   "prazo": "3 a 4 anos",
+   "liq": false,
+   "garantia": "FGC",
+   "isento": true,
+   "promo": false,
+   "risco": "medio",
+   "nota": "Ranking Meelion de 24/12; equivale a CDB de ~15,15%. A LCI do Daycoval aparece com a mesma taxa. Vencimento exato não informado: confirme antes",
+   "data": "2026-12-24",
+   "fonte": "Meelion"
   }
  ],
  "tesouro": {
@@ -1239,9 +1258,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    },
    {
     "t": "2032",
-    "taxa": 13.98,
+    "taxa": 13.79,
     "prev": 13.98,
-    "data": "21/12"
+    "data": "23/12"
    },
    {
     "t": "2037 JS",
@@ -1613,9 +1632,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.38,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-29",
+   "pre2029": 13.59,
+   "ipca2032": 7.38,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
+  {
+   "nivel": "medio",
+   "titulo": "LCA do Daycoval a 12,5%: confirme antes",
+   "texto": "A taxa vem de um ranking do Meelion (24/12), sem vencimento exato nem plataforma. Banco médio, com FGC: fique dentro de R$ 250 mil por instituição. Prazo de 3 a 4 anos, sem resgate antecipado."
+  },
   {
    "nivel": "medio",
    "titulo": "Sem pregão em 24 e 31/12",
@@ -1639,12 +1670,12 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "baixo",
    "titulo": "Tesouro com dado parcial",
-   "texto": "De 23/12, só encontramos o IPCA+ 2032 a 7,38% (Investidor10, sem horário); os demais títulos valem de 21/12 (10h50, InfoMoney/InvestNews). Para 18/12, as fontes divergem: Prefixado 2032 entre 13,87% e 14,01%. Taxas de hoje (28/12) não encontradas às 10h: confira no app antes de aplicar."
+   "texto": "Último dado: 23/12. Prefixado 2032 a 13,79% (Meus Dividendos) e IPCA+ 2032 entre 7,38% (Investidor10) e 7,39% (Meus Dividendos); Prefixado 2029, 2037 e IPCA+ longos valem de 21/12. Taxas de 28/12 não encontradas. Confira no app antes de aplicar."
   },
   {
    "nivel": "medio",
    "titulo": "Isenção exige liquidar até 31/12",
-   "texto": "A LCI ou LCA só fica isenta se for emitida e integralizada (dinheiro pago) até 31/12/2026. Bancos e corretoras costumam ter prazo próprio de liquidação no fim do ano: não deixe para o último dia. Atenção também à renovação automática: reaplicar em 2027 gera título novo, com IR de 5%. Em 31/12 não há pregão e o Balcão B3 fecha às 13h: os dias seguros são 28, 29 e 30/12."
+   "texto": "A LCI ou LCA precisa ser emitida e paga até 31/12/2026; nesse dia só há Balcão B3 até 13h, então os dias seguros são hoje e amanhã (29 e 30/12). Aplicação feita no fim do dia pode liquidar só no dia útil seguinte: confira o horário-limite da plataforma. Cuidado com a renovação automática: reaplicar em 2027 gera título novo, com IR de 5%."
   },
   {
    "nivel": "medio",
@@ -1669,7 +1700,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "alto",
    "titulo": "Vai e vem nos prefixados",
-   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12), 14,32% (14/12), 14,13–14,17% (16/12), 14,00–14,09% (17/12), 13,87–14,01% (18/12) e 13,98% (21/12). Quem vende antes do vencimento fica exposto a essas oscilações."
+   "texto": "O Prefixado 2032 foi de 14,40% (07/12) a 14,61% (08/12), depois a 14,41% (10/12), 14,36% (11/12), 14,32% (14/12), 14,13–14,17% (16/12), 14,00–14,09% (17/12), 13,87–14,01% (18/12), 13,98% (21/12) e 13,79% (23/12). Quem vende antes do vencimento fica exposto a essas oscilações."
   },
   {
    "nivel": "medio",
@@ -1744,21 +1775,21 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Focus",
-   "texto": "IPCA 2026 a 5,21% (de 5,20%) e 2028 a 4,10% (de 4,07%); Selic 2027 mantida em 12,75%."
+   "tag": "Tesouro",
+   "texto": "Prefixado 2032 a 13,79% em 23/12 (de 13,98% em 21/12)."
   },
   {
-   "tag": "Mercado",
-   "texto": "B3 e Tesouro Direto reabertos; taxas de hoje não encontradas às 10h."
+   "tag": "Daycoval",
+   "texto": "LCA e LCI a 12,5% prefixado, 3 a 4 anos (Meelion, 24/12), entram no radar."
   },
   {
    "tag": "Top 3",
-   "texto": "Mantido."
+   "texto": "Mantido; taxa do Tesouro 2032 atualizada."
   }
  ],
  "agenda": [
   {
-   "data": "28–30/12",
+   "data": "29–30/12",
    "evento": "Últimos dias úteis cheios para liquidar LCI e LCA isentas"
   },
   {
@@ -1775,10 +1806,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Como ler o Boletim Focus",
-  "texto": "Toda segunda, o Banco Central publica a mediana das projeções de cerca de 100 instituições para IPCA, Selic, PIB e dólar. Não é previsão oficial, mas mexe com os juros futuros e com as taxas do Tesouro. Inflação esperada em alta tende a favorecer o IPCA+; Selic esperada em queda favorece travar taxa em prefixado ou IPCA+."
+  "titulo": "D+0 ou D+1: quando o dinheiro precisa estar lá",
+  "texto": "Cada plataforma tem horário-limite para aplicar. Depois dele, a aplicação só liquida no dia útil seguinte (D+1). Para a isenção, o que vale é a data em que a LCI ou LCA é emitida e paga, não o clique. Às vésperas de um prazo, aplique cedo e confira a data de emissão no comprovante."
  },
  "sources": [
+  {
+   "nome": "Meus Dividendos: taxas do Tesouro (dados de 23/12)",
+   "url": "https://www.meusdividendos.com/indicadores/tesouro-direto"
+  },
+  {
+   "nome": "Meelion: melhores do Banco Daycoval, 3 a 4 anos (24/12)",
+   "url": "https://www.meelion.com/renda-fixa/melhores-investimentos/banco-daycoval/prazo-3-a-4-anos/"
+  },
+  {
+   "nome": "SpaceMoney: quanto rendem R$ 1.000 hoje (28/12)",
+   "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/quanto-rendem-1000-reais-hoje-28-12-2026/"
+  },
   {
    "nome": "XP: Boletim Focus de 28/12 (IPCA 2028 sobe de novo)",
    "url": "https://conteudos.xpi.com.br/economia/boletim-focus-expectativas-para-o-ipca-de-2028-sobem-mais-uma-vez-28-12-2026/"

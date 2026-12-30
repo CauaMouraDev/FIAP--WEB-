@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 49,
-  "date": "2026-12-29",
-  "label": "terça-feira, 29 de dezembro de 2026",
-  "time": "Enviado às 10h · Tesouro de 21 e 23/12 · XP de 16/12 · Daycoval de 24/12"
+  "n": 50,
+  "date": "2026-12-30",
+  "label": "quarta-feira, 30 de dezembro de 2026",
+  "time": "Enviado às 10h · último dia útil para LCI e LCA isentas · Tesouro de 21 e 23/12"
  },
  "macro": {
   "selic": 13.75,
@@ -257,9 +257,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "focusSelic2029": 10.5
  },
  "tldr": [
-  "Novo dado do Tesouro: o Prefixado 2032 caiu para 13,79% em 23/12 (Meus Dividendos), de 13,98% em 21/12; o IPCA+ 2032 ficou entre 7,38% e 7,39%. As taxas de 28/12 não foram encontradas.",
-  "No radar, uma LCA e uma LCI do Banco Daycoval a 12,5% ao ano prefixado, de 3 a 4 anos (Meelion, 24/12), equivalente a um CDB de ~15,15%; confirme no app. Top 3 mantido.",
-  "Restam hoje e amanhã (29 e 30/12) como dias seguros para LCI e LCA isentas: o título precisa ser emitido e pago até 31/12, quando só há balcão até 13h."
+  "Hoje (30/12) é, na prática, o último dia para LCI e LCA isentas: as agências não atendem em 31/12 (Febraban) e cada plataforma tem horário de corte; na XP, segundo o Investe10, o aporte só conta para 2026 até as 10h de hoje.",
+  "Top 3 mantido, mas as duas LCAs (Original e Pine) são da XP: se o corte já passou, a alternativa sem prazo é o Tesouro Prefixado 2032 (13,79% em 23/12).",
+  "A partir de 1º/01, LCI e LCA novas pagam IR de 5%; títulos emitidos e pagos até 31/12 seguem isentos até o vencimento, mesmo revendidos no secundário."
  ],
  "gauges": [
   {
@@ -488,8 +488,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "23/12 (Meus Dividendos, página atualizada em 28/12). Em 21/12 estava a 13,98% (InfoMoney/InvestNews)",
    "data": "2026-12-23",
-   "fonte": "Meus Dividendos",
-   "delta": -0.19
+   "fonte": "Meus Dividendos"
   },
   {
    "id": "xp-ipca",
@@ -1259,7 +1258,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 13.79,
-    "prev": 13.98,
+    "prev": 13.79,
     "data": "23/12"
    },
    {
@@ -1639,6 +1638,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.38,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2026-12-30",
+   "pre2029": 13.59,
+   "ipca2032": 7.38,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
@@ -1650,7 +1656,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   {
    "nivel": "medio",
    "titulo": "Sem pregão em 24 e 31/12",
-   "texto": "A B3 não tem sessão de negociação em 24, 25 e 31/12 e 1º/01, e o Tesouro Direto não opera nesses dias. Em 24 e 31/12, o Balcão B3 fica aberto até 13h e o registro de títulos do agronegócio vai até 12h. A B3 funciona normalmente de 28 a 30/12. Agências bancárias têm horário reduzido: confirme com o seu banco."
+   "texto": "A B3 não tem sessão de negociação em 24, 25 e 31/12 e 1º/01, e o Tesouro Direto não opera nesses dias. Em 24 e 31/12, o Balcão B3 fica aberto até 13h e o registro de títulos do agronegócio vai até 12h. Hoje (30/12) é o último pregão do ano; em 31/12 as agências não atendem o público (Febraban)."
   },
   {
    "nivel": "medio",
@@ -1674,8 +1680,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "medio",
-   "titulo": "Isenção exige liquidar até 31/12",
-   "texto": "A LCI ou LCA precisa ser emitida e paga até 31/12/2026; nesse dia só há Balcão B3 até 13h, então os dias seguros são hoje e amanhã (29 e 30/12). Aplicação feita no fim do dia pode liquidar só no dia útil seguinte: confira o horário-limite da plataforma. Cuidado com a renovação automática: reaplicar em 2027 gera título novo, com IR de 5%."
+   "titulo": "Hoje é o último dia útil para isentas",
+   "texto": "A LCI ou LCA precisa ser emitida e paga até 31/12/2026, mas as agências não atendem em 31/12 (Febraban), então hoje (30/12) é o último dia na prática. Cada banco e corretora tem horário de corte: na XP, segundo o Investe10, até as 10h. Confirme no app antes de aplicar. Cuidado com a renovação automática: reaplicar em 2027 gera título novo, com IR de 5%."
   },
   {
    "nivel": "medio",
@@ -1775,26 +1781,26 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Tesouro",
-   "texto": "Prefixado 2032 a 13,79% em 23/12 (de 13,98% em 21/12)."
+   "tag": "Prazo",
+   "texto": "Hoje é o último dia útil para LCI e LCA isentas; na XP o corte é às 10h, segundo o Investe10."
   },
   {
-   "tag": "Daycoval",
-   "texto": "LCA e LCI a 12,5% prefixado, 3 a 4 anos (Meelion, 24/12), entram no radar."
+   "tag": "Mercado",
+   "texto": "Último pregão de 2026; agências fechadas em 31/12 (Febraban). Taxas do Tesouro de 28 e 29/12 não encontradas."
   },
   {
    "tag": "Top 3",
-   "texto": "Mantido; taxa do Tesouro 2032 atualizada."
+   "texto": "Mantido, com aviso de prazo nas LCAs."
   }
  ],
  "agenda": [
   {
-   "data": "29–30/12",
-   "evento": "Últimos dias úteis cheios para liquidar LCI e LCA isentas"
+   "data": "30/12",
+   "evento": "Último dia útil para LCI e LCA isentas · confira o horário de corte"
   },
   {
    "data": "31/12",
-   "evento": "Prazo final da isenção · sem pregão; Balcão B3 até 13h"
+   "evento": "Sem pregão nem atendimento nas agências; Balcão B3 até 13h"
   },
   {
    "data": "12/01",
@@ -1806,10 +1812,22 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "D+0 ou D+1: quando o dinheiro precisa estar lá",
-  "texto": "Cada plataforma tem horário-limite para aplicar. Depois dele, a aplicação só liquida no dia útil seguinte (D+1). Para a isenção, o que vale é a data em que a LCI ou LCA é emitida e paga, não o clique. Às vésperas de um prazo, aplique cedo e confira a data de emissão no comprovante."
+  "titulo": "Depois de 31/12: o secundário segue isento",
+  "texto": "LCI e LCA emitidas e pagas até 31/12/2026 continuam isentas até o vencimento, mesmo quando revendidas. Em 2027, procure na aba de mercado secundário da corretora: a isenção vem com o título. Confira a data de emissão, a taxa líquida e o prazo, porque o secundário costuma ter menos liquidez."
  },
  "sources": [
+  {
+   "nome": "Exame: investidor tem até quarta, 30, para comprar LCI e LCA sem IR",
+   "url": "https://exame.com/invest/onde-investir/lci-e-lca-investidor-tem-ate-quarta-30-para-comprar-sem-ir-e-escapar-da-taxa-de-5/"
+  },
+  {
+   "nome": "Investe10: prazo real é 30/12 (corte da XP às 10h)",
+   "url": "https://www.investe10.com.br/post/lci-isenta-prazo-30-dezembro-2026"
+  },
+  {
+   "nome": "Poder News: nova regra de IR de 5% para LCI e LCA (30/12)",
+   "url": "https://podernews.com.br/2026/12/30/fim-da-isencao-entenda-a-nova-regra-de-ir-de-5-para-lci-e-lca-em-2027/"
+  },
   {
    "nome": "Meus Dividendos: taxas do Tesouro (dados de 23/12)",
    "url": "https://www.meusdividendos.com/indicadores/tesouro-direto"

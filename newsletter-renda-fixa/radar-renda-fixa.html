@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 51,
-  "date": "2026-12-31",
-  "label": "quinta-feira, 31 de dezembro de 2026",
-  "time": "Enviado às 10h · sem pregão hoje · Tesouro de 30/12 (12h02)"
+  "n": 52,
+  "date": "2027-01-01",
+  "label": "sexta-feira, 1º de janeiro de 2027",
+  "time": "Enviado às 10h · feriado, sem pregão · Tesouro de 30/12 (12h02)"
  },
  "macro": {
   "selic": 13.75,
@@ -257,16 +257,16 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "focusSelic2029": 10.5
  },
  "tldr": [
-  "A janela das LCI e LCA isentas fechou em 30/12: a partir de amanhã (1º/01), novas emissões pagam IR de 5%, e por isso as LCAs do Original e do Pine saem do Top 3.",
-  "No último pregão de 2026 (30/12), as taxas do Tesouro caíram após o Caged negativo de novembro (−12,7 mil vagas): Prefixado 2032 a 13,71%, 2029 a 13,24% e IPCA+ 2032 a 7,31% (12h02).",
-  "Hoje não há pregão nem atendimento nas agências; o Tesouro Direto não opera em 31/12 e 1º/01. Novo Top 3: Tesouro Prefixado 2032, Tesouro IPCA+ 2032 e CDB da CloudWalk."
+  "Começa hoje o IR de 5% sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 1º/01/2027 (Lei 15.588/2026); as emitidas e integralizadas até 31/12 seguem isentas até o vencimento.",
+  "Para render o mesmo que uma LCI de 85% do CDI isenta, a nova precisa pagar cerca de 89,5% do CDI (Agência Brasil). Compare sempre com um CDB de 100% do CDI antes de aplicar.",
+  "Feriado: B3 e Tesouro Direto voltam na segunda (04/01). Top 3 mantido: Tesouro Prefixado 2032 (13,71%), Tesouro IPCA+ 2032 (7,31%) e CDB CloudWalk (14,29%)."
  ],
  "gauges": [
   {
    "nome": "Pós (CDI)",
    "nota": 8,
    "cor": "pos",
-   "why": "Selic de 13,75% até ao menos 27/01. Sem a isenção, CDB de 100% do CDI ganha força ante LCI e LCA novas com IR de 5% (InfoMoney). CDB Omni a 106,5% do CDI (XP, 11/12)."
+   "why": "Selic de 13,75% até ao menos 27/01. Com IR de 5% nas letras novas, CDB de 100% do CDI ou mais ganha força; LCI/LCA nova só compensa a partir de cerca de 86,8% do CDI em 1 ano (equivale a CDB de 100% com IR de 17,5%). CDB Omni a 106,5% (XP, 11/12)."
   },
   {
    "nome": "Prefixado",
@@ -470,8 +470,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "30/12, 12h02, último pregão de 2026 (BP Money/SpaceMoney); taxa intradiária, fechamento oficial não encontrado",
    "data": "2026-12-30",
-   "fonte": "BP Money/SpaceMoney",
-   "delta": -0.35
+   "fonte": "BP Money/SpaceMoney"
   },
   {
    "id": "td-pre-2032",
@@ -489,8 +488,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "30/12, 12h02, último pregão de 2026 (BP Money/SpaceMoney); taxa intradiária, fechamento oficial não encontrado",
    "data": "2026-12-30",
-   "fonte": "BP Money/SpaceMoney",
-   "delta": -0.08
+   "fonte": "BP Money/SpaceMoney"
   },
   {
    "id": "xp-ipca",
@@ -544,8 +542,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "risco": "baixo",
    "nota": "30/12, 12h02, último pregão de 2026 (BP Money/SpaceMoney); taxa intradiária, fechamento oficial não encontrado",
    "data": "2026-12-30",
-   "fonte": "BP Money/SpaceMoney",
-   "delta": -0.07
+   "fonte": "BP Money/SpaceMoney"
   },
   {
    "id": "c6-ipca",
@@ -579,7 +576,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "alto",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Risco de crédito considerável",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Risco de crédito considerável",
    "data": "2026-11-03",
    "fonte": "Investidor10"
   },
@@ -597,7 +594,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. ",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. ",
    "data": "2026-11-03",
    "fonte": "Investidor10"
   },
@@ -615,7 +612,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "medio",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. ",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. ",
    "data": "2026-12-10",
    "fonte": "InfoMoney"
   },
@@ -633,7 +630,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. 12 meses; equivale a CDB de ~12,8%",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. 12 meses; equivale a CDB de ~12,8%",
    "data": "2026-12-16",
    "fonte": "InfoMoney"
   },
@@ -651,7 +648,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. ",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. ",
    "data": "2026-11-11",
    "fonte": "InfoMoney"
   },
@@ -741,7 +738,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Equivale a CDB de ~14,8%",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Equivale a CDB de ~14,8%",
    "data": "2026-11-13",
    "fonte": "InfoMoney"
   },
@@ -759,7 +756,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. ",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. ",
    "data": "2026-11-12",
    "fonte": "Spacemoney"
   },
@@ -777,7 +774,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. 12 meses; equivale a CDB de ~13,3%",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. 12 meses; equivale a CDB de ~13,3%",
    "data": "2026-12-16",
    "fonte": "InfoMoney"
   },
@@ -813,7 +810,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Isenta de IR; sem cobertura do FGC",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Isenta de IR; sem cobertura do FGC",
    "data": "2026-11-19",
    "fonte": "SpaceMoney"
   },
@@ -849,7 +846,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Teto do dia",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Teto do dia",
    "data": "2026-12-08",
    "fonte": "InfoMoney"
   },
@@ -1029,7 +1026,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Equivale a CDB de ~14,7% (1 ano) ou ~14,2% (mais de 2 anos). IOF anunciado para novas aplicações",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Equivale a CDB de ~14,7% (1 ano) ou ~14,2% (mais de 2 anos). IOF anunciado para novas aplicações",
    "data": "2026-12-07",
    "fonte": "InfoMoney"
   },
@@ -1047,7 +1044,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Equivale a CDB de ~14,3%. IOF anunciado para novas aplicações",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Equivale a CDB de ~14,3%. IOF anunciado para novas aplicações",
    "data": "2026-12-08",
    "fonte": "InfoMoney"
   },
@@ -1080,7 +1077,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "prazo": "jan/2030",
    "isento": true,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Equivale a CDB de ~112,7% do CDI. Isenta se aplicada até 31/12 (Lei 15.588)",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Equivale a CDB de ~112,7% do CDI. Isenta se aplicada até 31/12 (Lei 15.588)",
    "data": "2026-12-10",
    "liq": false,
    "garantia": "FGC",
@@ -1098,7 +1095,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "prazo": "dez/2029",
    "isento": true,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Equivale a CDB de ~104,4% do CDI",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Equivale a CDB de ~104,4% do CDI",
    "data": "2026-12-11",
    "liq": false,
    "garantia": "FGC",
@@ -1116,7 +1113,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "prazo": "jun/2028",
    "isento": true,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Equivale a CDB de ~103% do CDI",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Equivale a CDB de ~103% do CDI",
    "data": "2026-12-11",
    "liq": false,
    "garantia": "FGC",
@@ -1157,7 +1154,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "prazo": "dez/2029",
    "isento": true,
    "risco": "baixo",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Equivale a CDB de ~14,76%. Isenta se aplicada até 31/12"
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Equivale a CDB de ~14,76%. Isenta se aplicada até 31/12"
   },
   {
    "onde": "XP",
@@ -1175,7 +1172,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "prazo": "dez/2029",
    "isento": true,
    "risco": "medio",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Equivale a CDB de ~109% do CDI. Banco médio: fique dentro do FGC"
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Equivale a CDB de ~109% do CDI. Banco médio: fique dentro do FGC"
   },
   {
    "onde": "XP",
@@ -1245,7 +1242,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "isento": true,
    "promo": false,
    "risco": "medio",
-   "nota": "Janela de isenção encerrada em 30/12: novas emissões a partir de 1º/01 pagam IR de 5%. Ranking Meelion de 24/12; equivale a CDB de ~15,15%. A LCI do Daycoval aparece com a mesma taxa. Vencimento exato não informado: confirme antes",
+   "nota": "Janela de isenção encerrada em 30/12: novas emissões pagam IR de 5% desde 1º/01/2027. Ranking Meelion de 24/12; equivale a CDB de ~15,15%. A LCI do Daycoval aparece com a mesma taxa. Vencimento exato não informado: confirme antes",
    "data": "2026-12-24",
    "fonte": "Meelion"
   }
@@ -1255,13 +1252,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2029",
     "taxa": 13.24,
-    "prev": 13.59,
+    "prev": 13.24,
     "data": "30/12"
    },
    {
     "t": "2032",
     "taxa": 13.71,
-    "prev": 13.79,
+    "prev": 13.71,
     "data": "30/12"
    },
    {
@@ -1281,19 +1278,19 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    {
     "t": "2032",
     "taxa": 7.31,
-    "prev": 7.38,
+    "prev": 7.31,
     "data": "30/12"
    },
    {
     "t": "2040",
     "taxa": 7.27,
-    "prev": 7.2,
+    "prev": 7.27,
     "data": "30/12"
    },
    {
     "t": "2050",
     "taxa": 7.17,
-    "prev": 7.18,
+    "prev": 7.17,
     "data": "30/12"
    }
   ]
@@ -1655,6 +1652,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.31,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2027-01-01",
+   "pre2029": 13.24,
+   "ipca2032": 7.31,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
@@ -1665,8 +1669,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "medio",
-   "titulo": "Sem pregão em 24 e 31/12",
-   "texto": "B3 e Tesouro Direto não negociam hoje (31/12) nem em 1º/01; as agências não atendem hoje (Febraban). O Balcão B3 funciona até 13h."
+   "titulo": "Feriado hoje",
+   "texto": "B3 e Tesouro Direto não negociam hoje (1º/01); voltam na segunda (04/01). As taxas do Tesouro seguem as de 30/12 (12h02)."
   },
   {
    "nivel": "medio",
@@ -1690,8 +1694,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "medio",
-   "titulo": "Janela de isenção encerrada",
-   "texto": "As LCI e LCA isentas só valiam se emitidas e pagas até 31/12, e as plataformas encerraram as aplicações em 30/12. A partir de 1º/01, as novas pagam IR de 5%. As já aplicadas seguem isentas até o vencimento. Cuidado com a renovação automática: reaplicar gera título novo, com IR."
+   "titulo": "IR de 5% em vigor desde hoje",
+   "texto": "A partir de 1º/01/2027, LCI, LCA, CRI, CRA e LIG novas pagam IR de 5% na fonte, alíquota fixa (Lei 15.588/2026). As emitidas e integralizadas até 31/12/2026 seguem isentas até o vencimento, inclusive no secundário. Cuidado com a renovação automática: reaplicar gera título novo, com IR."
   },
   {
    "nivel": "medio",
@@ -1791,26 +1795,26 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "Top 3",
-   "texto": "Novo: Tesouro Prefixado 2032, Tesouro IPCA+ 2032 e CDB CloudWalk; as LCAs saem com o fim da janela de isenção."
-  },
-  {
-   "tag": "Tesouro",
-   "texto": "Taxas caem no último pregão: Prefixado 2032 a 13,71% e IPCA+ 2032 a 7,31% (30/12, 12h02)."
-  },
-  {
    "tag": "IR 5%",
-   "texto": "A partir de 1º/01, LCI e LCA novas pagam IR de 5%."
+   "texto": "Em vigor desde hoje para LCI, LCA, CRI, CRA e LIG novas; as antigas seguem isentas."
+  },
+  {
+   "tag": "Mercado",
+   "texto": "Feriado: sem pregão nem taxas novas desde 30/12; Top 3 mantido."
+  },
+  {
+   "tag": "Agenda",
+   "texto": "B3 e Tesouro Direto voltam na segunda (04/01)."
   }
  ],
  "agenda": [
   {
-   "data": "31/12",
-   "evento": "Sem pregão nem atendimento nas agências; Balcão B3 até 13h"
+   "data": "01/01",
+   "evento": "Feriado · IR de 5% em LCI e LCA novas entra em vigor"
   },
   {
-   "data": "01/01",
-   "evento": "Feriado · começa o IR de 5% em LCI e LCA novas"
+   "data": "04/01",
+   "evento": "Volta do pregão e do Tesouro Direto · Focus"
   },
   {
    "data": "12/01",
@@ -1822,10 +1826,18 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   }
  ],
  "dica": {
-  "titulo": "Revisão de início de ano",
-  "texto": "Antes de reaplicar em janeiro, revise três coisas: se a reserva de emergência está em algo com liquidez diária; quanto você tem em cada banco (o FGC cobre até R$ 250 mil por instituição); e quais títulos vencem no ano, para não deixar dinheiro parado nem cair em renovação automática com IR."
+  "titulo": "Como comparar LCI/LCA com IR de 5% e CDB",
+  "texto": "Divida o percentual do CDB líquido pelo da letra líquida. Em 1 ano, o CDB paga 17,5% de IR e a letra nova, 5%: um CDB de 100% do CDI rende 82,5% líquido, e uma LCI de 87% rende 82,65%. De 1 a 2 anos, o IR do CDB é de 17,5%; acima de 2 anos, 15%, e a letra precisa de cerca de 89,5% do CDI para empatar."
  },
  "sources": [
+  {
+   "nome": "Agência Brasil: LCI e LCA passam a pagar IR de 5% em 2027",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda"
+  },
+  {
+   "nome": "B3 Bora Investir: o que muda em LCI e LCA em 2027",
+   "url": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/lci-lca-e-lc/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/"
+  },
   {
    "nome": "BP Money: taxas do Tesouro caem no último pregão de 2026 (30/12)",
    "url": "https://bpmoney.com.br/mercado/renda-fixa/taxas-tesouro-direto-queda-ultimo-pregao-2026-caged-negativo/"

@@ -232,10 +232,10 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
 <script type="application/json" id="radar-data">
 {
  "edition": {
-  "n": 52,
-  "date": "2027-01-01",
-  "label": "sexta-feira, 1º de janeiro de 2027",
-  "time": "Enviado às 10h · feriado, sem pregão · Tesouro de 30/12 (12h02)"
+  "n": 53,
+  "date": "2027-01-02",
+  "label": "sábado, 2 de janeiro de 2027",
+  "time": "Enviado às 10h · fim de semana, sem pregão · Tesouro de 30/12 (12h02)"
  },
  "macro": {
   "selic": 13.75,
@@ -257,9 +257,9 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   "focusSelic2029": 10.5
  },
  "tldr": [
-  "Começa hoje o IR de 5% sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 1º/01/2027 (Lei 15.588/2026); as emitidas e integralizadas até 31/12 seguem isentas até o vencimento.",
-  "Para render o mesmo que uma LCI de 85% do CDI isenta, a nova precisa pagar cerca de 89,5% do CDI (Agência Brasil). Compare sempre com um CDB de 100% do CDI antes de aplicar.",
-  "Feriado: B3 e Tesouro Direto voltam na segunda (04/01). Top 3 mantido: Tesouro Prefixado 2032 (13,71%), Tesouro IPCA+ 2032 (7,31%) e CDB CloudWalk (14,29%)."
+  "Primeiro fim de semana com IR de 5% nas LCI, LCA, CRI, CRA e LIG novas; ainda não saíram boletins com as taxas das primeiras emissões de 2027 (não encontrado).",
+  "O prazo decide a comparação: com CDB de 100% do CDI, a letra nova empata com cerca de 81,6% do CDI até 180 dias, 84,2% até 1 ano, 86,8% até 2 anos e 89,5% acima disso.",
+  "B3 e Tesouro Direto voltam na segunda (04/01), com Focus. Top 3 mantido: Tesouro Prefixado 2032 (13,71%), Tesouro IPCA+ 2032 (7,31%) e CDB CloudWalk (14,29%)."
  ],
  "gauges": [
   {
@@ -1659,6 +1659,13 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "ipca2032": 7.31,
    "cdbPreXP": 14.65,
    "ipca12m": 4.82
+  },
+  {
+   "date": "2027-01-02",
+   "pre2029": 13.24,
+   "ipca2032": 7.31,
+   "cdbPreXP": 14.65,
+   "ipca12m": 4.82
   }
  ],
  "alerts": [
@@ -1669,8 +1676,8 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "medio",
-   "titulo": "Feriado hoje",
-   "texto": "B3 e Tesouro Direto não negociam hoje (1º/01); voltam na segunda (04/01). As taxas do Tesouro seguem as de 30/12 (12h02)."
+   "titulo": "Fim de semana sem pregão",
+   "texto": "B3 e Tesouro Direto voltam na segunda (04/01). As taxas do Tesouro seguem as de 30/12 (12h02); as ofertas de bancos são de dezembro: confirme no app antes de aplicar."
   },
   {
    "nivel": "medio",
@@ -1694,7 +1701,7 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
   },
   {
    "nivel": "medio",
-   "titulo": "IR de 5% em vigor desde hoje",
+   "titulo": "IR de 5% em vigor desde 1º/01",
    "texto": "A partir de 1º/01/2027, LCI, LCA, CRI, CRA e LIG novas pagam IR de 5% na fonte, alíquota fixa (Lei 15.588/2026). As emitidas e integralizadas até 31/12/2026 seguem isentas até o vencimento, inclusive no secundário. Cuidado com a renovação automática: reaplicar gera título novo, com IR."
   },
   {
@@ -1795,23 +1802,19 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
  ],
  "changes": [
   {
-   "tag": "IR 5%",
-   "texto": "Em vigor desde hoje para LCI, LCA, CRI, CRA e LIG novas; as antigas seguem isentas."
+   "tag": "Ofertas",
+   "texto": "Taxas das primeiras LCI e LCA com IR de 5%: não encontradas ainda."
   },
   {
    "tag": "Mercado",
-   "texto": "Feriado: sem pregão nem taxas novas desde 30/12; Top 3 mantido."
+   "texto": "Fim de semana: sem taxas novas desde 30/12; Top 3 mantido."
   },
   {
-   "tag": "Agenda",
-   "texto": "B3 e Tesouro Direto voltam na segunda (04/01)."
+   "tag": "Dica",
+   "texto": "Tabela de empate entre letra com IR de 5% e CDB, por prazo."
   }
  ],
  "agenda": [
-  {
-   "data": "01/01",
-   "evento": "Feriado · IR de 5% em LCI e LCA novas entra em vigor"
-  },
   {
    "data": "04/01",
    "evento": "Volta do pregão e do Tesouro Direto · Focus"
@@ -1821,15 +1824,27 @@ footer{margin-top:36px;padding-top:16px;border-top:2px solid var(--fg);font-size
    "evento": "IPCA de dezembro (fecha 2026)"
   },
   {
+   "data": "26/01",
+   "evento": "Começa a reunião do Copom"
+  },
+  {
    "data": "27/01",
-   "evento": "Próxima decisão do Copom (26 e 27/01)"
+   "evento": "Decisão do Copom"
   }
  ],
  "dica": {
-  "titulo": "Como comparar LCI/LCA com IR de 5% e CDB",
-  "texto": "Divida o percentual do CDB líquido pelo da letra líquida. Em 1 ano, o CDB paga 17,5% de IR e a letra nova, 5%: um CDB de 100% do CDI rende 82,5% líquido, e uma LCI de 87% rende 82,65%. De 1 a 2 anos, o IR do CDB é de 17,5%; acima de 2 anos, 15%, e a letra precisa de cerca de 89,5% do CDI para empatar."
+  "titulo": "O prazo muda quem ganha: letra com IR de 5% × CDB",
+  "texto": "O CDB segue a tabela regressiva (22,5% até 180 dias, 20% até 360, 17,5% até 720, 15% acima) e a letra nova paga 5% fixos. Para empatar com um CDB de 100% do CDI, a letra precisa de cerca de 81,6% do CDI até 180 dias, 84,2% até 1 ano, 86,8% até 2 anos e 89,5% acima de 2 anos. Em prazo curto, a letra leva vantagem; em prazo longo, o CDB recupera terreno."
  },
  "sources": [
+  {
+   "nome": "Exame: LCI e LCA com imposto de 5%: em que prazos ainda ganham do CDB",
+   "url": "https://exame.com/invest/minhas-financas/lci-e-lca-com-imposto-de-5-em-que-prazos-elas-ainda-ganham-do-cdb/"
+  },
+  {
+   "nome": "Safra O Especialista: LCI e LCA passam a pagar IR em 2027",
+   "url": "https://oespecialista.safra.com.br/lci-lca-com-ir-em-2027/"
+  },
   {
    "nome": "Agência Brasil: LCI e LCA passam a pagar IR de 5% em 2027",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda"
